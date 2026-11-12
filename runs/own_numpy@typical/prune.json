@@ -1,0 +1,168 @@
+{
+ "example": "own_numpy@typical",
+ "model_for_tokens": "claude-opus-5-5",
+ "exclude": [
+  "sklearn._config.*",
+  "sklearn.utils._param_validation.*",
+  "sklearn.utils._tags.*",
+  "sklearn.utils._set_output.*",
+  "sklearn.utils._metadata_requests.*",
+  "sklearn.callback.*",
+  "*.__sklearn_tags__",
+  "sklearn.base.BaseEstimator.*",
+  "sklearn.base._fit_context",
+  "sklearn.utils.validation.*",
+  "sklearn.utils._dataframe.*",
+  "sklearn.utils._array_api.*",
+  "sklearn.externals.array_api_compat.*",
+  "sklearn.utils.parallel.*",
+  "*_dispatcher",
+  "numpy._core.multiarray.*",
+  "numpy._core._ufunc_config.*"
+ ],
+ "overrides": {},
+ "sizes": {
+  "a_all_files": {
+   "lines": 8787,
+   "chars": 283544,
+   "tokens": 113396
+  },
+  "b_whole_functions": {
+   "lines": 308,
+   "chars": 10866,
+   "tokens": 5097
+  },
+  "c0_strict": {
+   "lines": 299,
+   "chars": 10629,
+   "tokens": 5019
+  },
+  "c_pruned": {
+   "lines": 302,
+   "chars": 10776,
+   "tokens": 5067
+  }
+ },
+ "kept_functions": [
+  "target.softmax",
+  "target.moving_average",
+  "target.run",
+  "numpy._core.fromnumeric._wrapreduction",
+  "numpy._core.fromnumeric.sum",
+  "numpy._core.fromnumeric.max",
+  "numpy._core.numeric.ones",
+  "numpy._core.numeric.convolve"
+ ],
+ "excluded_functions": [
+  "numpy._core.fromnumeric._max_dispatcher",
+  "numpy._core.fromnumeric._sum_dispatcher",
+  "numpy._core.multiarray.copyto",
+  "numpy._core.numeric._convolve_dispatcher"
+ ],
+ "branches": [
+  {
+   "id": "numpy._core.fromnumeric:71",
+   "function": "numpy._core.fromnumeric._wrapreduction",
+   "kind": "config",
+   "condition": "type(obj) is not mu.ndarray",
+   "action": "prune",
+   "lines": 11
+  },
+  {
+   "id": "numpy._core.fromnumeric:2457",
+   "function": "numpy._core.fromnumeric.sum",
+   "kind": "config",
+   "condition": "isinstance(a, _gentype)",
+   "action": "prune",
+   "lines": 5
+  },
+  {
+   "id": "numpy._core.numeric:228",
+   "function": "numpy._core.numeric.ones",
+   "kind": "config",
+   "condition": "like is not None",
+   "action": "prune",
+   "lines": 3
+  },
+  {
+   "id": "numpy._core.numeric:893",
+   "function": "numpy._core.numeric.convolve",
+   "kind": "data",
+   "condition": "len(a) == 0",
+   "action": "keep",
+   "lines": 1
+  },
+  {
+   "id": "numpy._core.numeric:895",
+   "function": "numpy._core.numeric.convolve",
+   "kind": "data",
+   "condition": "len(v) == 0",
+   "action": "keep",
+   "lines": 1
+  },
+  {
+   "id": "numpy._core.numeric:897",
+   "function": "numpy._core.numeric.convolve",
+   "kind": "data",
+   "condition": "len(v) > len(a)",
+   "action": "keep",
+   "lines": 1
+  }
+ ],
+ "compiled_functions": [
+  {
+   "name": "numpy._core._multiarray_umath.correlate",
+   "signature": null,
+   "doc": "cross_correlate(a,v, mode=0)",
+   "source": true
+  },
+  {
+   "name": "numpy.add",
+   "signature": "(x1, x2, /, out=None, *, where=True, casting='same_kind', order='K', dtype=None, subok=True, signature=None)",
+   "doc": "add(x1, x2, /, out=None, *, where=True, casting='same_kind', order='K', dtype=None, subok=True[, signature])\n\nAdd arguments element-wise.",
+   "source": false
+  },
+  {
+   "name": "numpy.add.reduce",
+   "signature": "(array, /, axis=0, dtype=None, out=None, **kwargs)",
+   "doc": "reduce(array, axis=0, dtype=None, out=None, keepdims=False, initial=<no value>, where=True)\n\nReduces `array`'s dimension by one, by applying ufunc along one axis.",
+   "source": true
+  },
+  {
+   "name": "numpy.array",
+   "signature": "(object, dtype=None, *, copy=True, order='K', subok=False, ndmin=0, ndmax=0, like=None)",
+   "doc": "array(object, dtype=None, *, copy=True, order='K', subok=False, ndmin=0,\n      ndmax=0, like=None)\n",
+   "source": false
+  },
+  {
+   "name": "numpy.copyto",
+   "signature": "(dst, src, casting='same_kind', where=True)",
+   "doc": "copyto(dst, src, casting='same_kind', where=True)\n\nCopies values from one array to another, broadcasting as necessary.",
+   "source": false
+  },
+  {
+   "name": "numpy.empty",
+   "signature": "(shape, dtype=None, order='C', *, device=None, like=None)",
+   "doc": "empty(shape, dtype=None, order='C', *, device=None, like=None)\n\nReturn a new array of given shape and type, without initializing entries.",
+   "source": false
+  },
+  {
+   "name": "numpy.exp",
+   "signature": "(x, /, out=None, *, where=True, casting='same_kind', order='K', dtype=None, subok=True, signature=None)",
+   "doc": "exp(x, /, out=None, *, where=True, casting='same_kind', order='K', dtype=None, subok=True[, signature])\n\nCalculate the exponential of all elements in the input array.",
+   "source": false
+  },
+  {
+   "name": "numpy.maximum",
+   "signature": "(x1, x2, /, out=None, *, where=True, casting='same_kind', order='K', dtype=None, subok=True, signature=None)",
+   "doc": "maximum(x1, x2, /, out=None, *, where=True, casting='same_kind', order='K', dtype=None, subok=True[, signature])\n\nElement-wise maximum of array elements.",
+   "source": false
+  },
+  {
+   "name": "numpy.maximum.reduce",
+   "signature": "(array, /, axis=0, dtype=None, out=None, **kwargs)",
+   "doc": "reduce(array, axis=0, dtype=None, out=None, keepdims=False, initial=<no value>, where=True)\n\nReduces `array`'s dimension by one, by applying ufunc along one axis.",
+   "source": false
+  }
+ ]
+}

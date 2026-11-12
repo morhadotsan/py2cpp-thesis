@@ -1,0 +1,109 @@
+{
+ "example": "own_numpy",
+ "runs": 24,
+ "errors": [],
+ "seconds": 0.15,
+ "versions": {
+  "python": "3.12.3",
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "sklearn": "1.9.1",
+  "coverage": "7.17.0"
+ },
+ "files": [
+  {
+   "path": "/home/localwebdev/b-thesis/thesis/examples/own_numpy/target.py",
+   "module": "target",
+   "lines": [
+    18,
+    19,
+    20,
+    24,
+    25,
+    29
+   ],
+   "arcs": 9
+  },
+  {
+   "path": "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/numpy/_core/fromnumeric.py",
+   "module": "numpy._core.fromnumeric",
+   "lines": [
+    67,
+    68,
+    70,
+    83,
+    2339,
+    2455,
+    2463,
+    2464,
+    2465,
+    3046,
+    3161,
+    3162
+   ],
+   "arcs": 21
+  },
+  {
+   "path": "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/numpy/_core/numeric.py",
+   "module": "numpy._core.numeric",
+   "lines": [
+    227,
+    232,
+    233,
+    234,
+    798,
+    891,
+    892,
+    894,
+    896,
+    898
+   ],
+   "arcs": 13
+  },
+  {
+   "path": "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/numpy/_core/multiarray.py",
+   "module": "numpy._core.multiarray",
+   "lines": [
+    1135
+   ],
+   "arcs": 2
+  }
+ ],
+ "native_calls": [
+  {
+   "name": "numpy._core._multiarray_umath.correlate",
+   "count": 24,
+   "sites": [
+    "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/numpy/_core/numeric.py:898"
+   ]
+  },
+  {
+   "name": "numpy.add.reduce",
+   "count": 24,
+   "sites": [
+    "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/numpy/_core/fromnumeric.py:83"
+   ]
+  },
+  {
+   "name": "numpy.array",
+   "count": 48,
+   "sites": [
+    "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/numpy/_core/numeric.py:891"
+   ]
+  },
+  {
+   "name": "numpy.empty",
+   "count": 24,
+   "sites": [
+    "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/numpy/_core/numeric.py:232"
+   ]
+  },
+  {
+   "name": "numpy.maximum.reduce",
+   "count": 24,
+   "sites": [
+    "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/numpy/_core/fromnumeric.py:83"
+   ]
+  }
+ ]
+}

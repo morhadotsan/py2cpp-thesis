@@ -1,0 +1,175 @@
+{
+ "example": "kmeans_predict",
+ "setting": "F",
+ "label": "e7",
+ "trial": 1,
+ "run": "20261112-150236_F",
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "rtol": 1e-09,
+ "floor": 1e-12,
+ "max_repairs": 3,
+ "prompt_chars": 5454,
+ "attempts": [
+  {
+   "number": 1,
+   "stop_reason": "end_turn",
+   "served_by": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 4,
+    "output_tokens": 3525,
+    "cache_write_tokens": 2266,
+    "cache_read_tokens": 0
+   },
+   "cost_usd": 0.08185,
+   "seconds": 27.6,
+   "ok": true,
+   "tests": [
+    {
+     "case": "test/000",
+     "ok": true,
+     "reason": null,
+     "max_rel_error": 0.0
+    },
+    {
+     "case": "test/001",
+     "ok": true,
+     "reason": null,
+     "max_rel_error": 0.0
+    },
+    {
+     "case": "test/002",
+     "ok": true,
+     "reason": null,
+     "max_rel_error": 0.0
+    },
+    {
+     "case": "test/003",
+     "ok": true,
+     "reason": null,
+     "max_rel_error": 0.0
+    },
+    {
+     "case": "test/004",
+     "ok": true,
+     "reason": null,
+     "max_rel_error": 0.0
+    },
+    {
+     "case": "test/005",
+     "ok": true,
+     "reason": null,
+     "max_rel_error": 0.0
+    }
+   ],
+   "stage": "tests"
+  }
+ ],
+ "status": "accepted",
+ "error": null,
+ "holdout": {
+  "ok": true,
+  "status": "accepted",
+  "release_tests_ok": true,
+  "passed": 7,
+  "total": 7,
+  "results": [
+   {
+    "case": "holdout/000",
+    "ok": true,
+    "reason": null,
+    "max_rel_error": 0.0
+   },
+   {
+    "case": "holdout/001",
+    "ok": true,
+    "reason": null,
+    "max_rel_error": 0.0
+   },
+   {
+    "case": "holdout/002",
+    "ok": true,
+    "reason": null,
+    "max_rel_error": 0.0
+   },
+   {
+    "case": "holdout/003",
+    "ok": true,
+    "reason": null,
+    "max_rel_error": 0.0
+   },
+   {
+    "case": "holdout/004",
+    "ok": true,
+    "reason": null,
+    "max_rel_error": 0.0
+   },
+   {
+    "case": "holdout/005",
+    "ok": true,
+    "reason": null,
+    "max_rel_error": 0.0
+   },
+   {
+    "case": "holdout/006",
+    "ok": true,
+    "reason": null,
+    "max_rel_error": 0.0
+   }
+  ],
+  "bit_exact": {
+   "exact": 13,
+   "total": 13
+  },
+  "outside": {
+   "total": 5,
+   "correct": 0,
+   "rejected": 5,
+   "wrong": 0,
+   "crashed": 0,
+   "results": [
+    {
+     "case": "outside/000",
+     "python": "raised",
+     "outcome": "rejected",
+     "stderr": "exit code 1\nerror: X has wrong number of features"
+    },
+    {
+     "case": "outside/001",
+     "python": "raised",
+     "outcome": "rejected",
+     "stderr": "exit code 1\nerror: Input X contains NaN."
+    },
+    {
+     "case": "outside/002",
+     "python": "raised",
+     "outcome": "rejected",
+     "stderr": "exit code 1\nerror: Found array with 0 sample(s) while a minimum of 1 is required by KMeans."
+    },
+    {
+     "case": "outside/003",
+     "python": "raised",
+     "outcome": "rejected",
+     "stderr": "exit code 1\nerror: Input X contains infinity or a value too large for dtype('float64')."
+    },
+    {
+     "case": "outside/004",
+     "python": "raised",
+     "outcome": "rejected",
+     "stderr": "exit code 1\nerror: Expected 2D array, got 1D array instead"
+    }
+   ]
+  }
+ },
+ "totals": {
+  "attempts": 1,
+  "first_attempt_ok": true,
+  "tests_ok": true,
+  "holdout_ok": true,
+  "outside_wrong": 0,
+  "cost_usd": 0.0819,
+  "input_tokens": 2270,
+  "output_tokens": 3525,
+  "seconds": 27.6
+ }
+}

@@ -1,0 +1,205 @@
+{
+ "example": "kmeans_fit",
+ "setting": "F",
+ "label": "e7",
+ "trial": 1,
+ "run": "20261112-150413_F",
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "rtol": 1e-09,
+ "floor": 1e-12,
+ "max_repairs": 3,
+ "prompt_chars": 12307,
+ "attempts": [
+  {
+   "number": 1,
+   "stop_reason": "end_turn",
+   "served_by": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 4,
+    "output_tokens": 7815,
+    "cache_write_tokens": 5481,
+    "cache_read_tokens": 0
+   },
+   "cost_usd": 0.18372,
+   "seconds": 61.0,
+   "ok": true,
+   "tests": [
+    {
+     "case": "test/000",
+     "ok": true,
+     "reason": null,
+     "max_rel_error": 0.0
+    },
+    {
+     "case": "test/001",
+     "ok": true,
+     "reason": null,
+     "max_rel_error": 0.0
+    },
+    {
+     "case": "test/002",
+     "ok": true,
+     "reason": null,
+     "max_rel_error": 0.0
+    },
+    {
+     "case": "test/003",
+     "ok": true,
+     "reason": null,
+     "max_rel_error": 0.0
+    },
+    {
+     "case": "test/004",
+     "ok": true,
+     "reason": null,
+     "max_rel_error": 1.8675268379545043e-16
+    },
+    {
+     "case": "test/005",
+     "ok": true,
+     "reason": null,
+     "max_rel_error": 0.0
+    }
+   ],
+   "stage": "tests"
+  }
+ ],
+ "status": "accepted",
+ "error": null,
+ "holdout": {
+  "ok": true,
+  "status": "accepted",
+  "release_tests_ok": true,
+  "passed": 8,
+  "total": 8,
+  "results": [
+   {
+    "case": "holdout/000",
+    "ok": true,
+    "reason": null,
+    "max_rel_error": 0.0
+   },
+   {
+    "case": "holdout/001",
+    "ok": true,
+    "reason": null,
+    "max_rel_error": 0.0
+   },
+   {
+    "case": "holdout/002",
+    "ok": true,
+    "reason": null,
+    "max_rel_error": 0.0
+   },
+   {
+    "case": "holdout/003",
+    "ok": true,
+    "reason": null,
+    "max_rel_error": 0.0
+   },
+   {
+    "case": "holdout/004",
+    "ok": true,
+    "reason": null,
+    "max_rel_error": 0.0
+   },
+   {
+    "case": "holdout/005",
+    "ok": true,
+    "reason": null,
+    "max_rel_error": 0.0
+   },
+   {
+    "case": "holdout/006",
+    "ok": true,
+    "reason": null,
+    "max_rel_error": 0.0
+   },
+   {
+    "case": "holdout/007",
+    "ok": true,
+    "reason": null,
+    "max_rel_error": 0.0
+   }
+  ],
+  "bit_exact": {
+   "exact": 13,
+   "total": 14
+  },
+  "outside": {
+   "total": 9,
+   "correct": 0,
+   "rejected": 9,
+   "wrong": 0,
+   "crashed": 0,
+   "results": [
+    {
+     "case": "outside/000",
+     "python": "raised",
+     "outcome": "rejected",
+     "stderr": "exit code 1\nerror: n_samples should be >= n_clusters"
+    },
+    {
+     "case": "outside/001",
+     "python": "raised",
+     "outcome": "rejected",
+     "stderr": "exit code 1\nerror: X contains NaN or inf"
+    },
+    {
+     "case": "outside/002",
+     "python": "raised",
+     "outcome": "rejected",
+     "stderr": "exit code 1\nerror: init shape mismatch"
+    },
+    {
+     "case": "outside/003",
+     "python": "raised",
+     "outcome": "rejected",
+     "stderr": "exit code 1\nerror: X contains NaN or inf"
+    },
+    {
+     "case": "outside/004",
+     "python": "raised",
+     "outcome": "rejected",
+     "stderr": "exit code 1\nerror: init contains NaN or inf"
+    },
+    {
+     "case": "outside/005",
+     "python": "raised",
+     "outcome": "rejected",
+     "stderr": "exit code 1\nerror: max_iter must be >= 1"
+    },
+    {
+     "case": "outside/006",
+     "python": "raised",
+     "outcome": "rejected",
+     "stderr": "exit code 1\nerror: tol invalid"
+    },
+    {
+     "case": "outside/007",
+     "python": "raised",
+     "outcome": "rejected",
+     "stderr": "exit code 1\nerror: X must be 2-d"
+    },
+    {
+     "case": "outside/008",
+     "python": "raised",
+     "outcome": "rejected",
+     "stderr": "exit code 1\nerror: too few samples"
+    }
+   ]
+  }
+ },
+ "totals": {
+  "attempts": 1,
+  "first_attempt_ok": true,
+  "tests_ok": true,
+  "holdout_ok": true,
+  "outside_wrong": 0,
+  "cost_usd": 0.1837,
+  "input_tokens": 5485,
+  "output_tokens": 7815,
+  "seconds": 61.0
+ }
+}

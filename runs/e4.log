@@ -1,0 +1,26 @@
+own_numpy: done
+standard_scaler: done
+minmax_scaler: done
+euclidean_distances: done
+kmeans_predict: done
+silhouette_score: done
+kmeans_fit: done
+lab_normalise: done
+
+example               input    C++ -O2  -O3 native  Py cold  Py warm  warm/C++  Py default  compute  matches Python (max rel. error)
+own_numpy             small      0.003       0.004    0.076    0.000      0.09       0.001    0.000  True (0.0e+00), native True (0.0e+00)
+own_numpy             large      0.958       0.947    0.199    0.120      0.13       0.144    0.110  True (1.2e-10), native True (1.2e-10)
+standard_scaler       small      0.001       0.001    1.147    0.001      0.58       0.001    0.001  True (0.0e+00), native True (0.0e+00)
+standard_scaler       large      0.639       0.547    1.899    0.744      1.16       0.749    0.520  True (0.0e+00), native True (0.0e+00)
+minmax_scaler         small      0.001       0.001    1.174    0.001      0.42       0.001    0.000  True (0.0e+00), native True (8.5e-15)
+minmax_scaler         large      0.835       0.797    1.617    0.523      0.63       0.529    0.298  True (0.0e+00), native True (1.2e-09)
+euclidean_distances   small      0.001       0.001    1.136    0.001      0.67       0.001    0.000  True (5.5e-16), native True (5.5e-16)
+euclidean_distances   large      0.448       0.373    1.376    0.249      0.56       0.291    0.143  True (1.2e-15), native True (1.2e-15)
+kmeans_predict        small      0.001       0.001    1.328    0.001      0.58       0.001    0.000  True (0.0e+00), native True (0.0e+00)
+kmeans_predict        large      0.614       0.523    1.417    0.169      0.28       0.175    0.111  True (0.0e+00), native True (0.0e+00)
+silhouette_score      small      0.001       0.001    1.118    0.001      1.00       0.001    0.001  True (0.0e+00), native True (1.6e-16)
+silhouette_score      large      1.622       1.619    2.680    1.460      0.90       1.921    1.460  True (0.0e+00), native True (0.0e+00)
+kmeans_fit            small      0.001       0.001    1.206    0.005      4.50       0.005    0.005  True (0.0e+00), native True (0.0e+00)
+kmeans_fit            large      4.392       2.090    1.907    0.699      0.16       0.770    0.682  True (0.0e+00), native True (0.0e+00)
+lab_normalise         small      0.001       0.001    0.084    0.001      0.45       0.001    0.000  True (0.0e+00), native True (0.0e+00)
+lab_normalise         large      2.453       2.251    0.947    0.865      0.35       0.866    0.805  True (0.0e+00), native True (0.0e+00)

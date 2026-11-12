@@ -1,0 +1,1 @@
+ValueError: normalise needs a 2-d array with at least 2 rows

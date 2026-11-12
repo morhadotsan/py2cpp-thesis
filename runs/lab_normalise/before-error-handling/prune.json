@@ -1,0 +1,432 @@
+{
+ "example": "lab_normalise",
+ "model_for_tokens": "claude-opus-5-5",
+ "exclude": [
+  "sklearn._config.*",
+  "sklearn.utils._param_validation.*",
+  "sklearn.utils._tags.*",
+  "sklearn.utils._set_output.*",
+  "sklearn.utils._metadata_requests.*",
+  "sklearn.callback.*",
+  "*.__sklearn_tags__",
+  "sklearn.base.BaseEstimator.*",
+  "sklearn.base._fit_context",
+  "sklearn.utils.validation.*",
+  "sklearn.utils._dataframe.*",
+  "sklearn.utils._array_api.*",
+  "sklearn.externals.array_api_compat.*",
+  "sklearn.utils.parallel.*",
+  "*_dispatcher",
+  "numpy._core.multiarray.*",
+  "numpy._core._ufunc_config.*"
+ ],
+ "overrides": {},
+ "sizes": {
+  "a_all_files": {
+   "lines": 22306,
+   "chars": 732969,
+   "tokens": 283673
+  },
+  "b_whole_functions": {
+   "lines": 463,
+   "chars": 17345,
+   "tokens": 7686
+  },
+  "c0_strict": {
+   "lines": 405,
+   "chars": 16354,
+   "tokens": 7254
+  },
+  "c_pruned": {
+   "lines": 418,
+   "chars": 16891,
+   "tokens": 7432
+  }
+ },
+ "kept_functions": [
+  "target.run",
+  "labnorm._centre",
+  "labnorm._spread",
+  "labnorm._soft_clip",
+  "labnorm.normalise",
+  "numpy._core.fromnumeric._wrapreduction_any_all",
+  "numpy._core.fromnumeric.partition",
+  "numpy._core.fromnumeric.sort",
+  "numpy._core.fromnumeric.all",
+  "numpy._core.fromnumeric.mean",
+  "numpy.lib._function_base_impl._ureduce",
+  "numpy.lib._function_base_impl.median",
+  "numpy.lib._function_base_impl._median",
+  "numpy._core.numerictypes.issubclass_",
+  "numpy._core.numerictypes.issubdtype",
+  "numpy._core._methods._any",
+  "numpy._core._methods._count_reduce_items",
+  "numpy._core._methods._mean",
+  "numpy.lib._utils_impl._median_nancheck",
+  "numpy.ma.core.isMaskedArray"
+ ],
+ "excluded_functions": [
+  "numpy._core.fromnumeric._all_dispatcher",
+  "numpy._core.fromnumeric._mean_dispatcher",
+  "numpy._core.fromnumeric._partition_dispatcher",
+  "numpy._core.fromnumeric._sort_dispatcher",
+  "numpy._core.multiarray.empty_like",
+  "numpy.lib._function_base_impl._median_dispatcher"
+ ],
+ "branches": [
+  {
+   "id": "labnorm:42",
+   "function": "labnorm.normalise",
+   "kind": "config",
+   "condition": "X.ndim != 2 or X.shape[0] < 2",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "labnorm:44",
+   "function": "labnorm.normalise",
+   "kind": "data",
+   "condition": "not np.all(np.isfinite(X))",
+   "action": "keep",
+   "lines": 1
+  },
+  {
+   "id": "numpy._core.fromnumeric:92",
+   "function": "numpy._core.fromnumeric._wrapreduction_any_all",
+   "kind": "config",
+   "condition": "type(obj) is not mu.ndarray",
+   "action": "prune",
+   "lines": 6
+  },
+  {
+   "id": "numpy._core.fromnumeric:839",
+   "function": "numpy._core.fromnumeric.partition",
+   "kind": "config",
+   "condition": "not (axis is None)",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "numpy._core.fromnumeric:1097",
+   "function": "numpy._core.fromnumeric.sort",
+   "kind": "config",
+   "condition": "axis is None",
+   "action": "prune",
+   "lines": 2
+  },
+  {
+   "id": "numpy._core.fromnumeric:1103",
+   "function": "numpy._core.fromnumeric.sort",
+   "kind": "config",
+   "condition": "descending is not np._NoValue",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "numpy._core.fromnumeric:3851",
+   "function": "numpy._core.fromnumeric.mean",
+   "kind": "config",
+   "condition": "keepdims is not np._NoValue",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "numpy._core.fromnumeric:3853",
+   "function": "numpy._core.fromnumeric.mean",
+   "kind": "config",
+   "condition": "where is not np._NoValue",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "numpy._core.fromnumeric:3855",
+   "function": "numpy._core.fromnumeric.mean",
+   "kind": "config",
+   "condition": "type(a) is not mu.ndarray",
+   "action": "prune",
+   "lines": 6
+  },
+  {
+   "id": "numpy.lib._function_base_impl:3859",
+   "function": "numpy.lib._function_base_impl._ureduce",
+   "kind": "config",
+   "condition": "keepdims is np._NoValue",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "numpy.lib._function_base_impl:3863",
+   "function": "numpy.lib._function_base_impl._ureduce",
+   "kind": "config",
+   "condition": "axis is not None",
+   "action": "prune",
+   "lines": 26
+  },
+  {
+   "id": "numpy.lib._function_base_impl:3890",
+   "function": "numpy.lib._function_base_impl._ureduce",
+   "kind": "config",
+   "condition": "keepdims and out is not None",
+   "action": "prune",
+   "lines": 2
+  },
+  {
+   "id": "numpy.lib._function_base_impl:3896",
+   "function": "numpy.lib._function_base_impl._ureduce",
+   "kind": "config",
+   "condition": "out is not None",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "numpy.lib._function_base_impl:3899",
+   "function": "numpy.lib._function_base_impl._ureduce",
+   "kind": "config",
+   "condition": "keepdims",
+   "action": "prune",
+   "lines": 7
+  },
+  {
+   "id": "numpy.lib._function_base_impl:4013",
+   "function": "numpy.lib._function_base_impl._median",
+   "kind": "config",
+   "condition": "not (axis is None)",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "numpy.lib._function_base_impl:4026",
+   "function": "numpy.lib._function_base_impl._median",
+   "kind": "config",
+   "condition": "overwrite_input",
+   "action": "prune",
+   "lines": 6
+  },
+  {
+   "id": "numpy.lib._function_base_impl:4037",
+   "function": "numpy.lib._function_base_impl._median",
+   "kind": "data",
+   "condition": "part.shape == ()",
+   "action": "keep",
+   "lines": 1
+  },
+  {
+   "id": "numpy._core.numerictypes:479",
+   "function": "numpy._core.numerictypes.issubdtype",
+   "kind": "config",
+   "condition": "not issubclass_(arg2, generic)",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "numpy._core._methods:62",
+   "function": "numpy._core._methods._any",
+   "kind": "config",
+   "condition": "not (where is True)",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "numpy._core._methods:90",
+   "function": "numpy._core._methods._count_reduce_items",
+   "kind": "config",
+   "condition": "not (where is True)",
+   "action": "prune",
+   "lines": 4
+  },
+  {
+   "id": "numpy._core._methods:122",
+   "function": "numpy._core._methods._mean",
+   "kind": "config",
+   "condition": "rcount == 0 if where is True else umr_any(rcount == 0, axis=None)",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "numpy._core._methods:127",
+   "function": "numpy._core._methods._mean",
+   "kind": "config",
+   "condition": "issubclass(arr.dtype.type, (nt.integer, nt.bool))",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "numpy._core._methods:129",
+   "function": "numpy._core._methods._mean",
+   "kind": "config",
+   "condition": "issubclass(arr.dtype.type, nt.float16)",
+   "action": "prune",
+   "lines": 2
+  },
+  {
+   "id": "numpy._core._methods:134",
+   "function": "numpy._core._methods._mean",
+   "kind": "config",
+   "condition": "isinstance(ret, mu.ndarray)",
+   "action": "prune",
+   "lines": 4
+  },
+  {
+   "id": "numpy._core._methods:140",
+   "function": "numpy._core._methods._mean",
+   "kind": "config",
+   "condition": "is_float16_result",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "numpy._core._methods:144",
+   "function": "numpy._core._methods._mean",
+   "kind": "config",
+   "condition": "not (hasattr(ret, 'dtype'))",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "numpy.lib._utils_impl:429",
+   "function": "numpy.lib._utils_impl._median_nancheck",
+   "kind": "data",
+   "condition": "data.size == 0",
+   "action": "keep",
+   "lines": 1
+  },
+  {
+   "id": "numpy.lib._utils_impl:435",
+   "function": "numpy.lib._utils_impl._median_nancheck",
+   "kind": "data",
+   "condition": "np.ma.isMaskedArray(n)",
+   "action": "keep",
+   "lines": 1
+  },
+  {
+   "id": "numpy.lib._utils_impl:442",
+   "function": "numpy.lib._utils_impl._median_nancheck",
+   "kind": "data",
+   "condition": "not (not n.any())",
+   "action": "keep",
+   "lines": 6
+  }
+ ],
+ "compiled_functions": [
+  {
+   "name": "numpy.absolute",
+   "signature": "(x, /, out=None, *, where=True, casting='same_kind', order='K', dtype=None, subok=True, signature=None)",
+   "doc": "absolute(x, /, out=None, *, where=True, casting='same_kind', order='K', dtype=None, subok=True[, signature])\n\nCalculate the absolute value element-wise.",
+   "source": false
+  },
+  {
+   "name": "numpy.add.reduce",
+   "signature": "(array, /, axis=0, dtype=None, out=None, **kwargs)",
+   "doc": "reduce(array, axis=0, dtype=None, out=None, keepdims=False, initial=<no value>, where=True)\n\nReduces `array`'s dimension by one, by applying ufunc along one axis.",
+   "source": true
+  },
+  {
+   "name": "numpy.asanyarray",
+   "signature": "(a, dtype=None, order=None, *, device=None, copy=None, like=None)",
+   "doc": "asanyarray(a, dtype=None, order=None, *, device=None, copy=None, like=None)\n\nConvert the input to an ndarray, but pass ndarray subclasses through.",
+   "source": false
+  },
+  {
+   "name": "numpy.asarray",
+   "signature": "(a, dtype=None, order=None, *, device=None, copy=None, like=None)",
+   "doc": "asarray(a, dtype=None, order=None, *, device=None, copy=None, like=None)\n\nConvert the input to an array.",
+   "source": false
+  },
+  {
+   "name": "numpy.bool.any",
+   "signature": "(self, /, axis=None, out=None, keepdims=False, *, where=True)",
+   "doc": "Scalar method identical to `ndarray.any`.",
+   "source": false
+  },
+  {
+   "name": "numpy.copyto",
+   "signature": "(dst, src, casting='same_kind', where=True)",
+   "doc": "copyto(dst, src, casting='same_kind', where=True)\n\nCopies values from one array to another, broadcasting as necessary.",
+   "source": false
+  },
+  {
+   "name": "numpy.empty_like",
+   "signature": "(prototype, /, dtype=None, order='K', subok=True, shape=None, *, device=None)",
+   "doc": "Return a new array with the same shape and type as a given array.\n\nParameters",
+   "source": false
+  },
+  {
+   "name": "numpy.isfinite",
+   "signature": "(x, /, out=None, *, where=True, casting='same_kind', order='K', dtype=None, subok=True, signature=None)",
+   "doc": "isfinite(x, /, out=None, *, where=True, casting='same_kind', order='K', dtype=None, subok=True[, signature])\n\nTest element-wise for finiteness (not infinity and not Not a Number).",
+   "source": false
+  },
+  {
+   "name": "numpy.isnan",
+   "signature": "(x, /, out=None, *, where=True, casting='same_kind', order='K', dtype=None, subok=True, signature=None)",
+   "doc": "isnan(x, /, out=None, *, where=True, casting='same_kind', order='K', dtype=None, subok=True[, signature])\n\nTest element-wise for NaN and return result as a boolean array.",
+   "source": false
+  },
+  {
+   "name": "numpy.lib.array_utils.normalize_axis_index",
+   "signature": null,
+   "doc": "normalize_axis_index(axis, ndim, msg_prefix=None)\n\nNormalizes an axis index, `axis`, such that is a valid positive index into",
+   "source": false
+  },
+  {
+   "name": "numpy.log1p",
+   "signature": "(x, /, out=None, *, where=True, casting='same_kind', order='K', dtype=None, subok=True, signature=None)",
+   "doc": "log1p(x, /, out=None, *, where=True, casting='same_kind', order='K', dtype=None, subok=True[, signature])\n\nReturn the natural logarithm of one plus the input array, element-wise.",
+   "source": false
+  },
+  {
+   "name": "numpy.logical_and",
+   "signature": "(x1, x2, /, out=None, *, where=True, casting='same_kind', order='K', dtype=None, subok=True, signature=None)",
+   "doc": "logical_and(x1, x2, /, out=None, *, where=True, casting='same_kind', order='K', dtype=None, subok=True[, signature])\n\nCompute the truth value of x1 AND x2 element-wise.",
+   "source": false
+  },
+  {
+   "name": "numpy.logical_and.reduce",
+   "signature": "(array, /, axis=0, dtype=None, out=None, **kwargs)",
+   "doc": "reduce(array, axis=0, dtype=None, out=None, keepdims=False, initial=<no value>, where=True)\n\nReduces `array`'s dimension by one, by applying ufunc along one axis.",
+   "source": false
+  },
+  {
+   "name": "numpy.logical_or.reduce",
+   "signature": "(array, /, axis=0, dtype=None, out=None, **kwargs)",
+   "doc": "reduce(array, axis=0, dtype=None, out=None, keepdims=False, initial=<no value>, where=True)\n\nReduces `array`'s dimension by one, by applying ufunc along one axis.",
+   "source": false
+  },
+  {
+   "name": "numpy.ndarray.copy",
+   "signature": "(self, /, order='C')",
+   "doc": "a.copy(order='C')\n\nReturn a copy of the array.",
+   "source": false
+  },
+  {
+   "name": "numpy.ndarray.flatten",
+   "signature": "(self, /, order='C')",
+   "doc": "a.flatten(order='C')\n\nReturn a copy of the array collapsed into one dimension.",
+   "source": false
+  },
+  {
+   "name": "numpy.ndarray.partition",
+   "signature": "(self, kth, /, axis=-1, kind='introselect', order=None)",
+   "doc": "a.partition(kth, axis=-1, kind='introselect', order=None)\n\nPartially sorts the elements in the array in such a way that the value of",
+   "source": false
+  },
+  {
+   "name": "numpy.ndarray.sort",
+   "signature": "(self, /, axis=-1, kind=None, order=None, *, stable=None, descending=None)",
+   "doc": "a.sort(axis=-1, kind=None, order=None, *, stable=None, descending=None)\n\nSort an array in-place. Refer to `numpy.sort` for full documentation.",
+   "source": false
+  },
+  {
+   "name": "numpy.ndarray.take",
+   "signature": "(self, indices, /, axis=None, out=None, mode='raise')",
+   "doc": "a.take(indices, axis=None, out=None, mode='raise')\n\nReturn an array formed from the elements of `a` at the given indices.",
+   "source": false
+  },
+  {
+   "name": "numpy.sign",
+   "signature": "(x, /, out=None, *, where=True, casting='same_kind', order='K', dtype=None, subok=True, signature=None)",
+   "doc": "sign(x, /, out=None, *, where=True, casting='same_kind', order='K', dtype=None, subok=True[, signature])\n\nReturns an element-wise indication of the sign of a number.",
+   "source": false
+  }
+ ]
+}

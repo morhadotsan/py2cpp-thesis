@@ -1,0 +1,1 @@
+ValueError: The shape of the initial centers (3, 2) does not match the number of features of the data 3.

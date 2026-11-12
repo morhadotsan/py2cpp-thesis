@@ -1,0 +1,1 @@
+ValueError: Number of labels is 1. Valid values are 2 to n_samples - 1 (inclusive)

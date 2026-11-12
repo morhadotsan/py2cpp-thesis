@@ -1,0 +1,309 @@
+{
+ "example": "kmeans_predict@one",
+ "model_for_tokens": "claude-opus-5-5",
+ "exclude": [
+  "sklearn._config.*",
+  "sklearn.utils._param_validation.*",
+  "sklearn.utils._tags.*",
+  "sklearn.utils._set_output.*",
+  "sklearn.utils._metadata_requests.*",
+  "sklearn.callback.*",
+  "*.__sklearn_tags__",
+  "sklearn.base.BaseEstimator.*",
+  "sklearn.base._fit_context",
+  "sklearn.utils.validation.*",
+  "sklearn.utils._dataframe.*",
+  "sklearn.utils._array_api.*",
+  "sklearn.externals.array_api_compat.*",
+  "sklearn.utils.parallel.*",
+  "*_dispatcher",
+  "numpy._core.multiarray.*",
+  "numpy._core._ufunc_config.*"
+ ],
+ "overrides": {},
+ "sizes": {
+  "a_all_files": {
+   "lines": 23508,
+   "chars": 792655,
+   "tokens": 300148
+  },
+  "b_whole_functions": {
+   "lines": 1079,
+   "chars": 43388,
+   "tokens": 17658
+  },
+  "c0_strict": {
+   "lines": 662,
+   "chars": 27651,
+   "tokens": 11459
+  },
+  "c_pruned": {
+   "lines": 662,
+   "chars": 27651,
+   "tokens": 11459
+  }
+ },
+ "kept_functions": [
+  "target.run",
+  "sklearn.cluster._kmeans._labels_inertia",
+  "sklearn.cluster._kmeans._BaseKMeans.__init__",
+  "sklearn.cluster._kmeans._BaseKMeans._check_test_data",
+  "sklearn.cluster._kmeans._BaseKMeans.predict",
+  "sklearn.cluster._kmeans.KMeans.__init__",
+  "scipy._lib._sparse.issparse",
+  "numpy._core.numerictypes._preprocess_dtype",
+  "numpy._core.numerictypes.isdtype",
+  "numpy._core.fromnumeric._wrapreduction",
+  "numpy._core.fromnumeric.sum",
+  "numpy._core.numeric.ones",
+  "numpy._core.numeric.full",
+  "sklearn.utils.extmath.row_norms",
+  "numpy._core.einsumfunc.einsum"
+ ],
+ "excluded_functions": [
+  "numpy._core._ufunc_config.errstate.__enter__",
+  "numpy._core._ufunc_config.errstate.__exit__",
+  "numpy._core._ufunc_config.errstate.__init__",
+  "numpy._core.einsumfunc._einsum_dispatcher",
+  "numpy._core.fromnumeric._sum_dispatcher",
+  "numpy._core.multiarray.copyto",
+  "sklearn._config._get_threadlocal_config",
+  "sklearn._config.get_config",
+  "sklearn.base.BaseEstimator.__sklearn_tags__",
+  "sklearn.base.ClusterMixin.__sklearn_tags__",
+  "sklearn.base.TransformerMixin.__sklearn_tags__",
+  "sklearn.cluster._kmeans._BaseKMeans.__sklearn_tags__",
+  "sklearn.externals.array_api_compat.common._helpers._check_device",
+  "sklearn.externals.array_api_compat.numpy._aliases.asarray",
+  "sklearn.utils._array_api._asarray_with_order",
+  "sklearn.utils._array_api._is_numpy_namespace",
+  "sklearn.utils._array_api.get_namespace",
+  "sklearn.utils._tags.get_tags",
+  "sklearn.utils.parallel._get_threadpool_controller",
+  "sklearn.utils.parallel._threadpool_controller_decorator",
+  "sklearn.utils.validation._assert_all_finite",
+  "sklearn.utils.validation._check_estimator_name",
+  "sklearn.utils.validation._check_feature_names",
+  "sklearn.utils.validation._check_n_features",
+  "sklearn.utils.validation._ensure_no_complex_data",
+  "sklearn.utils.validation._get_feature_names",
+  "sklearn.utils.validation._is_extension_array_dtype",
+  "sklearn.utils.validation._is_fitted",
+  "sklearn.utils.validation._num_features",
+  "sklearn.utils.validation._num_samples",
+  "sklearn.utils.validation._nw_into_df_or_series",
+  "sklearn.utils.validation.check_array",
+  "sklearn.utils.validation.check_is_fitted",
+  "sklearn.utils.validation.validate_data"
+ ],
+ "branches": [
+  {
+   "id": "sklearn.cluster._kmeans:802",
+   "function": "sklearn.cluster._kmeans._labels_inertia",
+   "kind": "config",
+   "condition": "sp.issparse(X)",
+   "action": "prune",
+   "lines": 2
+  },
+  {
+   "id": "sklearn.cluster._kmeans:821",
+   "function": "sklearn.cluster._kmeans._labels_inertia",
+   "kind": "config",
+   "condition": "return_inertia",
+   "action": "prune",
+   "lines": 2
+  },
+  {
+   "id": "numpy._core.numerictypes:319",
+   "function": "numpy._core.numerictypes._preprocess_dtype",
+   "kind": "config",
+   "condition": "isinstance(dtype, ndarray) or dtype not in allTypes.values()",
+   "action": "prune",
+   "lines": 6
+  },
+  {
+   "id": "numpy._core.numerictypes:372",
+   "function": "numpy._core.numerictypes.isdtype",
+   "kind": "error",
+   "condition": "_PreprocessDTypeError never raised",
+   "action": "prune",
+   "lines": 4
+  },
+  {
+   "id": "numpy._core.numerictypes:383",
+   "function": "numpy._core.numerictypes.isdtype",
+   "kind": "config",
+   "condition": "kind == 'bool'",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "numpy._core.numerictypes:385",
+   "function": "numpy._core.numerictypes.isdtype",
+   "kind": "config",
+   "condition": "kind == 'signed integer'",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "numpy._core.numerictypes:387",
+   "function": "numpy._core.numerictypes.isdtype",
+   "kind": "config",
+   "condition": "kind == 'unsigned integer'",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "numpy._core.numerictypes:389",
+   "function": "numpy._core.numerictypes.isdtype",
+   "kind": "config",
+   "condition": "kind == 'integral'",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "numpy._core.numerictypes:394",
+   "function": "numpy._core.numerictypes.isdtype",
+   "kind": "config",
+   "condition": "not (kind == 'complex floating')",
+   "action": "prune",
+   "lines": 20
+  },
+  {
+   "id": "numpy._core.fromnumeric:71",
+   "function": "numpy._core.fromnumeric._wrapreduction",
+   "kind": "config",
+   "condition": "type(obj) is not mu.ndarray",
+   "action": "prune",
+   "lines": 11
+  },
+  {
+   "id": "numpy._core.fromnumeric:2457",
+   "function": "numpy._core.fromnumeric.sum",
+   "kind": "config",
+   "condition": "isinstance(a, _gentype)",
+   "action": "prune",
+   "lines": 5
+  },
+  {
+   "id": "numpy._core.numeric:228",
+   "function": "numpy._core.numeric.ones",
+   "kind": "config",
+   "condition": "like is not None",
+   "action": "prune",
+   "lines": 3
+  },
+  {
+   "id": "numpy._core.numeric:378",
+   "function": "numpy._core.numeric.full",
+   "kind": "config",
+   "condition": "like is not None",
+   "action": "prune",
+   "lines": 3
+  },
+  {
+   "id": "numpy._core.numeric:383",
+   "function": "numpy._core.numeric.full",
+   "kind": "config",
+   "condition": "dtype is None",
+   "action": "prune",
+   "lines": 2
+  },
+  {
+   "id": "sklearn.utils.extmath:81",
+   "function": "sklearn.utils.extmath.row_norms",
+   "kind": "config",
+   "condition": "sparse.issparse(X)",
+   "action": "prune",
+   "lines": 4
+  },
+  {
+   "id": "sklearn.utils.extmath:92",
+   "function": "sklearn.utils.extmath.row_norms",
+   "kind": "config",
+   "condition": "not (_is_numpy_namespace(xp))",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "sklearn.utils.extmath:94",
+   "function": "sklearn.utils.extmath.row_norms",
+   "kind": "config",
+   "condition": "not squared",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "numpy._core.einsumfunc:1607",
+   "function": "numpy._core.einsumfunc.einsum",
+   "kind": "config",
+   "condition": "specified_out",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "numpy._core.einsumfunc:1612",
+   "function": "numpy._core.einsumfunc.einsum",
+   "kind": "config",
+   "condition": "not (optimize is False)",
+   "action": "prune",
+   "lines": 36
+  }
+ ],
+ "compiled_functions": [
+  {
+   "name": "numpy._core._multiarray_umath.c_einsum",
+   "signature": null,
+   "doc": "c_einsum(subscripts, *operands, out=None, dtype=None, order='K',\n       casting='safe')\n",
+   "source": false
+  },
+  {
+   "name": "numpy.add",
+   "signature": "(x1, x2, /, out=None, *, where=True, casting='same_kind', order='K', dtype=None, subok=True, signature=None)",
+   "doc": "add(x1, x2, /, out=None, *, where=True, casting='same_kind', order='K', dtype=None, subok=True[, signature])\n\nAdd arguments element-wise.",
+   "source": false
+  },
+  {
+   "name": "numpy.add.reduce",
+   "signature": "(array, /, axis=0, dtype=None, out=None, **kwargs)",
+   "doc": "reduce(array, axis=0, dtype=None, out=None, keepdims=False, initial=<no value>, where=True)\n\nReduces `array`'s dimension by one, by applying ufunc along one axis.",
+   "source": true
+  },
+  {
+   "name": "numpy.asarray",
+   "signature": "(a, dtype=None, order=None, *, device=None, copy=None, like=None)",
+   "doc": "asarray(a, dtype=None, order=None, *, device=None, copy=None, like=None)\n\nConvert the input to an array.",
+   "source": false
+  },
+  {
+   "name": "numpy.copyto",
+   "signature": "(dst, src, casting='same_kind', where=True)",
+   "doc": "copyto(dst, src, casting='same_kind', where=True)\n\nCopies values from one array to another, broadcasting as necessary.",
+   "source": false
+  },
+  {
+   "name": "numpy.empty",
+   "signature": "(shape, dtype=None, order='C', *, device=None, like=None)",
+   "doc": "empty(shape, dtype=None, order='C', *, device=None, like=None)\n\nReturn a new array of given shape and type, without initializing entries.",
+   "source": false
+  },
+  {
+   "name": "numpy.zeros",
+   "signature": "(shape, dtype=None, order='C', *, device=None, like=None)",
+   "doc": "zeros(shape, dtype=None, order='C', *, device=None, like=None)\n\nReturn a new array of given shape and type, filled with zeros.",
+   "source": false
+  },
+  {
+   "name": "sklearn.cluster._k_means_common._inertia_dense",
+   "signature": "(X, sample_weight, centers, labels, n_threads, single_label=-1)",
+   "doc": "Compute inertia for dense input data\n\nSum of squared distance between each sample and its assigned center.\n\nIf single_label is >= 0, the inertia is computed only for that label.",
+   "source": true
+  },
+  {
+   "name": "sklearn.cluster._k_means_lloyd.lloyd_iter_chunked_dense",
+   "signature": "(X, sample_weight, centers_old, centers_new, weight_in_clusters, labels, center_shift, n_threads, update_centers=True)",
+   "doc": "Single iteration of K-means lloyd algorithm with dense input.\n\nUpdate labels and centers (inplace), for one iteration, distributed\nover data chunks.\n\nParameters\n----------\nX : ndarray of shape (n_samples, n_features), dtype=floating\n    The observations to cluster.\n\nsample_weight : ndarray of shape (n_samples,), dtype=floating\n    The weights for each observation in X.\n\ncenters_old : ndarray of shape (n_clusters, n_features), dtype=floating\n    Centers before previous iteration, placeholder for the centers after\n    previous iteration.\n\ncenters_new : ndarray of shape (n_clusters, n_features), dtype=floating\n    Centers after previous iteration, placeholder for the new centers\n    computed during this iteration. `centers_new` can be `None` if\n    `update_centers` is False.\n\nweight_in_clusters : ndarray of shape (n_clusters,), dtype=floating\n    Placeholder for the sums of the weights of every observation assigned\n    to each center. `weight_in_clusters` can be `None` if `update_centers`",
+   "source": true
+  }
+ ]
+}

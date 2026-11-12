@@ -1,0 +1,1499 @@
+{
+ "example": "kmeans_fit",
+ "model_for_tokens": "claude-opus-5-5",
+ "exclude": [
+  "sklearn._config.*",
+  "sklearn.utils._tags.*",
+  "sklearn.utils._set_output.*",
+  "sklearn.utils._metadata_requests.*",
+  "sklearn.callback.*",
+  "*.__sklearn_tags__",
+  "sklearn.base.BaseEstimator.__getstate__",
+  "sklearn.utils._dataframe.*",
+  "sklearn.utils._array_api.*",
+  "sklearn.externals.array_api_compat.*",
+  "sklearn.utils.parallel.*",
+  "*_dispatcher",
+  "numpy._core.multiarray.*",
+  "numpy._core._ufunc_config.*"
+ ],
+ "overrides": {},
+ "sizes": {
+  "a_all_files": {
+   "lines": 25770,
+   "chars": 861995,
+   "tokens": 326261
+  },
+  "b_whole_functions": {
+   "lines": 2241,
+   "chars": 99124,
+   "tokens": 39915
+  },
+  "c0_strict": {
+   "lines": 1582,
+   "chars": 74075,
+   "tokens": 30220
+  },
+  "c_pruned": {
+   "lines": 1657,
+   "chars": 80877,
+   "tokens": 32703
+  }
+ },
+ "kept_functions": [
+  "target.run",
+  "sklearn.cluster._kmeans._tolerance",
+  "sklearn.cluster._kmeans._kmeans_single_lloyd",
+  "sklearn.cluster._kmeans._BaseKMeans.__init__",
+  "sklearn.cluster._kmeans._BaseKMeans._check_params_vs_input",
+  "sklearn.cluster._kmeans._BaseKMeans._check_mkl_vcomp",
+  "sklearn.cluster._kmeans._BaseKMeans._validate_center_shape",
+  "sklearn.cluster._kmeans._BaseKMeans._init_centroids",
+  "sklearn.cluster._kmeans.KMeans.__init__",
+  "sklearn.cluster._kmeans.KMeans._check_params_vs_input",
+  "sklearn.cluster._kmeans.KMeans.fit",
+  "sklearn.base.BaseEstimator._get_param_names",
+  "sklearn.base.BaseEstimator.get_params",
+  "sklearn.base.BaseEstimator._validate_params",
+  "sklearn.base._fit_context",
+  "sklearn.utils._param_validation.validate_parameter_constraints",
+  "sklearn.utils._param_validation.make_constraint",
+  "sklearn.utils._param_validation._Constraint.__init__",
+  "sklearn.utils._param_validation._InstancesOf.__init__",
+  "sklearn.utils._param_validation._InstancesOf.is_satisfied_by",
+  "sklearn.utils._param_validation._NoneConstraint.is_satisfied_by",
+  "sklearn.utils._param_validation.Options.is_satisfied_by",
+  "sklearn.utils._param_validation.Interval.__init__",
+  "sklearn.utils._param_validation.Interval._check_params",
+  "sklearn.utils._param_validation.Interval.__contains__",
+  "sklearn.utils._param_validation.Interval.is_satisfied_by",
+  "sklearn.utils._param_validation._ArrayLikes.is_satisfied_by",
+  "sklearn.utils._param_validation._Callables.is_satisfied_by",
+  "sklearn.utils._param_validation._RandomStates.__init__",
+  "sklearn.utils._param_validation._RandomStates.is_satisfied_by",
+  "sklearn.utils._param_validation._Booleans.__init__",
+  "sklearn.utils._param_validation._Booleans.is_satisfied_by",
+  "sklearn.utils._param_validation._VerboseHelper.__init__",
+  "sklearn.utils._param_validation._VerboseHelper.is_satisfied_by",
+  "sklearn.utils.validation._nw_into_df_or_series",
+  "sklearn.utils.validation._assert_all_finite",
+  "sklearn.utils.validation._is_arraylike",
+  "sklearn.utils.validation._is_arraylike_not_scalar",
+  "sklearn.utils.validation._num_features",
+  "sklearn.utils.validation._num_samples",
+  "sklearn.utils.validation._ensure_no_complex_data",
+  "sklearn.utils.validation._check_estimator_name",
+  "sklearn.utils.validation._is_extension_array_dtype",
+  "sklearn.utils.validation.check_array",
+  "sklearn.utils.validation.check_random_state",
+  "sklearn.utils.validation._check_sample_weight",
+  "sklearn.utils.validation._get_feature_names",
+  "sklearn.utils.validation._check_feature_names",
+  "sklearn.utils.validation._check_n_features",
+  "sklearn.utils.validation.validate_data",
+  "scipy._lib._sparse.issparse",
+  "numpy._core.numeric.zeros_like",
+  "numpy._core.numeric.ones",
+  "numpy._core.numeric.full",
+  "numpy._core.numeric.isscalar",
+  "numpy._core.numeric.array_equal",
+  "numpy._core.numerictypes._preprocess_dtype",
+  "numpy._core.numerictypes.isdtype",
+  "numpy._core.fromnumeric._wrapit",
+  "numpy._core.fromnumeric._wrapfunc",
+  "numpy._core.fromnumeric._wrapreduction",
+  "numpy._core.fromnumeric._wrapreduction_any_all",
+  "numpy._core.fromnumeric.argpartition",
+  "numpy._core.fromnumeric.argmax",
+  "numpy._core.fromnumeric.sum",
+  "numpy._core.fromnumeric.all",
+  "numpy._core.fromnumeric.max",
+  "numpy._core.fromnumeric.mean",
+  "numpy._core.fromnumeric.var",
+  "numpy._core._methods._sum",
+  "numpy._core._methods._all",
+  "numpy._core._methods._count_reduce_items",
+  "numpy._core._methods._mean",
+  "numpy._core._methods._var",
+  "sklearn.utils.extmath.row_norms",
+  "numpy._core.einsumfunc.einsum"
+ ],
+ "excluded_functions": [
+  "numpy._core._ufunc_config.errstate.__enter__",
+  "numpy._core._ufunc_config.errstate.__exit__",
+  "numpy._core._ufunc_config.errstate.__init__",
+  "numpy._core.einsumfunc._einsum_dispatcher",
+  "numpy._core.fromnumeric._all_dispatcher",
+  "numpy._core.fromnumeric._argmax_dispatcher",
+  "numpy._core.fromnumeric._argpartition_dispatcher",
+  "numpy._core.fromnumeric._max_dispatcher",
+  "numpy._core.fromnumeric._mean_dispatcher",
+  "numpy._core.fromnumeric._sum_dispatcher",
+  "numpy._core.fromnumeric._var_dispatcher",
+  "numpy._core.multiarray.copyto",
+  "numpy._core.multiarray.empty_like",
+  "numpy._core.multiarray.may_share_memory",
+  "numpy._core.multiarray.where",
+  "numpy._core.numeric._array_equal_dispatcher",
+  "numpy._core.numeric._zeros_like_dispatcher",
+  "sklearn._config._get_threadlocal_config",
+  "sklearn._config.config_context",
+  "sklearn._config.get_config",
+  "sklearn._config.set_config",
+  "sklearn.base.BaseEstimator.__sklearn_tags__",
+  "sklearn.base.ClusterMixin.__sklearn_tags__",
+  "sklearn.base.TransformerMixin.__sklearn_tags__",
+  "sklearn.callback._callback_support.callback_management_context",
+  "sklearn.cluster._kmeans._BaseKMeans.__sklearn_tags__",
+  "sklearn.externals.array_api_compat._internal.get_xp",
+  "sklearn.externals.array_api_compat.common._aliases.ones",
+  "sklearn.externals.array_api_compat.common._helpers._check_device",
+  "sklearn.externals.array_api_compat.numpy._aliases.asarray",
+  "sklearn.utils._array_api._asarray_with_order",
+  "sklearn.utils._array_api._check_array_api_dispatch",
+  "sklearn.utils._array_api._is_numpy_namespace",
+  "sklearn.utils._array_api._max_precision_float_dtype",
+  "sklearn.utils._array_api._remove_non_arrays",
+  "sklearn.utils._array_api._single_array_device",
+  "sklearn.utils._array_api.device",
+  "sklearn.utils._array_api.get_namespace",
+  "sklearn.utils._array_api.get_namespace_and_device",
+  "sklearn.utils._dataframe.is_df_or_series",
+  "sklearn.utils._dataframe.is_pandas_df_or_series",
+  "sklearn.utils._dataframe.is_polars_df_or_series",
+  "sklearn.utils._dataframe.is_pyarrow_data",
+  "sklearn.utils._tags.get_tags",
+  "sklearn.utils.parallel._get_threadpool_controller",
+  "sklearn.utils.parallel._threadpool_controller_decorator"
+ ],
+ "branches": [
+  {
+   "id": "sklearn.cluster._kmeans:290",
+   "function": "sklearn.cluster._kmeans._tolerance",
+   "kind": "config",
+   "condition": "sp.issparse(X)",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "sklearn.cluster._kmeans:697",
+   "function": "sklearn.cluster._kmeans._kmeans_single_lloyd",
+   "kind": "config",
+   "condition": "sp.issparse(X)",
+   "action": "prune",
+   "lines": 2
+  },
+  {
+   "id": "sklearn.cluster._kmeans:718",
+   "function": "sklearn.cluster._kmeans._kmeans_single_lloyd",
+   "kind": "config",
+   "condition": "verbose",
+   "action": "prune",
+   "lines": 2
+  },
+  {
+   "id": "sklearn.cluster._kmeans:726",
+   "function": "sklearn.cluster._kmeans._kmeans_single_lloyd",
+   "kind": "config",
+   "condition": "verbose",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "sklearn.cluster._kmeans:734",
+   "function": "sklearn.cluster._kmeans._kmeans_single_lloyd",
+   "kind": "config",
+   "condition": "verbose",
+   "action": "prune",
+   "lines": 4
+  },
+  {
+   "id": "sklearn.cluster._kmeans:873",
+   "function": "sklearn.cluster._kmeans._BaseKMeans._check_params_vs_input",
+   "kind": "check",
+   "condition": "X.shape[0] < self.n_clusters",
+   "action": "keep",
+   "lines": 3
+  },
+  {
+   "id": "sklearn.cluster._kmeans:882",
+   "function": "sklearn.cluster._kmeans._BaseKMeans._check_params_vs_input",
+   "kind": "config",
+   "condition": "self.n_init == 'auto'",
+   "action": "prune",
+   "lines": 8
+  },
+  {
+   "id": "sklearn.cluster._kmeans:894",
+   "function": "sklearn.cluster._kmeans._BaseKMeans._check_params_vs_input",
+   "kind": "data",
+   "condition": "_is_arraylike_not_scalar(self.init) and self._n_init != 1",
+   "action": "keep",
+   "lines": 10
+  },
+  {
+   "id": "sklearn.cluster._kmeans:919",
+   "function": "sklearn.cluster._kmeans._BaseKMeans._check_mkl_vcomp",
+   "kind": "config",
+   "condition": "sp.issparse(X)",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "sklearn.cluster._kmeans:923",
+   "function": "sklearn.cluster._kmeans._BaseKMeans._check_mkl_vcomp",
+   "kind": "data",
+   "condition": "n_active_threads < self._n_threads",
+   "action": "keep",
+   "lines": 8
+  },
+  {
+   "id": "sklearn.cluster._kmeans:938",
+   "function": "sklearn.cluster._kmeans._BaseKMeans._validate_center_shape",
+   "kind": "check",
+   "condition": "centers.shape[0] != n_centroids",
+   "action": "keep",
+   "lines": 4
+  },
+  {
+   "id": "sklearn.cluster._kmeans:943",
+   "function": "sklearn.cluster._kmeans._BaseKMeans._validate_center_shape",
+   "kind": "check",
+   "condition": "centers.shape[1] != X.shape[1]",
+   "action": "keep",
+   "lines": 4
+  },
+  {
+   "id": "sklearn.cluster._kmeans:1012",
+   "function": "sklearn.cluster._kmeans._BaseKMeans._init_centroids",
+   "kind": "config",
+   "condition": "init_size is not None and init_size < n_samples",
+   "action": "prune",
+   "lines": 5
+  },
+  {
+   "id": "sklearn.cluster._kmeans:1019",
+   "function": "sklearn.cluster._kmeans._BaseKMeans._init_centroids",
+   "kind": "config",
+   "condition": "isinstance(init, str) and init == 'k-means++'",
+   "action": "prune",
+   "lines": 7
+  },
+  {
+   "id": "sklearn.cluster._kmeans:1027",
+   "function": "sklearn.cluster._kmeans._BaseKMeans._init_centroids",
+   "kind": "config",
+   "condition": "isinstance(init, str) and init == 'random'",
+   "action": "prune",
+   "lines": 7
+  },
+  {
+   "id": "sklearn.cluster._kmeans:1036",
+   "function": "sklearn.cluster._kmeans._BaseKMeans._init_centroids",
+   "kind": "config",
+   "condition": "not (_is_arraylike_not_scalar(self.init))",
+   "action": "prune",
+   "lines": 4
+  },
+  {
+   "id": "sklearn.cluster._kmeans:1042",
+   "function": "sklearn.cluster._kmeans._BaseKMeans._init_centroids",
+   "kind": "config",
+   "condition": "sp.issparse(centers)",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "sklearn.cluster._kmeans:1413",
+   "function": "sklearn.cluster._kmeans.KMeans._check_params_vs_input",
+   "kind": "config",
+   "condition": "self._algorithm == 'elkan' and self.n_clusters == 1",
+   "action": "prune",
+   "lines": 8
+  },
+  {
+   "id": "sklearn.cluster._kmeans:1495",
+   "function": "sklearn.cluster._kmeans.KMeans.fit",
+   "kind": "config",
+   "condition": "self._algorithm == 'elkan'",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "sklearn.cluster._kmeans:1512",
+   "function": "sklearn.cluster._kmeans.KMeans.fit",
+   "kind": "config",
+   "condition": "self.verbose",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "sklearn.cluster._kmeans:1541",
+   "function": "sklearn.cluster._kmeans.KMeans.fit",
+   "kind": "config",
+   "condition": "not self.copy_x",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "sklearn.cluster._kmeans:1546",
+   "function": "sklearn.cluster._kmeans.KMeans.fit",
+   "kind": "data",
+   "condition": "distinct_clusters < self.n_clusters",
+   "action": "keep",
+   "lines": 7
+  },
+  {
+   "id": "sklearn.base:225",
+   "function": "sklearn.base.BaseEstimator._get_param_names",
+   "kind": "config",
+   "condition": "init is object.__init__",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "sklearn.base:238",
+   "function": "sklearn.base.BaseEstimator._get_param_names",
+   "kind": "check",
+   "condition": "p.kind == p.VAR_POSITIONAL",
+   "action": "keep",
+   "lines": 7
+  },
+  {
+   "id": "sklearn.base:267",
+   "function": "sklearn.base.BaseEstimator.get_params",
+   "kind": "config",
+   "condition": "deep and hasattr(value, 'get_params') and (not isinstance(value, type))",
+   "action": "prune",
+   "lines": 2
+  },
+  {
+   "id": "sklearn.base:1405",
+   "function": "sklearn.base._fit_context",
+   "kind": "config",
+   "condition": "after an exit",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "sklearn.base:1407",
+   "function": "sklearn.base._fit_context",
+   "kind": "config",
+   "condition": "after an exit",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "sklearn.utils._param_validation:68",
+   "function": "sklearn.utils._param_validation.validate_parameter_constraints",
+   "kind": "config",
+   "condition": "param_name not in parameter_constraints",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "sklearn.utils._param_validation:73",
+   "function": "sklearn.utils._param_validation.validate_parameter_constraints",
+   "kind": "config",
+   "condition": "constraints == 'no_validation'",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "sklearn.utils._param_validation:86",
+   "function": "sklearn.utils._param_validation.validate_parameter_constraints",
+   "kind": "data",
+   "condition": "loop else never reached",
+   "action": "keep",
+   "lines": 16
+  },
+  {
+   "id": "sklearn.utils._param_validation:120",
+   "function": "sklearn.utils._param_validation.make_constraint",
+   "kind": "config",
+   "condition": "isinstance(constraint, str) and constraint == 'sparse matrix'",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "sklearn.utils._param_validation:126",
+   "function": "sklearn.utils._param_validation.make_constraint",
+   "kind": "config",
+   "condition": "constraint is None",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "sklearn.utils._param_validation:128",
+   "function": "sklearn.utils._param_validation.make_constraint",
+   "kind": "config",
+   "condition": "isinstance(constraint, type)",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "sklearn.utils._param_validation:137",
+   "function": "sklearn.utils._param_validation.make_constraint",
+   "kind": "config",
+   "condition": "not (isinstance(constraint, str) and constraint == 'verbose')",
+   "action": "prune",
+   "lines": 11
+  },
+  {
+   "id": "sklearn.utils._param_validation:449",
+   "function": "sklearn.utils._param_validation.Interval._check_params",
+   "kind": "check",
+   "condition": "self.type not in (Integral, Real, RealNotInt)",
+   "action": "keep",
+   "lines": 4
+  },
+  {
+   "id": "sklearn.utils._param_validation:455",
+   "function": "sklearn.utils._param_validation.Interval._check_params",
+   "kind": "check",
+   "condition": "self.closed not in ('left', 'right', 'both', 'neither')",
+   "action": "keep",
+   "lines": 4
+  },
+  {
+   "id": "sklearn.utils._param_validation:463",
+   "function": "sklearn.utils._param_validation.Interval._check_params",
+   "kind": "check",
+   "condition": "self.left is not None and (not isinstance(self.left, Integral))",
+   "action": "keep",
+   "lines": 1
+  },
+  {
+   "id": "sklearn.utils._param_validation:465",
+   "function": "sklearn.utils._param_validation.Interval._check_params",
+   "kind": "check",
+   "condition": "self.right is not None and (not isinstance(self.right, Integral))",
+   "action": "keep",
+   "lines": 1
+  },
+  {
+   "id": "sklearn.utils._param_validation:467",
+   "function": "sklearn.utils._param_validation.Interval._check_params",
+   "kind": "check",
+   "condition": "self.left is None and self.closed in ('left', 'both')",
+   "action": "keep",
+   "lines": 3
+  },
+  {
+   "id": "sklearn.utils._param_validation:471",
+   "function": "sklearn.utils._param_validation.Interval._check_params",
+   "kind": "check",
+   "condition": "self.right is None and self.closed in ('right', 'both')",
+   "action": "keep",
+   "lines": 3
+  },
+  {
+   "id": "sklearn.utils._param_validation:475",
+   "function": "sklearn.utils._param_validation.Interval._check_params",
+   "kind": "config",
+   "condition": "not (self.type is Integral)",
+   "action": "prune",
+   "lines": 4
+  },
+  {
+   "id": "sklearn.utils._param_validation:481",
+   "function": "sklearn.utils._param_validation.Interval._check_params",
+   "kind": "check",
+   "condition": "self.right is not None and self.left is not None and (self.right <= self.left)",
+   "action": "keep",
+   "lines": 4
+  },
+  {
+   "id": "sklearn.utils._param_validation:488",
+   "function": "sklearn.utils._param_validation.Interval.__contains__",
+   "kind": "config",
+   "condition": "not isinstance(val, Integral) and np.isnan(val)",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "sklearn.utils._param_validation:497",
+   "function": "sklearn.utils._param_validation.Interval.__contains__",
+   "kind": "config",
+   "condition": "left_cmp(val, left)",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "sklearn.utils._param_validation:499",
+   "function": "sklearn.utils._param_validation.Interval.__contains__",
+   "kind": "config",
+   "condition": "right_cmp(val, right)",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "sklearn.utils.validation:115",
+   "function": "sklearn.utils.validation._assert_all_finite",
+   "kind": "config",
+   "condition": "_get_config()['assume_finite']",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "sklearn.utils.validation:121",
+   "function": "sklearn.utils.validation._assert_all_finite",
+   "kind": "config",
+   "condition": "not is_array_api and X.dtype == np.dtype('object') and (not allow_nan)",
+   "action": "prune",
+   "lines": 2
+  },
+  {
+   "id": "sklearn.utils.validation:126",
+   "function": "sklearn.utils.validation._assert_all_finite",
+   "kind": "config",
+   "condition": "not xp.isdtype(X.dtype, ('real floating', 'complex floating'))",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "sklearn.utils.validation:137",
+   "function": "sklearn.utils.validation._assert_all_finite",
+   "kind": "data",
+   "condition": "not (first_pass_isfinite)",
+   "action": "keep",
+   "lines": 8
+  },
+  {
+   "id": "sklearn.utils.validation:302",
+   "function": "sklearn.utils.validation._is_arraylike",
+   "kind": "config",
+   "condition": "sp.issparse(x)",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "sklearn.utils.validation:332",
+   "function": "sklearn.utils.validation._num_features",
+   "kind": "config",
+   "condition": "type_.__module__ == 'builtins'",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "sklearn.utils.validation:337",
+   "function": "sklearn.utils.validation._num_features",
+   "kind": "config",
+   "condition": "not hasattr(X, '__len__') and (not hasattr(X, 'shape'))",
+   "action": "prune",
+   "lines": 5
+  },
+  {
+   "id": "sklearn.utils.validation:345",
+   "function": "sklearn.utils.validation._num_features",
+   "kind": "config",
+   "condition": "not hasattr(X.shape, '__len__') or len(X.shape) <= 1",
+   "action": "prune",
+   "lines": 2
+  },
+  {
+   "id": "sklearn.utils.validation:349",
+   "function": "sklearn.utils.validation._num_features",
+   "kind": "config",
+   "condition": "not (hasattr(X, 'shape'))",
+   "action": "prune",
+   "lines": 14
+  },
+  {
+   "id": "sklearn.utils.validation:370",
+   "function": "sklearn.utils.validation._num_samples",
+   "kind": "check",
+   "condition": "hasattr(x, 'fit') and callable(x.fit)",
+   "action": "keep",
+   "lines": 1
+  },
+  {
+   "id": "sklearn.utils.validation:374",
+   "function": "sklearn.utils.validation._num_samples",
+   "kind": "check",
+   "condition": "len(x.shape) == 0",
+   "action": "keep",
+   "lines": 4
+  },
+  {
+   "id": "sklearn.utils.validation:383",
+   "function": "sklearn.utils.validation._num_samples",
+   "kind": "config",
+   "condition": "not (hasattr(x, 'shape') and x.shape is not None)",
+   "action": "prune",
+   "lines": 14
+  },
+  {
+   "id": "sklearn.utils.validation:667",
+   "function": "sklearn.utils.validation._ensure_no_complex_data",
+   "kind": "check",
+   "condition": "hasattr(array, 'dtype') and array.dtype is not None and hasattr(array.dtype, 'kind') and (array.dtype.kind == 'c')",
+   "action": "keep",
+   "lines": 1
+  },
+  {
+   "id": "sklearn.utils.validation:673",
+   "function": "sklearn.utils.validation._check_estimator_name",
+   "kind": "config",
+   "condition": "isinstance(estimator, str)",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "sklearn.utils.validation:861",
+   "function": "sklearn.utils.validation.check_array",
+   "kind": "check",
+   "condition": "isinstance(array, np.matrix)",
+   "action": "keep",
+   "lines": 5
+  },
+  {
+   "id": "sklearn.utils.validation:879",
+   "function": "sklearn.utils.validation.check_array",
+   "kind": "config",
+   "condition": "not is_array_api_compliant and (not hasattr(dtype_orig, 'kind'))",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "sklearn.utils.validation:889",
+   "function": "sklearn.utils.validation.check_array",
+   "kind": "data",
+   "condition": "_nw_into_df_or_series(array)",
+   "action": "keep",
+   "lines": 1
+  },
+  {
+   "id": "sklearn.utils.validation:902",
+   "function": "sklearn.utils.validation.check_array",
+   "kind": "config",
+   "condition": "array_df is not None and array_df.implementation.is_pandas() and (len(array_df.shape) >= 2)",
+   "action": "prune",
+   "lines": 30
+  },
+  {
+   "id": "sklearn.utils.validation:937",
+   "function": "sklearn.utils.validation.check_array",
+   "kind": "config",
+   "condition": "(_is_extension_array_dtype(array) or hasattr(array, 'iloc')) and hasattr(array, 'dtype')",
+   "action": "prune",
+   "lines": 11
+  },
+  {
+   "id": "sklearn.utils.validation:950",
+   "function": "sklearn.utils.validation.check_array",
+   "kind": "config",
+   "condition": "dtype_numeric",
+   "action": "prune",
+   "lines": 8
+  },
+  {
+   "id": "sklearn.utils.validation:966",
+   "function": "sklearn.utils.validation.check_array",
+   "kind": "config",
+   "condition": "not (dtype_orig is not None and dtype_orig in dtype)",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "sklearn.utils.validation:972",
+   "function": "sklearn.utils.validation.check_array",
+   "kind": "data",
+   "condition": "pandas_requires_conversion",
+   "action": "keep",
+   "lines": 4
+  },
+  {
+   "id": "sklearn.utils.validation:978",
+   "function": "sklearn.utils.validation.check_array",
+   "kind": "check",
+   "condition": "ensure_all_finite not in (True, False, 'allow-nan')",
+   "action": "keep",
+   "lines": 4
+  },
+  {
+   "id": "sklearn.utils.validation:993",
+   "function": "sklearn.utils.validation.check_array",
+   "kind": "config",
+   "condition": "is_pandas_fully_sparse_df",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "sklearn.utils.validation:996",
+   "function": "sklearn.utils.validation.check_array",
+   "kind": "config",
+   "condition": "sp.issparse(array)",
+   "action": "prune",
+   "lines": 18
+  },
+  {
+   "id": "sklearn.utils.validation:1027",
+   "function": "sklearn.utils.validation.check_array",
+   "kind": "config",
+   "condition": "dtype is not None and xp.isdtype(dtype, 'integral')",
+   "action": "prune",
+   "lines": 10
+  },
+  {
+   "id": "sklearn.utils.validation:1040",
+   "function": "sklearn.utils.validation.check_array",
+   "kind": "handler",
+   "condition": "ComplexWarning never raised",
+   "action": "prune",
+   "lines": 3
+  },
+  {
+   "id": "sklearn.utils.validation:1053",
+   "function": "sklearn.utils.validation.check_array",
+   "kind": "check",
+   "condition": "array.ndim == 0",
+   "action": "keep",
+   "lines": 6
+  },
+  {
+   "id": "sklearn.utils.validation:1062",
+   "function": "sklearn.utils.validation.check_array",
+   "kind": "config",
+   "condition": "array.ndim == 1",
+   "action": "prune",
+   "lines": 15
+  },
+  {
+   "id": "sklearn.utils.validation:1079",
+   "function": "sklearn.utils.validation.check_array",
+   "kind": "check",
+   "condition": "dtype_numeric and hasattr(array.dtype, 'kind') and (array.dtype.kind in 'USV')",
+   "action": "keep",
+   "lines": 4
+  },
+  {
+   "id": "sklearn.utils.validation:1084",
+   "function": "sklearn.utils.validation.check_array",
+   "kind": "check",
+   "condition": "not allow_nd and array.ndim >= 3",
+   "action": "keep",
+   "lines": 4
+  },
+  {
+   "id": "sklearn.utils.validation:1106",
+   "function": "sklearn.utils.validation.check_array",
+   "kind": "config",
+   "condition": "not (_is_numpy_namespace(xp))",
+   "action": "prune",
+   "lines": 3
+  },
+  {
+   "id": "sklearn.utils.validation:1113",
+   "function": "sklearn.utils.validation.check_array",
+   "kind": "check",
+   "condition": "n_samples < ensure_min_samples",
+   "action": "keep",
+   "lines": 5
+  },
+  {
+   "id": "sklearn.utils.validation:1122",
+   "function": "sklearn.utils.validation.check_array",
+   "kind": "check",
+   "condition": "n_features < ensure_min_features",
+   "action": "keep",
+   "lines": 5
+  },
+  {
+   "id": "sklearn.utils.validation:1129",
+   "function": "sklearn.utils.validation.check_array",
+   "kind": "config",
+   "condition": "ensure_non_negative",
+   "action": "prune",
+   "lines": 4
+  },
+  {
+   "id": "sklearn.utils.validation:1137",
+   "function": "sklearn.utils.validation.check_array",
+   "kind": "config",
+   "condition": "force_writeable",
+   "action": "prune",
+   "lines": 23
+  },
+  {
+   "id": "sklearn.utils.validation:1479",
+   "function": "sklearn.utils.validation.check_random_state",
+   "kind": "config",
+   "condition": "not (seed is None or seed is np.random)",
+   "action": "prune",
+   "lines": 7
+  },
+  {
+   "id": "sklearn.utils.validation:2166",
+   "function": "sklearn.utils.validation._check_sample_weight",
+   "kind": "config",
+   "condition": "force_float_dtype and dtype is not None and (dtype not in float_dtypes)",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "sklearn.utils.validation:2170",
+   "function": "sklearn.utils.validation._check_sample_weight",
+   "kind": "config",
+   "condition": "not (sample_weight is None)",
+   "action": "prune",
+   "lines": 29
+  },
+  {
+   "id": "sklearn.utils.validation:2202",
+   "function": "sklearn.utils.validation._check_sample_weight",
+   "kind": "check",
+   "condition": "xp.all(sample_weight == 0)",
+   "action": "keep",
+   "lines": 3
+  },
+  {
+   "id": "sklearn.utils.validation:2207",
+   "function": "sklearn.utils.validation._check_sample_weight",
+   "kind": "config",
+   "condition": "ensure_non_negative",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "sklearn.utils.validation:2364",
+   "function": "sklearn.utils.validation._get_feature_names",
+   "kind": "config",
+   "condition": "nw.dependencies.is_into_dataframe(X)",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "sklearn.utils.validation:2369",
+   "function": "sklearn.utils.validation._get_feature_names",
+   "kind": "config",
+   "condition": "not (feature_names is None or len(feature_names) == 0)",
+   "action": "prune",
+   "lines": 16
+  },
+  {
+   "id": "sklearn.utils.validation:2808",
+   "function": "sklearn.utils.validation._check_feature_names",
+   "kind": "config",
+   "condition": "feature_names_in is not None",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "sklearn.utils.validation:2812",
+   "function": "sklearn.utils.validation._check_feature_names",
+   "kind": "config",
+   "condition": "hasattr(estimator, 'feature_names_in_')",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "sklearn.utils.validation:2815",
+   "function": "sklearn.utils.validation._check_feature_names",
+   "kind": "config",
+   "condition": "not (reset)",
+   "action": "prune",
+   "lines": 54
+  },
+  {
+   "id": "sklearn.utils.validation:2905",
+   "function": "sklearn.utils.validation._check_n_features",
+   "kind": "handler",
+   "condition": "TypeError never raised",
+   "action": "prune",
+   "lines": 9
+  },
+  {
+   "id": "sklearn.utils.validation:2919",
+   "function": "sklearn.utils.validation._check_n_features",
+   "kind": "config",
+   "condition": "not (reset)",
+   "action": "prune",
+   "lines": 11
+  },
+  {
+   "id": "sklearn.utils.validation:3019",
+   "function": "sklearn.utils.validation.validate_data",
+   "kind": "check",
+   "condition": "y is None and tags.target_tags.required",
+   "action": "keep",
+   "lines": 4
+  },
+  {
+   "id": "sklearn.utils.validation:3028",
+   "function": "sklearn.utils.validation.validate_data",
+   "kind": "check",
+   "condition": "no_val_X and no_val_y",
+   "action": "keep",
+   "lines": 1
+  },
+  {
+   "id": "sklearn.utils.validation:3034",
+   "function": "sklearn.utils.validation.validate_data",
+   "kind": "config",
+   "condition": "skip_check_array",
+   "action": "prune",
+   "lines": 6
+  },
+  {
+   "id": "sklearn.utils.validation:3042",
+   "function": "sklearn.utils.validation.validate_data",
+   "kind": "config",
+   "condition": "not (not no_val_X and no_val_y)",
+   "action": "prune",
+   "lines": 18
+  },
+  {
+   "id": "numpy._core.numeric:228",
+   "function": "numpy._core.numeric.ones",
+   "kind": "config",
+   "condition": "like is not None",
+   "action": "prune",
+   "lines": 3
+  },
+  {
+   "id": "numpy._core.numeric:378",
+   "function": "numpy._core.numeric.full",
+   "kind": "config",
+   "condition": "like is not None",
+   "action": "prune",
+   "lines": 3
+  },
+  {
+   "id": "numpy._core.numeric:383",
+   "function": "numpy._core.numeric.full",
+   "kind": "config",
+   "condition": "dtype is None",
+   "action": "prune",
+   "lines": 2
+  },
+  {
+   "id": "numpy._core.numeric:2533",
+   "function": "numpy._core.numeric.array_equal",
+   "kind": "handler",
+   "condition": "Exception never raised",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "numpy._core.numeric:2535",
+   "function": "numpy._core.numeric.array_equal",
+   "kind": "data",
+   "condition": "a1.shape != a2.shape",
+   "action": "keep",
+   "lines": 1
+  },
+  {
+   "id": "numpy._core.numeric:2539",
+   "function": "numpy._core.numeric.array_equal",
+   "kind": "config",
+   "condition": "not (not equal_nan)",
+   "action": "prune",
+   "lines": 16
+  },
+  {
+   "id": "numpy._core.numerictypes:319",
+   "function": "numpy._core.numerictypes._preprocess_dtype",
+   "kind": "config",
+   "condition": "isinstance(dtype, ndarray) or dtype not in allTypes.values()",
+   "action": "prune",
+   "lines": 6
+  },
+  {
+   "id": "numpy._core.numerictypes:372",
+   "function": "numpy._core.numerictypes.isdtype",
+   "kind": "handler",
+   "condition": "_PreprocessDTypeError never raised",
+   "action": "prune",
+   "lines": 4
+  },
+  {
+   "id": "numpy._core.numerictypes:383",
+   "function": "numpy._core.numerictypes.isdtype",
+   "kind": "config",
+   "condition": "kind == 'bool'",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "numpy._core.numerictypes:385",
+   "function": "numpy._core.numerictypes.isdtype",
+   "kind": "config",
+   "condition": "kind == 'signed integer'",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "numpy._core.numerictypes:387",
+   "function": "numpy._core.numerictypes.isdtype",
+   "kind": "config",
+   "condition": "kind == 'unsigned integer'",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "numpy._core.numerictypes:394",
+   "function": "numpy._core.numerictypes.isdtype",
+   "kind": "config",
+   "condition": "not (kind == 'complex floating')",
+   "action": "prune",
+   "lines": 20
+  },
+  {
+   "id": "numpy._core.fromnumeric:53",
+   "function": "numpy._core.fromnumeric._wrapfunc",
+   "kind": "config",
+   "condition": "not (bound is None)",
+   "action": "prune",
+   "lines": 11
+  },
+  {
+   "id": "numpy._core.fromnumeric:78",
+   "function": "numpy._core.fromnumeric._wrapreduction",
+   "kind": "handler",
+   "condition": "try else never reached",
+   "action": "prune",
+   "lines": 4
+  },
+  {
+   "id": "numpy._core.fromnumeric:92",
+   "function": "numpy._core.fromnumeric._wrapreduction_any_all",
+   "kind": "config",
+   "condition": "type(obj) is not mu.ndarray",
+   "action": "prune",
+   "lines": 6
+  },
+  {
+   "id": "numpy._core.fromnumeric:2457",
+   "function": "numpy._core.fromnumeric.sum",
+   "kind": "check",
+   "condition": "isinstance(a, _gentype)",
+   "action": "keep",
+   "lines": 5
+  },
+  {
+   "id": "numpy._core.fromnumeric:3851",
+   "function": "numpy._core.fromnumeric.mean",
+   "kind": "config",
+   "condition": "keepdims is not np._NoValue",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "numpy._core.fromnumeric:3853",
+   "function": "numpy._core.fromnumeric.mean",
+   "kind": "config",
+   "condition": "where is not np._NoValue",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "numpy._core.fromnumeric:3855",
+   "function": "numpy._core.fromnumeric.mean",
+   "kind": "config",
+   "condition": "type(a) is not mu.ndarray",
+   "action": "prune",
+   "lines": 6
+  },
+  {
+   "id": "numpy._core.fromnumeric:4247",
+   "function": "numpy._core.fromnumeric.var",
+   "kind": "config",
+   "condition": "keepdims is not np._NoValue",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "numpy._core.fromnumeric:4249",
+   "function": "numpy._core.fromnumeric.var",
+   "kind": "config",
+   "condition": "where is not np._NoValue",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "numpy._core.fromnumeric:4251",
+   "function": "numpy._core.fromnumeric.var",
+   "kind": "config",
+   "condition": "mean is not np._NoValue",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "numpy._core.fromnumeric:4254",
+   "function": "numpy._core.fromnumeric.var",
+   "kind": "data",
+   "condition": "correction != np._NoValue",
+   "action": "keep",
+   "lines": 6
+  },
+  {
+   "id": "numpy._core.fromnumeric:4262",
+   "function": "numpy._core.fromnumeric.var",
+   "kind": "config",
+   "condition": "type(a) is not mu.ndarray",
+   "action": "prune",
+   "lines": 7
+  },
+  {
+   "id": "numpy._core._methods:71",
+   "function": "numpy._core._methods._all",
+   "kind": "config",
+   "condition": "not (where is True)",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "numpy._core._methods:90",
+   "function": "numpy._core._methods._count_reduce_items",
+   "kind": "config",
+   "condition": "not (where is True)",
+   "action": "prune",
+   "lines": 4
+  },
+  {
+   "id": "numpy._core._methods:122",
+   "function": "numpy._core._methods._mean",
+   "kind": "config",
+   "condition": "rcount == 0 if where is True else umr_any(rcount == 0, axis=None)",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "numpy._core._methods:127",
+   "function": "numpy._core._methods._mean",
+   "kind": "config",
+   "condition": "issubclass(arr.dtype.type, (nt.integer, nt.bool))",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "numpy._core._methods:129",
+   "function": "numpy._core._methods._mean",
+   "kind": "config",
+   "condition": "issubclass(arr.dtype.type, nt.float16)",
+   "action": "prune",
+   "lines": 2
+  },
+  {
+   "id": "numpy._core._methods:137",
+   "function": "numpy._core._methods._mean",
+   "kind": "config",
+   "condition": "is_float16_result and out is None",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "numpy._core._methods:140",
+   "function": "numpy._core._methods._mean",
+   "kind": "config",
+   "condition": "is_float16_result",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "numpy._core._methods:144",
+   "function": "numpy._core._methods._mean",
+   "kind": "config",
+   "condition": "not (hasattr(ret, 'dtype'))",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "numpy._core._methods:155",
+   "function": "numpy._core._methods._var",
+   "kind": "config",
+   "condition": "ddof >= rcount if where is True else umr_any(ddof >= rcount, axis=None)",
+   "action": "prune",
+   "lines": 2
+  },
+  {
+   "id": "numpy._core._methods:160",
+   "function": "numpy._core._methods._var",
+   "kind": "config",
+   "condition": "dtype is None and issubclass(arr.dtype.type, (nt.integer, nt.bool))",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "numpy._core._methods:163",
+   "function": "numpy._core._methods._var",
+   "kind": "config",
+   "condition": "mean is not None",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "numpy._core._methods:176",
+   "function": "numpy._core._methods._var",
+   "kind": "config",
+   "condition": "not (rcount.ndim == 0)",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "numpy._core._methods:180",
+   "function": "numpy._core._methods._var",
+   "kind": "config",
+   "condition": "not (isinstance(arrmean, mu.ndarray))",
+   "action": "prune",
+   "lines": 4
+  },
+  {
+   "id": "numpy._core._methods:192",
+   "function": "numpy._core._methods._var",
+   "kind": "config",
+   "condition": "not (issubclass(arr.dtype.type, (nt.floating, nt.integer)))",
+   "action": "prune",
+   "lines": 8
+  },
+  {
+   "id": "numpy._core._methods:210",
+   "function": "numpy._core._methods._var",
+   "kind": "config",
+   "condition": "not (isinstance(ret, mu.ndarray))",
+   "action": "prune",
+   "lines": 4
+  },
+  {
+   "id": "sklearn.utils.extmath:81",
+   "function": "sklearn.utils.extmath.row_norms",
+   "kind": "config",
+   "condition": "sparse.issparse(X)",
+   "action": "prune",
+   "lines": 4
+  },
+  {
+   "id": "sklearn.utils.extmath:92",
+   "function": "sklearn.utils.extmath.row_norms",
+   "kind": "config",
+   "condition": "not (_is_numpy_namespace(xp))",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "sklearn.utils.extmath:94",
+   "function": "sklearn.utils.extmath.row_norms",
+   "kind": "config",
+   "condition": "not squared",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "numpy._core.einsumfunc:1607",
+   "function": "numpy._core.einsumfunc.einsum",
+   "kind": "config",
+   "condition": "specified_out",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "numpy._core.einsumfunc:1612",
+   "function": "numpy._core.einsumfunc.einsum",
+   "kind": "config",
+   "condition": "not (optimize is False)",
+   "action": "prune",
+   "lines": 36
+  }
+ ],
+ "compiled_functions": [
+  {
+   "name": "numpy._core._multiarray_umath._array_converter.as_arrays",
+   "signature": null,
+   "doc": "as_arrays(/, subok=True, pyscalars=\"convert_if_no_array\")\n\nReturn the inputs as arrays or scalars.",
+   "source": false
+  },
+  {
+   "name": "numpy._core._multiarray_umath._array_converter.wrap",
+   "signature": null,
+   "doc": "wrap(arr, /, to_scalar=None)\n\nCall ``__array_wrap__`` on ``arr`` if ``arr`` is not the same subclass",
+   "source": false
+  },
+  {
+   "name": "numpy._core._multiarray_umath.c_einsum",
+   "signature": null,
+   "doc": "c_einsum(subscripts, *operands, out=None, dtype=None, order='K',\n       casting='safe')\n",
+   "source": false
+  },
+  {
+   "name": "numpy.add",
+   "signature": "(x1, x2, /, out=None, *, where=True, casting='same_kind', order='K', dtype=None, subok=True, signature=None)",
+   "doc": "add(x1, x2, /, out=None, *, where=True, casting='same_kind', order='K', dtype=None, subok=True[, signature])\n\nAdd arguments element-wise.",
+   "source": false
+  },
+  {
+   "name": "numpy.add.reduce",
+   "signature": "(array, /, axis=0, dtype=None, out=None, **kwargs)",
+   "doc": "reduce(array, axis=0, dtype=None, out=None, keepdims=False, initial=<no value>, where=True)\n\nReduces `array`'s dimension by one, by applying ufunc along one axis.",
+   "source": true
+  },
+  {
+   "name": "numpy.asanyarray",
+   "signature": "(a, dtype=None, order=None, *, device=None, copy=None, like=None)",
+   "doc": "asanyarray(a, dtype=None, order=None, *, device=None, copy=None, like=None)\n\nConvert the input to an ndarray, but pass ndarray subclasses through.",
+   "source": false
+  },
+  {
+   "name": "numpy.asarray",
+   "signature": "(a, dtype=None, order=None, *, device=None, copy=None, like=None)",
+   "doc": "asarray(a, dtype=None, order=None, *, device=None, copy=None, like=None)\n\nConvert the input to an array.",
+   "source": false
+  },
+  {
+   "name": "numpy.ceil",
+   "signature": "(x, /, out=None, *, where=True, casting='same_kind', order='K', dtype=None, subok=True, signature=None)",
+   "doc": "ceil(x, /, out=None, *, where=True, casting='same_kind', order='K', dtype=None, subok=True[, signature])\n\nReturn the ceiling of the input, element-wise.",
+   "source": false
+  },
+  {
+   "name": "numpy.copyto",
+   "signature": "(dst, src, casting='same_kind', where=True)",
+   "doc": "copyto(dst, src, casting='same_kind', where=True)\n\nCopies values from one array to another, broadcasting as necessary.",
+   "source": false
+  },
+  {
+   "name": "numpy.divide",
+   "signature": "(x1, x2, /, out=None, *, where=True, casting='same_kind', order='K', dtype=None, subok=True, signature=None)",
+   "doc": "divide(x1, x2, /, out=None, *, where=True, casting='same_kind', order='K', dtype=None, subok=True[, signature])\n\nDivide arguments element-wise.",
+   "source": false
+  },
+  {
+   "name": "numpy.empty",
+   "signature": "(shape, dtype=None, order='C', *, device=None, like=None)",
+   "doc": "empty(shape, dtype=None, order='C', *, device=None, like=None)\n\nReturn a new array of given shape and type, without initializing entries.",
+   "source": false
+  },
+  {
+   "name": "numpy.empty_like",
+   "signature": "(prototype, /, dtype=None, order='K', subok=True, shape=None, *, device=None)",
+   "doc": "Return a new array with the same shape and type as a given array.\n\nParameters",
+   "source": false
+  },
+  {
+   "name": "numpy.isnan",
+   "signature": "(x, /, out=None, *, where=True, casting='same_kind', order='K', dtype=None, subok=True, signature=None)",
+   "doc": "isnan(x, /, out=None, *, where=True, casting='same_kind', order='K', dtype=None, subok=True[, signature])\n\nTest element-wise for NaN and return result as a boolean array.",
+   "source": false
+  },
+  {
+   "name": "numpy.lib.array_utils.normalize_axis_index",
+   "signature": null,
+   "doc": "normalize_axis_index(axis, ndim, msg_prefix=None)\n\nNormalizes an axis index, `axis`, such that is a valid positive index into",
+   "source": false
+  },
+  {
+   "name": "numpy.logical_and",
+   "signature": "(x1, x2, /, out=None, *, where=True, casting='same_kind', order='K', dtype=None, subok=True, signature=None)",
+   "doc": "logical_and(x1, x2, /, out=None, *, where=True, casting='same_kind', order='K', dtype=None, subok=True[, signature])\n\nCompute the truth value of x1 AND x2 element-wise.",
+   "source": false
+  },
+  {
+   "name": "numpy.logical_and.reduce",
+   "signature": "(array, /, axis=0, dtype=None, out=None, **kwargs)",
+   "doc": "reduce(array, axis=0, dtype=None, out=None, keepdims=False, initial=<no value>, where=True)\n\nReduces `array`'s dimension by one, by applying ufunc along one axis.",
+   "source": false
+  },
+  {
+   "name": "numpy.logical_or.reduce",
+   "signature": "(array, /, axis=0, dtype=None, out=None, **kwargs)",
+   "doc": "reduce(array, axis=0, dtype=None, out=None, keepdims=False, initial=<no value>, where=True)\n\nReduces `array`'s dimension by one, by applying ufunc along one axis.",
+   "source": false
+  },
+  {
+   "name": "numpy.maximum",
+   "signature": "(x1, x2, /, out=None, *, where=True, casting='same_kind', order='K', dtype=None, subok=True, signature=None)",
+   "doc": "maximum(x1, x2, /, out=None, *, where=True, casting='same_kind', order='K', dtype=None, subok=True[, signature])\n\nElement-wise maximum of array elements.",
+   "source": false
+  },
+  {
+   "name": "numpy.maximum.reduce",
+   "signature": "(array, /, axis=0, dtype=None, out=None, **kwargs)",
+   "doc": "reduce(array, axis=0, dtype=None, out=None, keepdims=False, initial=<no value>, where=True)\n\nReduces `array`'s dimension by one, by applying ufunc along one axis.",
+   "source": false
+  },
+  {
+   "name": "numpy.may_share_memory",
+   "signature": "(a, b, /, max_work=0)",
+   "doc": "may_share_memory(a, b, /, max_work=0)\n\nDetermine if two arrays might share memory",
+   "source": false
+  },
+  {
+   "name": "numpy.ndarray.all",
+   "signature": "(self, /, axis=None, out=None, keepdims=False, *, where=True)",
+   "doc": "a.all(axis=None, out=None, *, keepdims=<no value>, where=<no value>)\n\nReturns True if all elements evaluate to True.",
+   "source": false
+  },
+  {
+   "name": "numpy.ndarray.argmax",
+   "signature": "(self, /, axis=None, out=None, *, keepdims=False)",
+   "doc": "a.argmax(axis=None, out=None, *, keepdims=False)\n\nReturn indices of the maximum values along the given axis.",
+   "source": false
+  },
+  {
+   "name": "numpy.ndarray.argpartition",
+   "signature": "(self, kth, /, axis=-1, kind='introselect', order=None)",
+   "doc": "a.argpartition(kth, axis=-1, kind='introselect', order=None)\n\nReturns the indices that would partition this array.",
+   "source": false
+  },
+  {
+   "name": "numpy.ndarray.copy",
+   "signature": "(self, /, order='C')",
+   "doc": "a.copy(order='C')\n\nReturn a copy of the array.",
+   "source": false
+  },
+  {
+   "name": "numpy.ndarray.mean",
+   "signature": "(self, /, axis=None, dtype=None, out=None, **kwargs)",
+   "doc": "a.mean(axis=None, dtype=None, out=None, *, keepdims=<no value>, where=<no value>)\n\nReturns the average of the array elements along given axis.",
+   "source": false
+  },
+  {
+   "name": "numpy.ndarray.sum",
+   "signature": "(self, /, axis=None, dtype=None, out=None, **kwargs)",
+   "doc": "a.sum(axis=None, dtype=None, out=None, *, keepdims=<no value>, initial=<no value>, where=<no value>)\n\nReturn the sum of the array elements over the given axis.",
+   "source": false
+  },
+  {
+   "name": "numpy.square",
+   "signature": "(x, /, out=None, *, where=True, casting='same_kind', order='K', dtype=None, subok=True, signature=None)",
+   "doc": "square(x, /, out=None, *, where=True, casting='same_kind', order='K', dtype=None, subok=True[, signature])\n\nReturn the element-wise square of the input.",
+   "source": false
+  },
+  {
+   "name": "numpy.subtract",
+   "signature": "(x1, x2, /, out=None, *, where=True, casting='same_kind', order='K', dtype=None, subok=True, signature=None)",
+   "doc": "subtract(x1, x2, /, out=None, *, where=True, casting='same_kind', order='K', dtype=None, subok=True[, signature])\n\nSubtract arguments, element-wise.",
+   "source": false
+  },
+  {
+   "name": "numpy.zeros",
+   "signature": "(shape, dtype=None, order='C', *, device=None, like=None)",
+   "doc": "zeros(shape, dtype=None, order='C', *, device=None, like=None)\n\nReturn a new array of given shape and type, filled with zeros.",
+   "source": false
+  },
+  {
+   "name": "sklearn.cluster._k_means_common._inertia_dense",
+   "signature": "(X, sample_weight, centers, labels, n_threads, single_label=-1)",
+   "doc": "Compute inertia for dense input data\n\nSum of squared distance between each sample and its assigned center.\n\nIf single_label is >= 0, the inertia is computed only for that label.",
+   "source": true
+  },
+  {
+   "name": "sklearn.cluster._k_means_common._is_same_clustering",
+   "signature": "(labels1, labels2, n_clusters)",
+   "doc": "Check if two arrays of labels are the same up to a permutation of the labels",
+   "source": true
+  },
+  {
+   "name": "sklearn.cluster._k_means_lloyd.lloyd_iter_chunked_dense",
+   "signature": "(X, sample_weight, centers_old, centers_new, weight_in_clusters, labels, center_shift, n_threads, update_centers=True)",
+   "doc": "Single iteration of K-means lloyd algorithm with dense input.\n\nUpdate labels and centers (inplace), for one iteration, distributed\nover data chunks.\n\nParameters\n----------\nX : ndarray of shape (n_samples, n_features), dtype=floating\n    The observations to cluster.\n\nsample_weight : ndarray of shape (n_samples,), dtype=floating\n    The weights for each observation in X.\n\ncenters_old : ndarray of shape (n_clusters, n_features), dtype=floating\n    Centers before previous iteration, placeholder for the centers after\n    previous iteration.\n\ncenters_new : ndarray of shape (n_clusters, n_features), dtype=floating\n    Centers after previous iteration, placeholder for the new centers\n    computed during this iteration. `centers_new` can be `None` if\n    `update_centers` is False.\n\nweight_in_clusters : ndarray of shape (n_clusters,), dtype=floating\n    Placeholder for the sums of the weights of every observation assigned\n    to each center. `weight_in_clusters` can be `None` if `update_centers`",
+   "source": true
+  },
+  {
+   "name": "sklearn.utils._openmp_helpers._openmp_effective_n_threads",
+   "signature": "(n_threads=None, only_physical_cores=True)",
+   "doc": "Determine the effective number of threads to be used for OpenMP calls\n\n- For ``n_threads = None``,\n  - if the ``OMP_NUM_THREADS`` environment variable is set, return\n    ``openmp.omp_get_max_threads()``\n  - otherwise, return the minimum between ``openmp.omp_get_max_threads()``\n    and the number of cpus, taking cgroups quotas into account. Cgroups\n    quotas can typically be set by tools such as Docker.\n  The result of ``omp_get_max_threads`` can be influenced by environment\n  variable ``OMP_NUM_THREADS`` or at runtime by ``omp_set_num_threads``.\n\n- For ``n_threads > 0``, return this as the maximal number of threads for\n  parallel OpenMP calls.\n\n- For ``n_threads < 0``, return the maximal number of threads minus\n  ``|n_threads + 1|``. In particular ``n_threads = -1`` will use as many\n  threads as there are available cores on the machine.\n\n- Raise a ValueError for ``n_threads = 0``.\n\nPassing the `only_physical_cores=False` flag makes it possible to use extra\nthreads for SMT/HyperThreading logical cores. It has been empirically\nobserved that using as many threads as available SMT cores can slightly\nimprove the performance in some cases, but can severely degrade\nperformance other times. Therefore it is recommended to use",
+   "source": true
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+/home/localwebdev/b-thesis/thesis/runs/lab_normalise/20261103-165005_S/attempt_4/prog.cpp: In function ‘double Qn(const V&)’:
+/home/localwebdev/b-thesis/thesis/runs/lab_normalise/20261103-165005_S/attempt_4/prog.cpp:81:5: warning: this ‘if’ clause does not guard... [-Wmisleading-indentation]
+   81 |     if (k < 1) k = 1; if (k > d.size()) k = d.size();
+      |     ^~
+/home/localwebdev/b-thesis/thesis/runs/lab_normalise/20261103-165005_S/attempt_4/prog.cpp:81:23: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the ‘if’
+   81 |     if (k < 1) k = 1; if (k > d.size()) k = d.size();
+      |                       ^~
+/home/localwebdev/b-thesis/thesis/runs/lab_normalise/20261103-165005_S/attempt_4/prog.cpp: In function ‘int main(int, char**)’:
+/home/localwebdev/b-thesis/thesis/runs/lab_normalise/20261103-165005_S/attempt_4/prog.cpp:165:13: warning: this ‘if’ clause does not guard... [-Wmisleading-indentation]
+  165 |             if (k1 < 0) k1 = 99; if (k2 < 0) k2 = 99;
+      |             ^~
+/home/localwebdev/b-thesis/thesis/runs/lab_normalise/20261103-165005_S/attempt_4/prog.cpp:165:34: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the ‘if’
+  165 |             if (k1 < 0) k1 = 99; if (k2 < 0) k2 = 99;
+      |                                  ^~

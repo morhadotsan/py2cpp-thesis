@@ -1,0 +1,1 @@
+ValueError: normalise does not accept NaN or infinite values

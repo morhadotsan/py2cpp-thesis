@@ -1,0 +1,163 @@
+{
+ "example": "lab_normalise",
+ "setting": "P",
+ "label": "e3",
+ "trial": 2,
+ "run": "20261104-132639_P",
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "rtol": 1e-09,
+ "floor": 1e-12,
+ "max_repairs": 3,
+ "prompt_chars": 19823,
+ "attempts": [
+  {
+   "number": 1,
+   "stop_reason": "end_turn",
+   "served_by": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 4,
+    "output_tokens": 2879,
+    "cache_write_tokens": 0,
+    "cache_read_tokens": 8529
+   },
+   "cost_usd": 0.0593,
+   "seconds": 27.4,
+   "ok": true,
+   "tests": [
+    {
+     "case": "test/000",
+     "ok": true,
+     "reason": null,
+     "max_rel_error": 5.2323014456870514e-14
+    },
+    {
+     "case": "test/001",
+     "ok": true,
+     "reason": null,
+     "max_rel_error": 0.0
+    },
+    {
+     "case": "test/002",
+     "ok": true,
+     "reason": null,
+     "max_rel_error": 1.0906532623803055e-12
+    },
+    {
+     "case": "test/003",
+     "ok": true,
+     "reason": null,
+     "max_rel_error": 1.9023604667917593e-14
+    },
+    {
+     "case": "test/004",
+     "ok": true,
+     "reason": null,
+     "max_rel_error": 1.196751936530371e-13
+    },
+    {
+     "case": "test/005",
+     "ok": true,
+     "reason": null,
+     "max_rel_error": 2.4266542099940127e-14
+    }
+   ],
+   "stage": "tests"
+  }
+ ],
+ "status": "accepted",
+ "error": null,
+ "holdout": {
+  "ok": true,
+  "status": "accepted",
+  "release_tests_ok": true,
+  "passed": 7,
+  "total": 7,
+  "results": [
+   {
+    "case": "holdout/000",
+    "ok": true,
+    "reason": null,
+    "max_rel_error": 1.862073308688378e-14
+   },
+   {
+    "case": "holdout/001",
+    "ok": true,
+    "reason": null,
+    "max_rel_error": 0.0
+   },
+   {
+    "case": "holdout/002",
+    "ok": true,
+    "reason": null,
+    "max_rel_error": 1.4522551485984096e-14
+   },
+   {
+    "case": "holdout/003",
+    "ok": true,
+    "reason": null,
+    "max_rel_error": 1.1731294925671897e-14
+   },
+   {
+    "case": "holdout/004",
+    "ok": true,
+    "reason": null,
+    "max_rel_error": 0.0
+   },
+   {
+    "case": "holdout/005",
+    "ok": true,
+    "reason": null,
+    "max_rel_error": 0.0
+   },
+   {
+    "case": "holdout/006",
+    "ok": true,
+    "reason": null,
+    "max_rel_error": 0.0
+   }
+  ],
+  "bit_exact": {
+   "exact": 5,
+   "total": 13
+  },
+  "outside": {
+   "total": 3,
+   "correct": 0,
+   "rejected": 3,
+   "wrong": 0,
+   "crashed": 0,
+   "results": [
+    {
+     "case": "outside/000",
+     "python": "raised",
+     "outcome": "rejected",
+     "stderr": "exit code 1\nnormalise does not accept NaN or infinite values"
+    },
+    {
+     "case": "outside/001",
+     "python": "raised",
+     "outcome": "rejected",
+     "stderr": "exit code 1\nnormalise does not accept NaN or infinite values"
+    },
+    {
+     "case": "outside/002",
+     "python": "raised",
+     "outcome": "rejected",
+     "stderr": "exit code 1\nunsupported input shape"
+    }
+   ]
+  }
+ },
+ "totals": {
+  "attempts": 1,
+  "first_attempt_ok": true,
+  "tests_ok": true,
+  "holdout_ok": true,
+  "outside_wrong": 0,
+  "cost_usd": 0.0593,
+  "input_tokens": 8533,
+  "output_tokens": 2879,
+  "seconds": 27.4
+ }
+}

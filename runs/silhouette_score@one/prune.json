@@ -1,0 +1,1059 @@
+{
+ "example": "silhouette_score@one",
+ "model_for_tokens": "claude-opus-5-5",
+ "exclude": [
+  "sklearn._config.*",
+  "sklearn.utils._param_validation.*",
+  "sklearn.utils._tags.*",
+  "sklearn.utils._set_output.*",
+  "sklearn.utils._metadata_requests.*",
+  "sklearn.callback.*",
+  "*.__sklearn_tags__",
+  "sklearn.base.BaseEstimator.*",
+  "sklearn.base._fit_context",
+  "sklearn.utils.validation.*",
+  "sklearn.utils._dataframe.*",
+  "sklearn.utils._array_api.*",
+  "sklearn.externals.array_api_compat.*",
+  "sklearn.utils.parallel.*",
+  "*_dispatcher",
+  "numpy._core.multiarray.*",
+  "numpy._core._ufunc_config.*"
+ ],
+ "overrides": {},
+ "sizes": {
+  "a_all_files": {
+   "lines": 30147,
+   "chars": 991645,
+   "tokens": 384393
+  },
+  "b_whole_functions": {
+   "lines": 1271,
+   "chars": 55730,
+   "tokens": 24755
+  },
+  "c0_strict": {
+   "lines": 970,
+   "chars": 45313,
+   "tokens": 19993
+  },
+  "c_pruned": {
+   "lines": 998,
+   "chars": 46957,
+   "tokens": 20646
+  }
+ },
+ "kept_functions": [
+  "target.run",
+  "scipy._lib._sparse.issparse",
+  "numpy._core.numeric.isscalar",
+  "sklearn.metrics.cluster._unsupervised.check_number_of_labels",
+  "sklearn.metrics.cluster._unsupervised.silhouette_score",
+  "sklearn.metrics.cluster._unsupervised._silhouette_reduce",
+  "sklearn.metrics.cluster._unsupervised.silhouette_samples",
+  "numpy._core.numerictypes._preprocess_dtype",
+  "numpy._core.numerictypes.isdtype",
+  "numpy._core.fromnumeric._wrapfunc",
+  "numpy._core.fromnumeric._wrapreduction",
+  "numpy._core.fromnumeric.reshape",
+  "numpy._core.fromnumeric.sum",
+  "numpy._core.fromnumeric.cumsum",
+  "numpy._core.fromnumeric.mean",
+  "sklearn.preprocessing._label.LabelEncoder.fit_transform",
+  "sklearn.utils._encode._unique",
+  "sklearn.utils._encode._unique_np",
+  "numpy.lib._arraysetops_impl._unpack_tuple",
+  "numpy.lib._arraysetops_impl.unique",
+  "numpy.lib._arraysetops_impl._unique1d",
+  "sklearn.utils._missing.is_scalar_nan",
+  "sklearn.metrics.pairwise._return_float_dtype",
+  "sklearn.metrics.pairwise._find_floating_dtype_allow_sparse",
+  "sklearn.metrics.pairwise.check_pairwise_arrays",
+  "sklearn.metrics.pairwise.euclidean_distances",
+  "sklearn.metrics.pairwise._euclidean_distances",
+  "sklearn.metrics.pairwise._parallel_pairwise",
+  "sklearn.metrics.pairwise._check_chunk_size",
+  "sklearn.metrics.pairwise._precompute_metric_params",
+  "sklearn.metrics.pairwise.pairwise_distances_chunked",
+  "sklearn.metrics.pairwise.pairwise_distances",
+  "sklearn.utils._chunking.gen_batches",
+  "sklearn.utils._chunking.get_chunk_n_rows",
+  "sklearn.utils.extmath.row_norms",
+  "sklearn.utils.extmath.safe_sparse_dot",
+  "numpy._core.einsumfunc.einsum",
+  "numpy.lib._index_tricks_impl.fill_diagonal",
+  "numpy._core._methods._amin",
+  "numpy._core._methods._count_reduce_items",
+  "numpy._core._methods._mean",
+  "sklearn.externals.array_api_extra._elementwise.nan_to_num",
+  "numpy.lib._type_check_impl._getmaxmin",
+  "numpy.lib._type_check_impl.nan_to_num",
+  "numpy._core.getlimits.finfo.__new__",
+  "numpy.lib._ufunclike_impl.isposinf",
+  "numpy.lib._ufunclike_impl.isneginf"
+ ],
+ "excluded_functions": [
+  "numpy._core._ufunc_config.errstate.__enter__",
+  "numpy._core._ufunc_config.errstate.__exit__",
+  "numpy._core._ufunc_config.errstate.__init__",
+  "numpy._core.einsumfunc._einsum_dispatcher",
+  "numpy._core.fromnumeric._cumsum_dispatcher",
+  "numpy._core.fromnumeric._mean_dispatcher",
+  "numpy._core.fromnumeric._reshape_dispatcher",
+  "numpy._core.fromnumeric._sum_dispatcher",
+  "numpy._core.multiarray.bincount",
+  "numpy._core.multiarray.concatenate",
+  "numpy._core.multiarray.copyto",
+  "numpy.lib._arraysetops_impl._unique_dispatcher",
+  "numpy.lib._index_tricks_impl._fill_diagonal_dispatcher",
+  "numpy.lib._type_check_impl._nan_to_num_dispatcher",
+  "numpy.lib._ufunclike_impl._dispatcher",
+  "sklearn._config._get_threadlocal_config",
+  "sklearn._config.config_context",
+  "sklearn._config.get_config",
+  "sklearn._config.set_config",
+  "sklearn.externals.array_api_compat._internal.get_xp",
+  "sklearn.externals.array_api_compat.common._aliases._unique_kwargs",
+  "sklearn.externals.array_api_compat.common._aliases.reshape",
+  "sklearn.externals.array_api_compat.common._aliases.unique_inverse",
+  "sklearn.externals.array_api_compat.common._helpers._check_device",
+  "sklearn.externals.array_api_compat.common._helpers._is_jax_zero_gradient_array",
+  "sklearn.externals.array_api_compat.common._helpers.array_namespace",
+  "sklearn.externals.array_api_compat.common._helpers.is_jax_namespace",
+  "sklearn.externals.array_api_compat.numpy._aliases.asarray",
+  "sklearn.utils._array_api._asarray_with_order",
+  "sklearn.utils._array_api._check_array_api_dispatch",
+  "sklearn.utils._array_api._fill_diagonal",
+  "sklearn.utils._array_api._is_numpy_namespace",
+  "sklearn.utils._array_api._modify_in_place_if_numpy",
+  "sklearn.utils._array_api._remove_non_arrays",
+  "sklearn.utils._array_api._single_array_device",
+  "sklearn.utils._array_api._validate_diagonal_args",
+  "sklearn.utils._array_api.device",
+  "sklearn.utils._array_api.get_namespace",
+  "sklearn.utils._array_api.get_namespace_and_device",
+  "sklearn.utils._dataframe.is_df_or_series",
+  "sklearn.utils._dataframe.is_pandas_df_or_series",
+  "sklearn.utils._dataframe.is_polars_df_or_series",
+  "sklearn.utils._dataframe.is_pyarrow_data",
+  "sklearn.utils._param_validation.Interval.__init__",
+  "sklearn.utils._param_validation.Interval._check_params",
+  "sklearn.utils._param_validation.Interval.is_satisfied_by",
+  "sklearn.utils._param_validation.Options.is_satisfied_by",
+  "sklearn.utils._param_validation._ArrayLikes.is_satisfied_by",
+  "sklearn.utils._param_validation._Constraint.__init__",
+  "sklearn.utils._param_validation._InstancesOf.__init__",
+  "sklearn.utils._param_validation._InstancesOf.is_satisfied_by",
+  "sklearn.utils._param_validation._NoneConstraint.is_satisfied_by",
+  "sklearn.utils._param_validation._RandomStates.__init__",
+  "sklearn.utils._param_validation._RandomStates.is_satisfied_by",
+  "sklearn.utils._param_validation.make_constraint",
+  "sklearn.utils._param_validation.validate_parameter_constraints",
+  "sklearn.utils._param_validation.validate_params",
+  "sklearn.utils.validation._assert_all_finite",
+  "sklearn.utils.validation._check_estimator_name",
+  "sklearn.utils.validation._check_y",
+  "sklearn.utils.validation._ensure_no_complex_data",
+  "sklearn.utils.validation._is_arraylike",
+  "sklearn.utils.validation._is_arraylike_not_scalar",
+  "sklearn.utils.validation._is_extension_array_dtype",
+  "sklearn.utils.validation._num_samples",
+  "sklearn.utils.validation._nw_into_df_or_series",
+  "sklearn.utils.validation.check_X_y",
+  "sklearn.utils.validation.check_array",
+  "sklearn.utils.validation.check_consistent_length",
+  "sklearn.utils.validation.column_or_1d"
+ ],
+ "branches": [
+  {
+   "id": "sklearn.metrics.cluster._unsupervised:43",
+   "function": "sklearn.metrics.cluster._unsupervised.check_number_of_labels",
+   "kind": "data",
+   "condition": "not 1 < n_labels < n_samples",
+   "action": "keep",
+   "lines": 4
+  },
+  {
+   "id": "sklearn.metrics.cluster._unsupervised:139",
+   "function": "sklearn.metrics.cluster._unsupervised.silhouette_score",
+   "kind": "config",
+   "condition": "sample_size is not None",
+   "action": "prune",
+   "lines": 7
+  },
+  {
+   "id": "sklearn.metrics.cluster._unsupervised:171",
+   "function": "sklearn.metrics.cluster._unsupervised._silhouette_reduce",
+   "kind": "config",
+   "condition": "issparse(D_chunk)",
+   "action": "prune",
+   "lines": 12
+  },
+  {
+   "id": "sklearn.metrics.cluster._unsupervised:288",
+   "function": "sklearn.metrics.cluster._unsupervised.silhouette_samples",
+   "kind": "config",
+   "condition": "metric == 'precomputed'",
+   "action": "prune",
+   "lines": 11
+  },
+  {
+   "id": "numpy._core.numerictypes:319",
+   "function": "numpy._core.numerictypes._preprocess_dtype",
+   "kind": "config",
+   "condition": "isinstance(dtype, ndarray) or dtype not in allTypes.values()",
+   "action": "prune",
+   "lines": 6
+  },
+  {
+   "id": "numpy._core.numerictypes:372",
+   "function": "numpy._core.numerictypes.isdtype",
+   "kind": "error",
+   "condition": "_PreprocessDTypeError never raised",
+   "action": "prune",
+   "lines": 4
+  },
+  {
+   "id": "numpy._core.numerictypes:383",
+   "function": "numpy._core.numerictypes.isdtype",
+   "kind": "config",
+   "condition": "kind == 'bool'",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "numpy._core.numerictypes:385",
+   "function": "numpy._core.numerictypes.isdtype",
+   "kind": "config",
+   "condition": "kind == 'signed integer'",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "numpy._core.numerictypes:387",
+   "function": "numpy._core.numerictypes.isdtype",
+   "kind": "config",
+   "condition": "kind == 'unsigned integer'",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "numpy._core.numerictypes:394",
+   "function": "numpy._core.numerictypes.isdtype",
+   "kind": "config",
+   "condition": "not (kind == 'complex floating')",
+   "action": "prune",
+   "lines": 20
+  },
+  {
+   "id": "numpy._core.fromnumeric:51",
+   "function": "numpy._core.fromnumeric._wrapfunc",
+   "kind": "config",
+   "condition": "bound is None",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "numpy._core.fromnumeric:63",
+   "function": "numpy._core.fromnumeric._wrapfunc",
+   "kind": "error",
+   "condition": "TypeError never raised",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "numpy._core.fromnumeric:71",
+   "function": "numpy._core.fromnumeric._wrapreduction",
+   "kind": "config",
+   "condition": "type(obj) is not mu.ndarray",
+   "action": "prune",
+   "lines": 11
+  },
+  {
+   "id": "numpy._core.fromnumeric:298",
+   "function": "numpy._core.fromnumeric.reshape",
+   "kind": "config",
+   "condition": "copy is not None",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "numpy._core.fromnumeric:2457",
+   "function": "numpy._core.fromnumeric.sum",
+   "kind": "config",
+   "condition": "isinstance(a, _gentype)",
+   "action": "prune",
+   "lines": 5
+  },
+  {
+   "id": "numpy._core.fromnumeric:3851",
+   "function": "numpy._core.fromnumeric.mean",
+   "kind": "config",
+   "condition": "keepdims is not np._NoValue",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "numpy._core.fromnumeric:3853",
+   "function": "numpy._core.fromnumeric.mean",
+   "kind": "config",
+   "condition": "where is not np._NoValue",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "numpy._core.fromnumeric:3855",
+   "function": "numpy._core.fromnumeric.mean",
+   "kind": "config",
+   "condition": "type(a) is not mu.ndarray",
+   "action": "prune",
+   "lines": 6
+  },
+  {
+   "id": "sklearn.utils._encode:46",
+   "function": "sklearn.utils._encode._unique",
+   "kind": "config",
+   "condition": "values.dtype == object",
+   "action": "prune",
+   "lines": 3
+  },
+  {
+   "id": "sklearn.utils._encode:63",
+   "function": "sklearn.utils._encode._unique_np",
+   "kind": "config",
+   "condition": "return_inverse and return_counts",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "sklearn.utils._encode:66",
+   "function": "sklearn.utils._encode._unique_np",
+   "kind": "config",
+   "condition": "not (return_inverse)",
+   "action": "prune",
+   "lines": 4
+  },
+  {
+   "id": "sklearn.utils._encode:74",
+   "function": "sklearn.utils._encode._unique_np",
+   "kind": "config",
+   "condition": "uniques.size and is_scalar_nan(uniques[-1])",
+   "action": "prune",
+   "lines": 8
+  },
+  {
+   "id": "sklearn.utils._encode:89",
+   "function": "sklearn.utils._encode._unique_np",
+   "kind": "config",
+   "condition": "return_counts",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "numpy.lib._arraysetops_impl:134",
+   "function": "numpy.lib._arraysetops_impl._unpack_tuple",
+   "kind": "data",
+   "condition": "len(x) == 1",
+   "action": "keep",
+   "lines": 1
+  },
+  {
+   "id": "numpy.lib._arraysetops_impl:295",
+   "function": "numpy.lib._arraysetops_impl.unique",
+   "kind": "config",
+   "condition": "axis is not None",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "numpy.lib._arraysetops_impl:302",
+   "function": "numpy.lib._arraysetops_impl.unique",
+   "kind": "config",
+   "condition": "not (axis is None or ar.ndim == 1)",
+   "action": "prune",
+   "lines": 46
+  },
+  {
+   "id": "numpy.lib._arraysetops_impl:362",
+   "function": "numpy.lib._arraysetops_impl._unique1d",
+   "kind": "data",
+   "condition": "len(ar.shape) != 1",
+   "action": "keep",
+   "lines": 1
+  },
+  {
+   "id": "numpy.lib._arraysetops_impl:370",
+   "function": "numpy.lib._arraysetops_impl._unique1d",
+   "kind": "data",
+   "condition": "not optional_indices and (not return_counts) and (not np.ma.is_masked(ar))",
+   "action": "keep",
+   "lines": 9
+  },
+  {
+   "id": "numpy.lib._arraysetops_impl:385",
+   "function": "numpy.lib._arraysetops_impl._unique1d",
+   "kind": "config",
+   "condition": "not (optional_indices)",
+   "action": "prune",
+   "lines": 2
+  },
+  {
+   "id": "numpy.lib._arraysetops_impl:391",
+   "function": "numpy.lib._arraysetops_impl._unique1d",
+   "kind": "config",
+   "condition": "equal_nan and aux.shape[0] > 0 and (aux.dtype.kind in 'cfmM') and np.isnan(aux[-1])",
+   "action": "prune",
+   "lines": 9
+  },
+  {
+   "id": "numpy.lib._arraysetops_impl:405",
+   "function": "numpy.lib._arraysetops_impl._unique1d",
+   "kind": "config",
+   "condition": "return_index",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "numpy.lib._arraysetops_impl:412",
+   "function": "numpy.lib._arraysetops_impl._unique1d",
+   "kind": "config",
+   "condition": "return_counts",
+   "action": "prune",
+   "lines": 2
+  },
+  {
+   "id": "sklearn.metrics.pairwise:58",
+   "function": "sklearn.metrics.pairwise._return_float_dtype",
+   "kind": "config",
+   "condition": "not issparse(X) and (not isinstance(X, np.ndarray))",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "sklearn.metrics.pairwise:61",
+   "function": "sklearn.metrics.pairwise._return_float_dtype",
+   "kind": "config",
+   "condition": "Y is None",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "sklearn.metrics.pairwise:63",
+   "function": "sklearn.metrics.pairwise._return_float_dtype",
+   "kind": "config",
+   "condition": "not issparse(Y) and (not isinstance(Y, np.ndarray))",
+   "action": "prune",
+   "lines": 2
+  },
+  {
+   "id": "sklearn.metrics.pairwise:69",
+   "function": "sklearn.metrics.pairwise._return_float_dtype",
+   "kind": "config",
+   "condition": "X.dtype == Y_dtype == np.float32",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "sklearn.metrics.pairwise:81",
+   "function": "sklearn.metrics.pairwise._find_floating_dtype_allow_sparse",
+   "kind": "config",
+   "condition": "not (any([issparse(X), issparse(Y)]) or _is_numpy_namespace(xp))",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "sklearn.metrics.pairwise:185",
+   "function": "sklearn.metrics.pairwise.check_pairwise_arrays",
+   "kind": "config",
+   "condition": "not (Y is X or Y is None)",
+   "action": "prune",
+   "lines": 18
+  },
+  {
+   "id": "sklearn.metrics.pairwise:205",
+   "function": "sklearn.metrics.pairwise.check_pairwise_arrays",
+   "kind": "config",
+   "condition": "precomputed",
+   "action": "prune",
+   "lines": 6
+  },
+  {
+   "id": "sklearn.metrics.pairwise:214",
+   "function": "sklearn.metrics.pairwise.check_pairwise_arrays",
+   "kind": "data",
+   "condition": "ensure_2d and X.shape[1] != Y.shape[1]",
+   "action": "keep",
+   "lines": 4
+  },
+  {
+   "id": "sklearn.metrics.pairwise:348",
+   "function": "sklearn.metrics.pairwise.euclidean_distances",
+   "kind": "config",
+   "condition": "X_norm_squared is not None",
+   "action": "prune",
+   "lines": 11
+  },
+  {
+   "id": "sklearn.metrics.pairwise:361",
+   "function": "sklearn.metrics.pairwise.euclidean_distances",
+   "kind": "config",
+   "condition": "Y_norm_squared is not None",
+   "action": "prune",
+   "lines": 11
+  },
+  {
+   "id": "sklearn.metrics.pairwise:387",
+   "function": "sklearn.metrics.pairwise._euclidean_distances",
+   "kind": "config",
+   "condition": "X_norm_squared is not None and X_norm_squared.dtype != xp.float32",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "sklearn.metrics.pairwise:391",
+   "function": "sklearn.metrics.pairwise._euclidean_distances",
+   "kind": "config",
+   "condition": "not (X.dtype != xp.float32)",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "sklearn.metrics.pairwise:396",
+   "function": "sklearn.metrics.pairwise._euclidean_distances",
+   "kind": "config",
+   "condition": "not (Y is X)",
+   "action": "prune",
+   "lines": 6
+  },
+  {
+   "id": "sklearn.metrics.pairwise:406",
+   "function": "sklearn.metrics.pairwise._euclidean_distances",
+   "kind": "config",
+   "condition": "X.dtype == xp.float32 or Y.dtype == xp.float32",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "sklearn.metrics.pairwise:424",
+   "function": "sklearn.metrics.pairwise._euclidean_distances",
+   "kind": "config",
+   "condition": "squared",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "sklearn.metrics.pairwise:1978",
+   "function": "sklearn.metrics.pairwise._parallel_pairwise",
+   "kind": "config",
+   "condition": "Y is None",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "sklearn.metrics.pairwise:1984",
+   "function": "sklearn.metrics.pairwise._parallel_pairwise",
+   "kind": "config",
+   "condition": "not (effective_n_jobs(n_jobs) == 1)",
+   "action": "prune",
+   "lines": 28
+  },
+  {
+   "id": "sklearn.metrics.pairwise:2074",
+   "function": "sklearn.metrics.pairwise._check_chunk_size",
+   "kind": "config",
+   "condition": "reduced is None",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "sklearn.metrics.pairwise:2077",
+   "function": "sklearn.metrics.pairwise._check_chunk_size",
+   "kind": "config",
+   "condition": "not is_tuple",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "sklearn.metrics.pairwise:2079",
+   "function": "sklearn.metrics.pairwise._check_chunk_size",
+   "kind": "config",
+   "condition": "any((isinstance(r, tuple) or not hasattr(r, '__iter__') for r in reduced))",
+   "action": "prune",
+   "lines": 4
+  },
+  {
+   "id": "sklearn.metrics.pairwise:2084",
+   "function": "sklearn.metrics.pairwise._check_chunk_size",
+   "kind": "data",
+   "condition": "any((_num_samples(r) != chunk_size for r in reduced))",
+   "action": "keep",
+   "lines": 6
+  },
+  {
+   "id": "sklearn.metrics.pairwise:2095",
+   "function": "sklearn.metrics.pairwise._precompute_metric_params",
+   "kind": "config",
+   "condition": "metric == 'seuclidean' and 'V' not in kwds",
+   "action": "prune",
+   "lines": 8
+  },
+  {
+   "id": "sklearn.metrics.pairwise:2104",
+   "function": "sklearn.metrics.pairwise._precompute_metric_params",
+   "kind": "config",
+   "condition": "metric == 'mahalanobis' and 'VI' not in kwds",
+   "action": "prune",
+   "lines": 8
+  },
+  {
+   "id": "sklearn.metrics.pairwise:2256",
+   "function": "sklearn.metrics.pairwise.pairwise_distances_chunked",
+   "kind": "config",
+   "condition": "metric == 'precomputed'",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "sklearn.metrics.pairwise:2284",
+   "function": "sklearn.metrics.pairwise.pairwise_distances_chunked",
+   "kind": "data",
+   "condition": "not (sl.start == 0 and sl.stop == n_samples_X)",
+   "action": "keep",
+   "lines": 1
+  },
+  {
+   "id": "sklearn.metrics.pairwise:2453",
+   "function": "sklearn.metrics.pairwise.pairwise_distances",
+   "kind": "config",
+   "condition": "metric == 'precomputed'",
+   "action": "prune",
+   "lines": 10
+  },
+  {
+   "id": "sklearn.metrics.pairwise:2465",
+   "function": "sklearn.metrics.pairwise.pairwise_distances",
+   "kind": "config",
+   "condition": "not (metric in PAIRWISE_DISTANCE_FUNCTIONS)",
+   "action": "prune",
+   "lines": 28
+  },
+  {
+   "id": "sklearn.utils._chunking:74",
+   "function": "sklearn.utils._chunking.gen_batches",
+   "kind": "data",
+   "condition": "end + min_batch_size > n",
+   "action": "keep",
+   "lines": 1
+  },
+  {
+   "id": "sklearn.utils._chunking:78",
+   "function": "sklearn.utils._chunking.gen_batches",
+   "kind": "data",
+   "condition": "start < n",
+   "action": "keep",
+   "lines": 1
+  },
+  {
+   "id": "sklearn.utils._chunking:172",
+   "function": "sklearn.utils._chunking.get_chunk_n_rows",
+   "kind": "data",
+   "condition": "chunk_n_rows < 1",
+   "action": "keep",
+   "lines": 6
+  },
+  {
+   "id": "sklearn.utils.extmath:81",
+   "function": "sklearn.utils.extmath.row_norms",
+   "kind": "config",
+   "condition": "sparse.issparse(X)",
+   "action": "prune",
+   "lines": 4
+  },
+  {
+   "id": "sklearn.utils.extmath:92",
+   "function": "sklearn.utils.extmath.row_norms",
+   "kind": "config",
+   "condition": "not (_is_numpy_namespace(xp))",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "sklearn.utils.extmath:94",
+   "function": "sklearn.utils.extmath.row_norms",
+   "kind": "config",
+   "condition": "not squared",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "sklearn.utils.extmath:197",
+   "function": "sklearn.utils.extmath.safe_sparse_dot",
+   "kind": "config",
+   "condition": "a.ndim > 2 or b.ndim > 2",
+   "action": "prune",
+   "lines": 20
+  },
+  {
+   "id": "sklearn.utils.extmath:227",
+   "function": "sklearn.utils.extmath.safe_sparse_dot",
+   "kind": "config",
+   "condition": "dense_output and a.ndim == 2 and (b.ndim == 2) and (sparse.issparse(a) and a.format in ('csc', 'csr')) and (sparse.isspa",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "sklearn.utils.extmath:237",
+   "function": "sklearn.utils.extmath.safe_sparse_dot",
+   "kind": "config",
+   "condition": "sparse.issparse(a) and sparse.issparse(b) and dense_output and hasattr(ret, 'toarray')",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "numpy._core.einsumfunc:1607",
+   "function": "numpy._core.einsumfunc.einsum",
+   "kind": "config",
+   "condition": "specified_out",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "numpy._core.einsumfunc:1612",
+   "function": "numpy._core.einsumfunc.einsum",
+   "kind": "config",
+   "condition": "not (optimize is False)",
+   "action": "prune",
+   "lines": 36
+  },
+  {
+   "id": "numpy.lib._index_tricks_impl:906",
+   "function": "numpy.lib._index_tricks_impl.fill_diagonal",
+   "kind": "config",
+   "condition": "a.ndim < 2",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "numpy.lib._index_tricks_impl:918",
+   "function": "numpy.lib._index_tricks_impl.fill_diagonal",
+   "kind": "config",
+   "condition": "not (a.ndim == 2)",
+   "action": "prune",
+   "lines": 3
+  },
+  {
+   "id": "numpy._core._methods:79",
+   "function": "numpy._core._methods._count_reduce_items",
+   "kind": "config",
+   "condition": "not (axis is None)",
+   "action": "prune",
+   "lines": 2
+  },
+  {
+   "id": "numpy._core._methods:90",
+   "function": "numpy._core._methods._count_reduce_items",
+   "kind": "config",
+   "condition": "not (where is True)",
+   "action": "prune",
+   "lines": 4
+  },
+  {
+   "id": "numpy._core._methods:122",
+   "function": "numpy._core._methods._mean",
+   "kind": "config",
+   "condition": "rcount == 0 if where is True else umr_any(rcount == 0, axis=None)",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "numpy._core._methods:127",
+   "function": "numpy._core._methods._mean",
+   "kind": "config",
+   "condition": "issubclass(arr.dtype.type, (nt.integer, nt.bool))",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "numpy._core._methods:129",
+   "function": "numpy._core._methods._mean",
+   "kind": "config",
+   "condition": "issubclass(arr.dtype.type, nt.float16)",
+   "action": "prune",
+   "lines": 2
+  },
+  {
+   "id": "numpy._core._methods:134",
+   "function": "numpy._core._methods._mean",
+   "kind": "config",
+   "condition": "isinstance(ret, mu.ndarray)",
+   "action": "prune",
+   "lines": 4
+  },
+  {
+   "id": "numpy._core._methods:140",
+   "function": "numpy._core._methods._mean",
+   "kind": "config",
+   "condition": "is_float16_result",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "numpy._core._methods:144",
+   "function": "numpy._core._methods._mean",
+   "kind": "config",
+   "condition": "not (hasattr(ret, 'dtype'))",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "sklearn.externals.array_api_extra._elementwise:258",
+   "function": "sklearn.externals.array_api_extra._elementwise.nan_to_num",
+   "kind": "config",
+   "condition": "isinstance(fill_value, complex)",
+   "action": "prune",
+   "lines": 2
+  },
+  {
+   "id": "sklearn.externals.array_api_extra._elementwise:274",
+   "function": "sklearn.externals.array_api_extra._elementwise.nan_to_num",
+   "kind": "config",
+   "condition": "not (_compat.is_cupy_namespace(xp) or _compat.is_jax_namespace(xp) or _compat.is_numpy_namespace(xp) or _compat.is_torch",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "numpy.lib._type_check_impl:470",
+   "function": "numpy.lib._type_check_impl.nan_to_num",
+   "kind": "config",
+   "condition": "not issubclass(xtype, _nx.inexact)",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "numpy.lib._type_check_impl:477",
+   "function": "numpy.lib._type_check_impl.nan_to_num",
+   "kind": "config",
+   "condition": "posinf is not None",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "numpy.lib._type_check_impl:479",
+   "function": "numpy.lib._type_check_impl.nan_to_num",
+   "kind": "config",
+   "condition": "neginf is not None",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "numpy._core.getlimits:171",
+   "function": "numpy._core.getlimits.finfo.__new__",
+   "kind": "config",
+   "condition": "dtype is None",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "numpy._core.getlimits:178",
+   "function": "numpy._core.getlimits.finfo.__new__",
+   "kind": "error",
+   "condition": "TypeError never raised",
+   "action": "prune",
+   "lines": 1
+  },
+  {
+   "id": "numpy._core.getlimits:180",
+   "function": "numpy._core.getlimits.finfo.__new__",
+   "kind": "config",
+   "condition": "not (dtype is None)",
+   "action": "prune",
+   "lines": 40
+  },
+  {
+   "id": "numpy.lib._ufunclike_impl:138",
+   "function": "numpy.lib._ufunclike_impl.isposinf",
+   "kind": "error",
+   "condition": "TypeError never raised",
+   "action": "prune",
+   "lines": 3
+  },
+  {
+   "id": "numpy.lib._ufunclike_impl:208",
+   "function": "numpy.lib._ufunclike_impl.isneginf",
+   "kind": "error",
+   "condition": "TypeError never raised",
+   "action": "prune",
+   "lines": 3
+  }
+ ],
+ "compiled_functions": [
+  {
+   "name": "numpy._core._multiarray_umath._unique_hash",
+   "signature": null,
+   "doc": "Collect unique values via a hash map.",
+   "source": false
+  },
+  {
+   "name": "numpy._core._multiarray_umath.c_einsum",
+   "signature": null,
+   "doc": "c_einsum(subscripts, *operands, out=None, dtype=None, order='K',\n       casting='safe')\n",
+   "source": false
+  },
+  {
+   "name": "numpy.add",
+   "signature": "(x1, x2, /, out=None, *, where=True, casting='same_kind', order='K', dtype=None, subok=True, signature=None)",
+   "doc": "add(x1, x2, /, out=None, *, where=True, casting='same_kind', order='K', dtype=None, subok=True[, signature])\n\nAdd arguments element-wise.",
+   "source": false
+  },
+  {
+   "name": "numpy.add.reduce",
+   "signature": "(array, /, axis=0, dtype=None, out=None, **kwargs)",
+   "doc": "reduce(array, axis=0, dtype=None, out=None, keepdims=False, initial=<no value>, where=True)\n\nReduces `array`'s dimension by one, by applying ufunc along one axis.",
+   "source": true
+  },
+  {
+   "name": "numpy.arange",
+   "signature": "(start_or_stop, /, stop=None, step=1, *, dtype=None, device=None, like=None)",
+   "doc": "arange([start,] stop[, step,], dtype=None, *, device=None, like=None)\n\nReturn evenly spaced values within a given interval.",
+   "source": false
+  },
+  {
+   "name": "numpy.array",
+   "signature": "(object, dtype=None, *, copy=True, order='K', subok=False, ndmin=0, ndmax=0, like=None)",
+   "doc": "array(object, dtype=None, *, copy=True, order='K', subok=False, ndmin=0,\n      ndmax=0, like=None)\n",
+   "source": false
+  },
+  {
+   "name": "numpy.asanyarray",
+   "signature": "(a, dtype=None, order=None, *, device=None, copy=None, like=None)",
+   "doc": "asanyarray(a, dtype=None, order=None, *, device=None, copy=None, like=None)\n\nConvert the input to an ndarray, but pass ndarray subclasses through.",
+   "source": false
+  },
+  {
+   "name": "numpy.asarray",
+   "signature": "(a, dtype=None, order=None, *, device=None, copy=None, like=None)",
+   "doc": "asarray(a, dtype=None, order=None, *, device=None, copy=None, like=None)\n\nConvert the input to an array.",
+   "source": false
+  },
+  {
+   "name": "numpy.bincount",
+   "signature": "(x, /, weights=None, minlength=0)",
+   "doc": "bincount(x, /, weights=None, minlength=0)\n\nCount number of occurrences of each value in array of non-negative ints.",
+   "source": true
+  },
+  {
+   "name": "numpy.ceil",
+   "signature": "(x, /, out=None, *, where=True, casting='same_kind', order='K', dtype=None, subok=True, signature=None)",
+   "doc": "ceil(x, /, out=None, *, where=True, casting='same_kind', order='K', dtype=None, subok=True[, signature])\n\nReturn the ceiling of the input, element-wise.",
+   "source": false
+  },
+  {
+   "name": "numpy.concatenate",
+   "signature": "(arrays, /, axis=0, out=None, *, dtype=None, casting='same_kind')",
+   "doc": "Join a sequence of arrays along an existing axis.\n\n.. versionadded:: 2.0",
+   "source": false
+  },
+  {
+   "name": "numpy.copyto",
+   "signature": "(dst, src, casting='same_kind', where=True)",
+   "doc": "copyto(dst, src, casting='same_kind', where=True)\n\nCopies values from one array to another, broadcasting as necessary.",
+   "source": false
+  },
+  {
+   "name": "numpy.empty",
+   "signature": "(shape, dtype=None, order='C', *, device=None, like=None)",
+   "doc": "empty(shape, dtype=None, order='C', *, device=None, like=None)\n\nReturn a new array of given shape and type, without initializing entries.",
+   "source": false
+  },
+  {
+   "name": "numpy.isinf",
+   "signature": "(x, /, out=None, *, where=True, casting='same_kind', order='K', dtype=None, subok=True, signature=None)",
+   "doc": "isinf(x, /, out=None, *, where=True, casting='same_kind', order='K', dtype=None, subok=True[, signature])\n\nTest element-wise for positive or negative infinity.",
+   "source": false
+  },
+  {
+   "name": "numpy.isnan",
+   "signature": "(x, /, out=None, *, where=True, casting='same_kind', order='K', dtype=None, subok=True, signature=None)",
+   "doc": "isnan(x, /, out=None, *, where=True, casting='same_kind', order='K', dtype=None, subok=True[, signature])\n\nTest element-wise for NaN and return result as a boolean array.",
+   "source": false
+  },
+  {
+   "name": "numpy.lib.array_utils.normalize_axis_index",
+   "signature": null,
+   "doc": "normalize_axis_index(axis, ndim, msg_prefix=None)\n\nNormalizes an axis index, `axis`, such that is a valid positive index into",
+   "source": false
+  },
+  {
+   "name": "numpy.logical_and",
+   "signature": "(x1, x2, /, out=None, *, where=True, casting='same_kind', order='K', dtype=None, subok=True, signature=None)",
+   "doc": "logical_and(x1, x2, /, out=None, *, where=True, casting='same_kind', order='K', dtype=None, subok=True[, signature])\n\nCompute the truth value of x1 AND x2 element-wise.",
+   "source": false
+  },
+  {
+   "name": "numpy.logical_or.reduce",
+   "signature": "(array, /, axis=0, dtype=None, out=None, **kwargs)",
+   "doc": "reduce(array, axis=0, dtype=None, out=None, keepdims=False, initial=<no value>, where=True)\n\nReduces `array`'s dimension by one, by applying ufunc along one axis.",
+   "source": false
+  },
+  {
+   "name": "numpy.maximum",
+   "signature": "(x1, x2, /, out=None, *, where=True, casting='same_kind', order='K', dtype=None, subok=True, signature=None)",
+   "doc": "maximum(x1, x2, /, out=None, *, where=True, casting='same_kind', order='K', dtype=None, subok=True[, signature])\n\nElement-wise maximum of array elements.",
+   "source": false
+  },
+  {
+   "name": "numpy.minimum.reduce",
+   "signature": "(array, /, axis=0, dtype=None, out=None, **kwargs)",
+   "doc": "reduce(array, axis=0, dtype=None, out=None, keepdims=False, initial=<no value>, where=True)\n\nReduces `array`'s dimension by one, by applying ufunc along one axis.",
+   "source": false
+  },
+  {
+   "name": "numpy.ndarray.argsort",
+   "signature": "(self, /, axis=-1, kind=None, order=None, *, stable=None, descending=None)",
+   "doc": "a.argsort(axis=-1, kind=None, order=None, *, stable=None, descending=None)\n\nReturns the indices that would sort this array.",
+   "source": false
+  },
+  {
+   "name": "numpy.ndarray.cumsum",
+   "signature": "(self, /, axis=None, dtype=None, out=None)",
+   "doc": "a.cumsum(axis=None, dtype=None, out=None)\n\nReturn the cumulative sum of the elements along the given axis.",
+   "source": false
+  },
+  {
+   "name": "numpy.ndarray.flatten",
+   "signature": "(self, /, order='C')",
+   "doc": "a.flatten(order='C')\n\nReturn a copy of the array collapsed into one dimension.",
+   "source": false
+  },
+  {
+   "name": "numpy.ndarray.min",
+   "signature": "(self, /, axis=None, out=None, **kwargs)",
+   "doc": "a.min(axis=None, out=None, *, keepdims=<no value>, initial=<no value>, where=<no value>)\n\nReturn the minimum along a given axis.",
+   "source": false
+  },
+  {
+   "name": "numpy.ndarray.reshape",
+   "signature": "(self, /, *shape, order='C', copy=None)",
+   "doc": "a.reshape(shape, /, *, order='C', copy=None)\na.reshape(*shape, order='C', copy=None)\n",
+   "source": false
+  },
+  {
+   "name": "numpy.ndarray.take",
+   "signature": "(self, indices, /, axis=None, out=None, mode='raise')",
+   "doc": "a.take(indices, axis=None, out=None, mode='raise')\n\nReturn an array formed from the elements of `a` at the given indices.",
+   "source": false
+  },
+  {
+   "name": "numpy.signbit",
+   "signature": "(x, /, out=None, *, where=True, casting='same_kind', order='K', dtype=None, subok=True, signature=None)",
+   "doc": "signbit(x, /, out=None, *, where=True, casting='same_kind', order='K', dtype=None, subok=True[, signature])\n\nReturns element-wise True where signbit is set (less than zero).",
+   "source": false
+  },
+  {
+   "name": "numpy.zeros",
+   "signature": "(shape, dtype=None, order='C', *, device=None, like=None)",
+   "doc": "zeros(shape, dtype=None, order='C', *, device=None, like=None)\n\nReturn a new array of given shape and type, filled with zeros.",
+   "source": false
+  }
+ ]
+}

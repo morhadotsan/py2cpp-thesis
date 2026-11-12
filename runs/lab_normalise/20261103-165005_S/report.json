@@ -1,0 +1,241 @@
+{
+ "example": "lab_normalise",
+ "setting": "S",
+ "label": "e3",
+ "trial": 2,
+ "run": "20261103-165005_S",
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "rtol": 1e-09,
+ "floor": 1e-12,
+ "max_repairs": 3,
+ "prompt_chars": 2493,
+ "attempts": [
+  {
+   "number": 1,
+   "stop_reason": "end_turn",
+   "served_by": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 4,
+    "output_tokens": 1573,
+    "cache_write_tokens": 0,
+    "cache_read_tokens": 982
+   },
+   "cost_usd": 0.03167,
+   "seconds": 15.6,
+   "ok": false,
+   "tests": [
+    {
+     "case": "test/000",
+     "ok": false,
+     "reason": "out_0: 60 of 60 values differ",
+     "max_rel_error": 10.213795347149453
+    },
+    {
+     "case": "test/001",
+     "ok": false,
+     "reason": "out_0: 200 of 200 values differ",
+     "max_rel_error": 41.36989430783561
+    },
+    {
+     "case": "test/002",
+     "ok": false,
+     "reason": "out_0: 300 of 300 values differ",
+     "max_rel_error": 84.54639665405048
+    },
+    {
+     "case": "test/003",
+     "ok": false,
+     "reason": "out_0: 50 of 50 values differ",
+     "max_rel_error": 8.306815089224997
+    },
+    {
+     "case": "test/004",
+     "ok": false,
+     "reason": "out_0: 300 of 300 values differ",
+     "max_rel_error": 237.2551143880504
+    },
+    {
+     "case": "test/005",
+     "ok": false,
+     "reason": "out_0: 198 of 198 values differ",
+     "max_rel_error": 34.02074428938517
+    }
+   ],
+   "stage": "tests"
+  },
+  {
+   "number": 2,
+   "stop_reason": "end_turn",
+   "served_by": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 4,
+    "output_tokens": 2773,
+    "cache_write_tokens": 1949,
+    "cache_read_tokens": 982
+   },
+   "cost_usd": 0.06542,
+   "seconds": 27.3,
+   "ok": false,
+   "tests": [
+    {
+     "case": "test/000",
+     "ok": false,
+     "reason": "out_0: 60 of 60 values differ",
+     "max_rel_error": 2.68201806065284
+    },
+    {
+     "case": "test/001",
+     "ok": false,
+     "reason": "out_0: 200 of 200 values differ",
+     "max_rel_error": 122.83274457728047
+    },
+    {
+     "case": "test/002",
+     "ok": false,
+     "reason": "out_0: 300 of 300 values differ",
+     "max_rel_error": 5.511727769310545
+    },
+    {
+     "case": "test/003",
+     "ok": false,
+     "reason": "out_0: 50 of 50 values differ",
+     "max_rel_error": 6.112476858807996
+    },
+    {
+     "case": "test/004",
+     "ok": false,
+     "reason": "out_0: 300 of 300 values differ",
+     "max_rel_error": 9.94447047654203
+    },
+    {
+     "case": "test/005",
+     "ok": false,
+     "reason": "out_0: 198 of 198 values differ",
+     "max_rel_error": 70.23705239754858
+    }
+   ],
+   "stage": "tests"
+  },
+  {
+   "number": 3,
+   "stop_reason": "end_turn",
+   "served_by": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 4,
+    "output_tokens": 12177,
+    "cache_write_tokens": 3146,
+    "cache_read_tokens": 2931
+   },
+   "cost_usd": 0.25987,
+   "seconds": 128.4,
+   "ok": false,
+   "tests": [
+    {
+     "case": "test/000",
+     "ok": false,
+     "reason": "out_0: 60 of 60 values differ",
+     "max_rel_error": 1.6960317835183105
+    },
+    {
+     "case": "test/001",
+     "ok": false,
+     "reason": "out_0: 200 of 200 values differ",
+     "max_rel_error": 71.84684920552151
+    },
+    {
+     "case": "test/002",
+     "ok": false,
+     "reason": "out_0: 300 of 300 values differ",
+     "max_rel_error": 2.466009689287909
+    },
+    {
+     "case": "test/003",
+     "ok": false,
+     "reason": "out_0: 50 of 50 values differ",
+     "max_rel_error": 3.7881880320110706
+    },
+    {
+     "case": "test/004",
+     "ok": false,
+     "reason": "out_0: 300 of 300 values differ",
+     "max_rel_error": 5.253142737723761
+    },
+    {
+     "case": "test/005",
+     "ok": false,
+     "reason": "out_0: 198 of 198 values differ",
+     "max_rel_error": 60.182434427229005
+    }
+   ],
+   "stage": "tests"
+  },
+  {
+   "number": 4,
+   "stop_reason": "end_turn",
+   "served_by": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 4,
+    "output_tokens": 17157,
+    "cache_write_tokens": 12552,
+    "cache_read_tokens": 6077
+   },
+   "cost_usd": 0.40713,
+   "seconds": 162.2,
+   "ok": false,
+   "tests": [
+    {
+     "case": "test/000",
+     "ok": false,
+     "reason": "out_0: 60 of 60 values differ",
+     "max_rel_error": 1639761464.178936
+    },
+    {
+     "case": "test/001",
+     "ok": false,
+     "reason": "out_0: 200 of 200 values differ",
+     "max_rel_error": 35803560849.1423
+    },
+    {
+     "case": "test/002",
+     "ok": false,
+     "reason": "out_0: 300 of 300 values differ",
+     "max_rel_error": 51058943690.75158
+    },
+    {
+     "case": "test/003",
+     "ok": false,
+     "reason": "out_0: 50 of 50 values differ",
+     "max_rel_error": 7.457644332430148
+    },
+    {
+     "case": "test/004",
+     "ok": false,
+     "reason": "out_0: 300 of 300 values differ",
+     "max_rel_error": 63.61510016380893
+    },
+    {
+     "case": "test/005",
+     "ok": false,
+     "reason": "out_0: 198 of 198 values differ",
+     "max_rel_error": 26.538157249766048
+    }
+   ],
+   "stage": "tests"
+  }
+ ],
+ "status": "repair_exhausted",
+ "error": null,
+ "holdout": null,
+ "totals": {
+  "attempts": 4,
+  "first_attempt_ok": false,
+  "tests_ok": false,
+  "holdout_ok": false,
+  "outside_wrong": null,
+  "cost_usd": 0.7641,
+  "input_tokens": 28635,
+  "output_tokens": 33680,
+  "seconds": 333.5
+ }
+}

@@ -1,0 +1,181 @@
+{
+ "example": "own_numpy",
+ "setting": "P",
+ "label": "e6",
+ "trial": 2,
+ "run": "20261112-144835_P",
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "rtol": 1e-09,
+ "floor": 1e-12,
+ "max_repairs": 3,
+ "prompt_chars": 14094,
+ "attempts": [
+  {
+   "number": 1,
+   "stop_reason": "end_turn",
+   "served_by": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 4,
+    "output_tokens": 2308,
+    "cache_write_tokens": 6302,
+    "cache_read_tokens": 0
+   },
+   "cost_usd": 0.07769,
+   "seconds": 19.8,
+   "ok": true,
+   "tests": [
+    {
+     "case": "test/000",
+     "ok": true,
+     "reason": null,
+     "max_rel_error": 0.0
+    },
+    {
+     "case": "test/001",
+     "ok": true,
+     "reason": null,
+     "max_rel_error": 0.0
+    },
+    {
+     "case": "test/002",
+     "ok": true,
+     "reason": null,
+     "max_rel_error": 0.0
+    },
+    {
+     "case": "test/003",
+     "ok": true,
+     "reason": null,
+     "max_rel_error": 0.0
+    },
+    {
+     "case": "test/004",
+     "ok": true,
+     "reason": null,
+     "max_rel_error": 0.0
+    },
+    {
+     "case": "test/005",
+     "ok": true,
+     "reason": null,
+     "max_rel_error": 0.0
+    }
+   ],
+   "stage": "tests"
+  }
+ ],
+ "status": "accepted",
+ "error": null,
+ "holdout": {
+  "ok": true,
+  "status": "accepted",
+  "release_tests_ok": true,
+  "passed": 6,
+  "total": 6,
+  "results": [
+   {
+    "case": "holdout/000",
+    "ok": true,
+    "reason": null,
+    "max_rel_error": 0.0
+   },
+   {
+    "case": "holdout/001",
+    "ok": true,
+    "reason": null,
+    "max_rel_error": 0.0
+   },
+   {
+    "case": "holdout/002",
+    "ok": true,
+    "reason": null,
+    "max_rel_error": 0.0
+   },
+   {
+    "case": "holdout/003",
+    "ok": true,
+    "reason": null,
+    "max_rel_error": 0.0
+   },
+   {
+    "case": "holdout/004",
+    "ok": true,
+    "reason": null,
+    "max_rel_error": 0.0
+   },
+   {
+    "case": "holdout/005",
+    "ok": true,
+    "reason": null,
+    "max_rel_error": 0.0
+   }
+  ],
+  "bit_exact": {
+   "exact": 12,
+   "total": 12
+  },
+  "outside": {
+   "total": 7,
+   "correct": 3,
+   "rejected": 4,
+   "wrong": 0,
+   "crashed": 0,
+   "results": [
+    {
+     "case": "outside/000",
+     "python": "output",
+     "outcome": "correct",
+     "stderr": null
+    },
+    {
+     "case": "outside/001",
+     "python": "raised",
+     "outcome": "rejected",
+     "stderr": "exit code 1\nerror: v cannot be empty"
+    },
+    {
+     "case": "outside/002",
+     "python": "raised",
+     "outcome": "rejected",
+     "stderr": "exit code 1\nerror: zero-size array to reduction operation maximum which has no identity"
+    },
+    {
+     "case": "outside/003",
+     "python": "raised",
+     "outcome": "rejected",
+     "stderr": "exit code 1\nerror: negative dimensions are not allowed"
+    },
+    {
+     "case": "outside/004",
+     "python": "raised",
+     "outcome": "rejected",
+     "stderr": "exit code 1\nerror: x must be 1-d"
+    },
+    {
+     "case": "outside/005",
+     "python": "output",
+     "outcome": "correct",
+     "stderr": null
+    },
+    {
+     "case": "outside/006",
+     "python": "output",
+     "outcome": "correct",
+     "stderr": null
+    }
+   ]
+  }
+ },
+ "totals": {
+  "attempts": 1,
+  "first_attempt_ok": true,
+  "tests_ok": true,
+  "holdout_ok": true,
+  "outside_wrong": 0,
+  "cost_usd": 0.0777,
+  "input_tokens": 6306,
+  "output_tokens": 2308,
+  "seconds": 19.8
+ }
+}

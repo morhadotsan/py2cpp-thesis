@@ -1,0 +1,110 @@
+spent so far $12.78 of $75.00
+12 runs to do (0 already finished under 'e5')
+[1/12] kmeans_fit@one P0 trial 1: holdout_failed, 1 attempts, $0.2555 -> runs/kmeans_fit@one/20261103-170426_P0
+[2/12] kmeans_fit@one P trial 1: accepted, 1 attempts, $0.2599 -> runs/kmeans_fit@one/20261103-170532_P
+[3/12] silhouette_score@one P0 trial 1: accepted, 1 attempts, $0.1630 -> runs/silhouette_score@one/20261103-170636_P0
+[4/12] silhouette_score@one P trial 1: accepted, 1 attempts, $0.1861 -> runs/silhouette_score@one/20261103-170705_P
+Traceback (most recent call last):
+  File "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/httpcore2/_exceptions.py", line 13, in map_exceptions
+    yield
+  File "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/httpcore2/_sync/http11.py", line 197, in _receive_event
+    event = self._h11_state.next_event()
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/h11/_connection.py", line 481, in next_event
+    event = self._extract_next_receive_event()
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/h11/_connection.py", line 431, in _extract_next_receive_event
+    event = self._reader.read_eof()
+            ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/h11/_readers.py", line 207, in read_eof
+    raise RemoteProtocolError(
+h11._util.RemoteProtocolError: peer closed connection without sending complete message body (incomplete chunked read)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/httpx2/_transports/default.py", line 98, in map_httpcore_exceptions
+    yield
+  File "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/httpx2/_transports/default.py", line 124, in __iter__
+    yield from self._httpcore_stream
+  File "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/httpcore2/_sync/connection_pool.py", line 426, in __iter__
+    for chunk in iterator:
+  File "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/httpcore2/_sync/http11.py", line 320, in __iter__
+    raise exc
+  File "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/httpcore2/_sync/http11.py", line 312, in __iter__
+    for chunk in iterator:
+  File "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/httpcore2/_sync/http11.py", line 188, in _receive_response_body
+    event = self._receive_event(timeout=timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/httpcore2/_sync/http11.py", line 196, in _receive_event
+    with map_exceptions({h11.RemoteProtocolError: RemoteProtocolError}):
+  File "/usr/lib/python3.12/contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/httpcore2/_exceptions.py", line 17, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore2.RemoteProtocolError: peer closed connection without sending complete message body (incomplete chunked read)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/localwebdev/b-thesis/thesis/py2cpp/experiment.py", line 98, in <module>
+    run(label, sys.argv[2].split(","), int(sys.argv[3]), sys.argv[4:] or None)
+  File "/home/localwebdev/b-thesis/thesis/py2cpp/experiment.py", line 52, in run
+    r = verify.translate_and_verify(example, setting, label=label, trial=trial)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/localwebdev/b-thesis/thesis/py2cpp/verify.py", line 222, in translate_and_verify
+    reply = translate.ask(messages, model, effort, label=f"{example}/{run_dir.name}/attempt_{number}")
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/localwebdev/b-thesis/thesis/py2cpp/translate.py", line 190, in ask
+    response = stream.get_final_message()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/anthropic/lib/streaming/_beta_messages.py", line 105, in get_final_message
+    self.until_done()
+  File "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/anthropic/lib/streaming/_beta_messages.py", line 132, in until_done
+    consume_sync_iterator(self)
+  File "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/anthropic/_utils/_streams.py", line 6, in consume_sync_iterator
+    for _ in iterator:
+  File "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/anthropic/lib/streaming/_beta_messages.py", line 79, in __iter__
+    for item in self._iterator:
+  File "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/anthropic/lib/streaming/_beta_messages.py", line 143, in __stream__
+    for sse_event in self._raw_stream:
+  File "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/anthropic/_streaming.py", line 65, in __iter__
+    for item in self._iterator:
+  File "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/anthropic/_streaming.py", line 92, in __stream__
+    for sse in iterator:
+  File "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/anthropic/_streaming.py", line 71, in _iter_events
+    yield from self._decoder.iter_bytes(self.response.iter_bytes())
+  File "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/anthropic/_streaming.py", line 351, in iter_bytes
+    for chunk in self._iter_chunks(iterator):
+  File "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/anthropic/_streaming.py", line 362, in _iter_chunks
+    for chunk in iterator:
+  File "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/httpx2/_models.py", line 893, in iter_bytes
+    for raw_bytes in self.iter_raw():
+  File "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/httpx2/_models.py", line 948, in iter_raw
+    for raw_stream_bytes in self.stream:
+  File "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/httpx2/_client.py", line 143, in __iter__
+    yield from self._stream
+  File "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/httpx2/_transports/default.py", line 123, in __iter__
+    with map_httpcore_exceptions():
+  File "/usr/lib/python3.12/contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/httpx2/_transports/default.py", line 115, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx2.RemoteProtocolError: peer closed connection without sending complete message body (incomplete chunked read)
+spent so far $14.38 of $75.00
+8 runs to do (4 already finished under 'e5')
+[1/8] kmeans_fit@one P0 trial 2: holdout_failed, 1 attempts, $0.3513 -> runs/kmeans_fit@one/20261103-171915_P0
+[2/8] kmeans_fit@one P trial 2: accepted, 1 attempts, $0.4947 -> runs/kmeans_fit@one/20261103-172104_P
+[3/8] silhouette_score@one P0 trial 2: accepted, 1 attempts, $0.1774 -> runs/silhouette_score@one/20261103-172358_P0
+[4/8] silhouette_score@one P trial 2: accepted, 1 attempts, $0.1654 -> runs/silhouette_score@one/20261103-172434_P
+[5/8] kmeans_fit@one P0 trial 3: holdout_failed, 1 attempts, $0.2653 -> runs/kmeans_fit@one/20261103-172501_P0
+[6/8] kmeans_fit@one P trial 3: accepted, 1 attempts, $0.3624 -> runs/kmeans_fit@one/20261103-172613_P
+[7/8] silhouette_score@one P0 trial 3: accepted, 1 attempts, $0.0765 -> runs/silhouette_score@one/20261103-172851_P0
+[8/8] silhouette_score@one P trial 3: accepted, 1 attempts, $0.0640 -> runs/silhouette_score@one/20261103-172926_P
+
+example                     set   runs  1st ok  tests ok  holdout ok  outside wrong  attempts   cost $  bit-exact cases
+kmeans_fit@one              P0       3     3/3       3/3         0/3              0       1.0     0.87          33/42  
+kmeans_fit@one              P        3     3/3       3/3         3/3              0       1.0     1.12          42/42  
+silhouette_score@one        P0       3     3/3       3/3         3/3              0       1.0     0.42          24/36  
+silhouette_score@one        P        3     3/3       3/3         3/3              0       1.0     0.42          24/36  
+total cost $2.82 over 12 runs

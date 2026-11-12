@@ -1,0 +1,22 @@
+# Secrets (the Claude API key)
+.env
+
+# Private notes, kept out of the repository
+.claude/
+reference/
+CLAUDE.md
+DEMO.md
+PLAN.md
+
+# Environment: rebuild with pip install -r py2cpp/requirements.txt
+.venv/
+
+# Generated: download cache and compiled C++ programs (rebuild with build.sh)
+sources/
+prog
+prog_release
+
+# Python caches
+__pycache__/
+*.pyc
+.pytest_cache/

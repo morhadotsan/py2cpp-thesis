@@ -1,0 +1,1 @@
+ValueError: Found array with 0 feature(s) (shape=(5, 0)) while a minimum of 1 is required by StandardScaler.

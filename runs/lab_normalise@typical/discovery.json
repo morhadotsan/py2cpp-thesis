@@ -1,0 +1,299 @@
+{
+ "example": "lab_normalise@typical",
+ "runs": 12,
+ "errors": [],
+ "seconds": 0.04,
+ "versions": {
+  "python": "3.12.3",
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "sklearn": "1.9.1",
+  "coverage": "7.17.0"
+ },
+ "files": [
+  {
+   "path": "/home/localwebdev/b-thesis/thesis/examples/lab_normalise/target.py",
+   "module": "target",
+   "lines": [
+    21
+   ],
+   "arcs": 2
+  },
+  {
+   "path": "/home/localwebdev/b-thesis/thesis/examples/lab_normalise/labnorm.py",
+   "module": "labnorm",
+   "lines": [
+    12,
+    13,
+    14,
+    15,
+    17,
+    21,
+    22,
+    23,
+    24,
+    33,
+    34,
+    35,
+    36,
+    40,
+    41,
+    43,
+    45,
+    46,
+    47,
+    48,
+    49
+   ],
+   "arcs": 26
+  },
+  {
+   "path": "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/numpy/_core/fromnumeric.py",
+   "module": "numpy._core.fromnumeric",
+   "lines": [
+    88,
+    89,
+    91,
+    99,
+    729,
+    834,
+    836,
+    837,
+    840,
+    841,
+    938,
+    1095,
+    1100,
+    1102,
+    1105,
+    1106,
+    2583,
+    2672,
+    2673,
+    3734,
+    3849,
+    3850,
+    3852,
+    3854,
+    3862,
+    3863
+   ],
+   "arcs": 39
+  },
+  {
+   "path": "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/numpy/_core/multiarray.py",
+   "module": "numpy._core.multiarray",
+   "lines": [
+    194
+   ],
+   "arcs": 2
+  },
+  {
+   "path": "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/numpy/_core/_methods.py",
+   "module": "numpy._core._methods",
+   "lines": [
+    57,
+    58,
+    60,
+    61,
+    75,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    94,
+    116,
+    118,
+    120,
+    121,
+    125,
+    126,
+    128,
+    132,
+    133,
+    138,
+    139,
+    142,
+    146
+   ],
+   "arcs": 32
+  },
+  {
+   "path": "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py",
+   "module": "numpy.lib._function_base_impl",
+   "lines": [
+    3854,
+    3855,
+    3856,
+    3858,
+    3861,
+    3862,
+    3889,
+    3893,
+    3895,
+    3898,
+    3907,
+    3912,
+    4000,
+    4001,
+    4007,
+    4010,
+    4011,
+    4014,
+    4015,
+    4016,
+    4018,
+    4021,
+    4022,
+    4023,
+    4025,
+    4033,
+    4035,
+    4038,
+    4039,
+    4041,
+    4042,
+    4043,
+    4045,
+    4047,
+    4048,
+    4052,
+    4053,
+    4055,
+    4057
+   ],
+   "arcs": 46
+  },
+  {
+   "path": "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/numpy/_core/numerictypes.py",
+   "module": "numpy._core.numerictypes",
+   "lines": [
+    266,
+    267,
+    268,
+    269,
+    476,
+    477,
+    478,
+    481
+   ],
+   "arcs": 11
+  },
+  {
+   "path": "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/numpy/lib/_utils_impl.py",
+   "module": "numpy.lib._utils_impl",
+   "lines": [
+    428,
+    430,
+    431,
+    434,
+    437,
+    438
+   ],
+   "arcs": 7
+  },
+  {
+   "path": "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/numpy/ma/core.py",
+   "module": "numpy.ma.core",
+   "lines": [
+    6753
+   ],
+   "arcs": 2
+  }
+ ],
+ "native_calls": [
+  {
+   "name": "numpy.add.reduce",
+   "count": 72,
+   "sites": [
+    "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/numpy/_core/_methods.py:132"
+   ]
+  },
+  {
+   "name": "numpy.asanyarray",
+   "count": 240,
+   "sites": [
+    "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/numpy/_core/fromnumeric.py:1100",
+    "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/numpy/_core/_methods.py:116",
+    "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3854",
+    "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:4007",
+    "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/numpy/_core/fromnumeric.py:836"
+   ]
+  },
+  {
+   "name": "numpy.asarray",
+   "count": 12,
+   "sites": [
+    "/home/localwebdev/b-thesis/thesis/examples/lab_normalise/labnorm.py:40"
+   ]
+  },
+  {
+   "name": "numpy.bool.any",
+   "count": 48,
+   "sites": [
+    "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/numpy/lib/_utils_impl.py:437"
+   ]
+  },
+  {
+   "name": "numpy.lib.array_utils.normalize_axis_index",
+   "count": 72,
+   "sites": [
+    "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/numpy/_core/_methods.py:83"
+   ]
+  },
+  {
+   "name": "numpy.logical_and.reduce",
+   "count": 12,
+   "sites": [
+    "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/numpy/_core/fromnumeric.py:99"
+   ]
+  },
+  {
+   "name": "numpy.logical_or.reduce",
+   "count": 48,
+   "sites": [
+    "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/numpy/_core/_methods.py:61"
+   ]
+  },
+  {
+   "name": "numpy.ndarray.copy",
+   "count": 48,
+   "sites": [
+    "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/numpy/_core/fromnumeric.py:1100",
+    "/home/localwebdev/b-thesis/thesis/examples/lab_normalise/labnorm.py:34"
+   ]
+  },
+  {
+   "name": "numpy.ndarray.flatten",
+   "count": 48,
+   "sites": [
+    "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/numpy/_core/fromnumeric.py:836"
+   ]
+  },
+  {
+   "name": "numpy.ndarray.partition",
+   "count": 48,
+   "sites": [
+    "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/numpy/_core/fromnumeric.py:840"
+   ]
+  },
+  {
+   "name": "numpy.ndarray.sort",
+   "count": 24,
+   "sites": [
+    "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/numpy/_core/fromnumeric.py:1105"
+   ]
+  },
+  {
+   "name": "numpy.ndarray.take",
+   "count": 48,
+   "sites": [
+    "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/numpy/lib/_utils_impl.py:430"
+   ]
+  }
+ ]
+}

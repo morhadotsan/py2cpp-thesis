@@ -1,0 +1,6 @@
+ValueError: Expected 2D array, got 1D array instead:
+array=[ 7.54082329  1.35843835  1.64318271  0.09642192  1.00312231  1.34343153
+ -0.12536901 -0.298959   -1.14804504  6.38862838  0.72596036  4.5279953
+ -0.0854026   0.75297455  1.55928514 -0.20775483  0.71091861  1.00301326
+  0.08090586  1.69484322].
+Reshape your data either using array.reshape(-1, 1) if your data has a single feature or array.reshape(1, -1) if it contains a single sample.

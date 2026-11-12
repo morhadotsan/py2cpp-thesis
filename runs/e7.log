@@ -1,0 +1,37 @@
+spent so far $20.69 of $75.00
+24 runs to do (0 already finished under 'e7')
+[1/24] own_numpy F trial 1: accepted, 1 attempts, $0.1217 -> runs/own_numpy/20261112-150000_F
+[2/24] standard_scaler F trial 1: accepted, 1 attempts, $0.0818 -> runs/standard_scaler/20261112-150056_F
+[3/24] minmax_scaler F trial 1: accepted, 1 attempts, $0.1033 -> runs/minmax_scaler/20261112-150128_F
+[4/24] euclidean_distances F trial 1: accepted, 1 attempts, $0.0534 -> runs/euclidean_distances/20261112-150213_F
+[5/24] kmeans_predict F trial 1: accepted, 1 attempts, $0.0819 -> runs/kmeans_predict/20261112-150236_F
+[6/24] silhouette_score F trial 1: accepted, 1 attempts, $0.1512 -> runs/silhouette_score/20261112-150308_F
+[7/24] kmeans_fit F trial 1: accepted, 1 attempts, $0.1837 -> runs/kmeans_fit/20261112-150413_F
+[8/24] lab_normalise F trial 1: accepted, 1 attempts, $0.1281 -> runs/lab_normalise/20261112-150522_F
+[9/24] own_numpy F trial 2: accepted, 1 attempts, $0.1211 -> runs/own_numpy/20261112-150618_F
+[10/24] standard_scaler F trial 2: accepted, 1 attempts, $0.1232 -> runs/standard_scaler/20261112-150712_F
+[11/24] minmax_scaler F trial 2: accepted, 1 attempts, $0.1754 -> runs/minmax_scaler/20261112-150804_F
+[12/24] euclidean_distances F trial 2: accepted, 1 attempts, $0.0611 -> runs/euclidean_distances/20261112-150924_F
+[13/24] kmeans_predict F trial 2: accepted, 1 attempts, $0.0734 -> runs/kmeans_predict/20261112-150950_F
+[14/24] silhouette_score F trial 2: accepted, 1 attempts, $0.1774 -> runs/silhouette_score/20261112-151020_F
+[15/24] kmeans_fit F trial 2: accepted, 1 attempts, $0.1826 -> runs/kmeans_fit/20261112-151139_F
+[16/24] lab_normalise F trial 2: accepted, 1 attempts, $0.1033 -> runs/lab_normalise/20261112-151249_F
+[17/24] own_numpy F trial 3: accepted, 1 attempts, $0.1187 -> runs/own_numpy/20261112-151333_F
+[18/24] standard_scaler F trial 3: accepted, 1 attempts, $0.1240 -> runs/standard_scaler/20261112-151423_F
+[19/24] minmax_scaler F trial 3: accepted, 1 attempts, $0.1476 -> runs/minmax_scaler/20261112-151516_F
+[20/24] euclidean_distances F trial 3: accepted, 1 attempts, $0.0593 -> runs/euclidean_distances/20261112-151622_F
+[21/24] kmeans_predict F trial 3: accepted, 1 attempts, $0.0877 -> runs/kmeans_predict/20261112-151647_F
+[22/24] silhouette_score F trial 3: accepted, 1 attempts, $0.1245 -> runs/silhouette_score/20261112-151722_F
+[23/24] kmeans_fit F trial 3: accepted, 1 attempts, $0.2024 -> runs/kmeans_fit/20261112-151813_F
+[24/24] lab_normalise F trial 3: accepted, 1 attempts, $0.1163 -> runs/lab_normalise/20261112-151932_F
+
+example                     set   runs  1st ok  tests ok  holdout ok  outside wrong  attempts   cost $  bit-exact cases
+euclidean_distances         F        3     3/3       3/3         3/3              0       1.0     0.17           3/36  
+kmeans_fit                  F        3     3/3       3/3         3/3              0       1.0     0.57          39/42  
+kmeans_predict              F        3     3/3       3/3         3/3              0       1.0     0.24          39/39  
+lab_normalise               F        3     3/3       3/3         3/3              0       1.0     0.35          33/39  
+minmax_scaler               F        3     3/3       3/3         3/3              0       1.0     0.43          36/36  
+own_numpy                   F        3     3/3       3/3         3/3              0       1.0     0.36          11/36  
+silhouette_score            F        3     3/3       3/3         3/3              0       1.0     0.45          30/36  
+standard_scaler             F        3     3/3       3/3         3/3              0       1.0     0.33          21/36  
+total cost $2.90 over 24 runs

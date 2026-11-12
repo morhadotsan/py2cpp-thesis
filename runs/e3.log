@@ -1,0 +1,89 @@
+spent so far $1.14 of $75.00
+63 runs to do (0 already finished under 'e3')
+[1/63] own_numpy S trial 1: accepted, 1 attempts, $0.0580 -> runs/own_numpy/20261103-132729_S
+[2/63] own_numpy W trial 1: accepted, 1 attempts, $0.0840 -> runs/own_numpy/20261103-132756_W
+[3/63] own_numpy P trial 1: accepted, 1 attempts, $0.0735 -> runs/own_numpy/20261103-132822_P
+[4/63] standard_scaler S trial 1: accepted, 1 attempts, $0.0716 -> runs/standard_scaler/20261103-132845_S
+[5/63] standard_scaler W trial 1: accepted, 1 attempts, $0.1338 -> runs/standard_scaler/20261103-132916_W
+[6/63] standard_scaler P trial 1: accepted, 1 attempts, $0.1723 -> runs/standard_scaler/20261103-132950_P
+[7/63] minmax_scaler S trial 1: accepted, 1 attempts, $0.0360 -> runs/minmax_scaler/20261103-133047_S
+[8/63] minmax_scaler W trial 1: accepted, 1 attempts, $0.0789 -> runs/minmax_scaler/20261103-133104_W
+[9/63] minmax_scaler P trial 1: accepted, 1 attempts, $0.0729 -> runs/minmax_scaler/20261103-133120_P
+[10/63] euclidean_distances S trial 1: accepted, 1 attempts, $0.0388 -> runs/euclidean_distances/20261103-133134_S
+[11/63] euclidean_distances W trial 1: accepted, 1 attempts, $0.0775 -> runs/euclidean_distances/20261103-133152_W
+[12/63] euclidean_distances P trial 1: accepted, 1 attempts, $0.0800 -> runs/euclidean_distances/20261103-133209_P
+[13/63] kmeans_predict S trial 1: accepted, 1 attempts, $0.0633 -> runs/kmeans_predict/20261103-133231_S
+[14/63] kmeans_predict W trial 1: accepted, 1 attempts, $0.1294 -> runs/kmeans_predict/20261103-133259_W
+[15/63] kmeans_predict P trial 1: accepted, 1 attempts, $0.0964 -> runs/kmeans_predict/20261103-133319_P
+[16/63] silhouette_score S trial 1: accepted, 1 attempts, $0.1006 -> runs/silhouette_score/20261103-133337_S
+[17/63] silhouette_score W trial 1: accepted, 1 attempts, $0.1979 -> runs/silhouette_score/20261103-133420_W
+[18/63] silhouette_score P trial 1: accepted, 1 attempts, $0.1736 -> runs/silhouette_score/20261103-133454_P
+[19/63] kmeans_fit S trial 1: accepted, 1 attempts, $0.4377 -> runs/kmeans_fit/20261103-133526_S
+[20/63] kmeans_fit W trial 1: accepted, 1 attempts, $0.5054 -> runs/kmeans_fit/20261103-133829_W
+[21/63] kmeans_fit P trial 1: accepted, 1 attempts, $0.4405 -> runs/kmeans_fit/20261103-134104_P
+[22/63] own_numpy S trial 2: accepted, 1 attempts, $0.0579 -> runs/own_numpy/20261103-134326_S
+[23/63] own_numpy W trial 2: accepted, 1 attempts, $0.0802 -> runs/own_numpy/20261103-134352_W
+[24/63] own_numpy P trial 2: accepted, 1 attempts, $0.0825 -> runs/own_numpy/20261103-134418_P
+[25/63] standard_scaler S trial 2: accepted, 1 attempts, $0.0738 -> runs/standard_scaler/20261103-134444_S
+[26/63] standard_scaler W trial 2: accepted, 1 attempts, $0.1255 -> runs/standard_scaler/20261103-134515_W
+[27/63] standard_scaler P trial 2: accepted, 1 attempts, $0.1623 -> runs/standard_scaler/20261103-134546_P
+[28/63] minmax_scaler S trial 2: accepted, 1 attempts, $0.0350 -> runs/minmax_scaler/20261103-134639_S
+[29/63] minmax_scaler W trial 2: accepted, 1 attempts, $0.0770 -> runs/minmax_scaler/20261103-134654_W
+[30/63] minmax_scaler P trial 2: accepted, 1 attempts, $0.0758 -> runs/minmax_scaler/20261103-134709_P
+[31/63] euclidean_distances S trial 2: accepted, 1 attempts, $0.0422 -> runs/euclidean_distances/20261103-134725_S
+[32/63] euclidean_distances W trial 2: accepted, 1 attempts, $0.0775 -> runs/euclidean_distances/20261103-134744_W
+[33/63] euclidean_distances P trial 2: accepted, 1 attempts, $0.0726 -> runs/euclidean_distances/20261103-134759_P
+[34/63] kmeans_predict S trial 2: accepted, 1 attempts, $0.0737 -> runs/kmeans_predict/20261103-134816_S
+[35/63] kmeans_predict W trial 2: accepted, 1 attempts, $0.1251 -> runs/kmeans_predict/20261103-134849_W
+[36/63] kmeans_predict P trial 2: accepted, 1 attempts, $0.0917 -> runs/kmeans_predict/20261103-134907_P
+[37/63] silhouette_score S trial 2: accepted, 1 attempts, $0.0809 -> runs/silhouette_score/20261103-134922_S
+[38/63] silhouette_score W trial 2: accepted, 1 attempts, $0.1920 -> runs/silhouette_score/20261103-134959_W
+[39/63] silhouette_score P trial 2: accepted, 1 attempts, $0.1850 -> runs/silhouette_score/20261103-135030_P
+[40/63] kmeans_fit S trial 2: accepted, 1 attempts, $0.4470 -> runs/kmeans_fit/20261103-135107_S
+[41/63] kmeans_fit W trial 2: accepted, 1 attempts, $0.4732 -> runs/kmeans_fit/20261103-135416_W
+[42/63] kmeans_fit P trial 2: accepted, 1 attempts, $0.3657 -> runs/kmeans_fit/20261103-135636_P
+[43/63] own_numpy S trial 3: accepted, 1 attempts, $0.0706 -> runs/own_numpy/20261103-135833_S
+[44/63] own_numpy W trial 3: accepted, 1 attempts, $0.0746 -> runs/own_numpy/20261103-135904_W
+[45/63] own_numpy P trial 3: accepted, 1 attempts, $0.0807 -> runs/own_numpy/20261103-135926_P
+[46/63] standard_scaler S trial 3: accepted, 1 attempts, $0.1265 -> runs/standard_scaler/20261103-135952_S
+[47/63] standard_scaler W trial 3: accepted, 1 attempts, $0.1552 -> runs/standard_scaler/20261103-140049_W
+[48/63] standard_scaler P trial 3: accepted, 1 attempts, $0.1135 -> runs/standard_scaler/20261103-140134_P
+[49/63] minmax_scaler S trial 3: accepted, 1 attempts, $0.0384 -> runs/minmax_scaler/20261103-140206_S
+[50/63] minmax_scaler W trial 3: accepted, 1 attempts, $0.0778 -> runs/minmax_scaler/20261103-140223_W
+[51/63] minmax_scaler P trial 3: accepted, 1 attempts, $0.0743 -> runs/minmax_scaler/20261103-140238_P
+[52/63] euclidean_distances S trial 3: accepted, 1 attempts, $0.0390 -> runs/euclidean_distances/20261103-140253_S
+[53/63] euclidean_distances W trial 3: accepted, 1 attempts, $0.0796 -> runs/euclidean_distances/20261103-140310_W
+[54/63] euclidean_distances P trial 3: accepted, 1 attempts, $0.0712 -> runs/euclidean_distances/20261103-140327_P
+[55/63] kmeans_predict S trial 3: accepted, 1 attempts, $0.0526 -> runs/kmeans_predict/20261103-140343_S
+[56/63] kmeans_predict W trial 3: accepted, 1 attempts, $0.1266 -> runs/kmeans_predict/20261103-140407_W
+[57/63] kmeans_predict P trial 3: accepted, 1 attempts, $0.0923 -> runs/kmeans_predict/20261103-140426_P
+[58/63] silhouette_score S trial 3: accepted, 1 attempts, $0.0973 -> runs/silhouette_score/20261103-140442_S
+[59/63] silhouette_score W trial 3: accepted, 1 attempts, $0.1872 -> runs/silhouette_score/20261103-140525_W
+[60/63] silhouette_score P trial 3: accepted, 1 attempts, $0.1713 -> runs/silhouette_score/20261103-140552_P
+[61/63] kmeans_fit S trial 3: accepted, 1 attempts, $0.4020 -> runs/kmeans_fit/20261103-140623_S
+[62/63] kmeans_fit W trial 3: accepted, 1 attempts, $0.5153 -> runs/kmeans_fit/20261103-140912_W
+[63/63] kmeans_fit P trial 3: accepted, 1 attempts, $0.4771 -> runs/kmeans_fit/20261103-141156_P
+
+example                     set   runs  1st ok  tests ok  holdout ok  outside wrong  attempts   cost $
+euclidean_distances         S        3     3/3       3/3         3/3              0       1.0     0.12
+euclidean_distances         W        3     3/3       3/3         3/3              0       1.0     0.23
+euclidean_distances         P        3     3/3       3/3         3/3              0       1.0     0.22
+kmeans_fit                  S        3     3/3       3/3         3/3              0       1.0     1.29
+kmeans_fit                  W        3     3/3       3/3         3/3              0       1.0     1.49
+kmeans_fit                  P        3     3/3       3/3         3/3              0       1.0     1.28
+kmeans_predict              S        3     3/3       3/3         3/3              0       1.0     0.19
+kmeans_predict              W        3     3/3       3/3         3/3              0       1.0     0.38
+kmeans_predict              P        3     3/3       3/3         3/3              0       1.0     0.28
+minmax_scaler               S        3     3/3       3/3         3/3              0       1.0     0.11
+minmax_scaler               W        3     3/3       3/3         3/3              0       1.0     0.23
+minmax_scaler               P        3     3/3       3/3         3/3              0       1.0     0.22
+own_numpy                   S        3     3/3       3/3         3/3              0       1.0     0.19
+own_numpy                   W        3     3/3       3/3         3/3              0       1.0     0.24
+own_numpy                   P        3     3/3       3/3         3/3              0       1.0     0.24
+silhouette_score            S        3     3/3       3/3         3/3              0       1.0     0.28
+silhouette_score            W        3     3/3       3/3         3/3              0       1.0     0.58
+silhouette_score            P        3     3/3       3/3         3/3              0       1.0     0.53
+standard_scaler             S        3     3/3       3/3         3/3              0       1.0     0.27
+standard_scaler             W        3     3/3       3/3         3/3              0       1.0     0.41
+standard_scaler             P        3     3/3       3/3         3/3              0       1.0     0.45
+total cost $9.24 over 63 runs

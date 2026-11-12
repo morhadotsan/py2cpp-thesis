@@ -1,0 +1,492 @@
+{
+ "example": "kmeans_predict@typical",
+ "runs": 18,
+ "errors": [],
+ "seconds": 0.05,
+ "versions": {
+  "python": "3.12.3",
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "sklearn": "1.9.1",
+  "coverage": "7.17.0"
+ },
+ "files": [
+  {
+   "path": "/home/localwebdev/b-thesis/thesis/examples/kmeans_predict/target.py",
+   "module": "target",
+   "lines": [
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "arcs": 6
+  },
+  {
+   "path": "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/sklearn/cluster/_kmeans.py",
+   "module": "sklearn.cluster._kmeans",
+   "lines": [
+    795,
+    796,
+    798,
+    799,
+    801,
+    805,
+    806,
+    808,
+    809,
+    810,
+    811,
+    812,
+    813,
+    814,
+    815,
+    816,
+    817,
+    820,
+    824,
+    862,
+    863,
+    864,
+    865,
+    866,
+    867,
+    868,
+    949,
+    950,
+    951,
+    952,
+    953,
+    954,
+    955,
+    956,
+    958,
+    1088,
+    1090,
+    1093,
+    1095,
+    1096,
+    1097,
+    1098,
+    1099,
+    1100,
+    1103,
+    1186,
+    1187,
+    1188,
+    1395,
+    1396,
+    1397,
+    1398,
+    1399,
+    1400,
+    1401,
+    1402,
+    1405,
+    1406
+   ],
+   "arcs": 68
+  },
+  {
+   "path": "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py",
+   "module": "sklearn.utils.validation",
+   "lines": [
+    45,
+    112,
+    114,
+    117,
+    120,
+    125,
+    132,
+    133,
+    134,
+    135,
+    330,
+    331,
+    334,
+    335,
+    336,
+    343,
+    344,
+    347,
+    367,
+    368,
+    372,
+    373,
+    380,
+    381,
+    662,
+    663,
+    664,
+    665,
+    671,
+    672,
+    675,
+    730,
+    860,
+    867,
+    871,
+    874,
+    876,
+    877,
+    883,
+    884,
+    886,
+    888,
+    891,
+    894,
+    896,
+    933,
+    949,
+    959,
+    960,
+    962,
+    968,
+    977,
+    983,
+    987,
+    988,
+    991,
+    995,
+    1020,
+    1021,
+    1022,
+    1023,
+    1038,
+    1048,
+    1050,
+    1052,
+    1060,
+    1078,
+    1083,
+    1089,
+    1090,
+    1091,
+    1092,
+    1093,
+    1094,
+    1097,
+    1110,
+    1111,
+    1112,
+    1119,
+    1120,
+    1121,
+    1128,
+    1134,
+    1161,
+    1623,
+    1628,
+    1631,
+    1632,
+    1634,
+    1704,
+    1706,
+    1707,
+    1708,
+    1712,
+    1715,
+    1717,
+    1720,
+    2357,
+    2360,
+    2366,
+    2367,
+    2805,
+    2815,
+    2816,
+    2818,
+    2820,
+    2902,
+    2903,
+    2915,
+    2919,
+    2925,
+    3016,
+    3017,
+    3018,
+    3024,
+    3025,
+    3027,
+    3030,
+    3031,
+    3033,
+    3040,
+    3041,
+    3061,
+    3062,
+    3064
+   ],
+   "arcs": 144
+  },
+  {
+   "path": "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/sklearn/utils/_tags.py",
+   "module": "sklearn.utils._tags",
+   "lines": [
+    132,
+    274,
+    280,
+    281,
+    302
+   ],
+   "arcs": 7
+  },
+  {
+   "path": "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/sklearn/base.py",
+   "module": "sklearn.base",
+   "lines": [
+    538,
+    539,
+    540,
+    541,
+    542,
+    543,
+    739,
+    740,
+    741,
+    743,
+    909,
+    910,
+    911
+   ],
+   "arcs": 17
+  },
+  {
+   "path": "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/sklearn/utils/_array_api.py",
+   "module": "sklearn.utils._array_api",
+   "lines": [
+    269,
+    432,
+    433,
+    434,
+    435,
+    437,
+    977,
+    978,
+    980,
+    983,
+    987
+   ],
+   "arcs": 15
+  },
+  {
+   "path": "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/sklearn/_config.py",
+   "module": "sklearn._config",
+   "lines": [
+    31,
+    33,
+    61
+   ],
+   "arcs": 5
+  },
+  {
+   "path": "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/scipy/_lib/_sparse.py",
+   "module": "scipy._lib._sparse",
+   "lines": [
+    42
+   ],
+   "arcs": 2
+  },
+  {
+   "path": "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/sklearn/externals/array_api_compat/numpy/_aliases.py",
+   "module": "sklearn.externals.array_api_compat.numpy._aliases",
+   "lines": [
+    85,
+    89,
+    90,
+    94
+   ],
+   "arcs": 5
+  },
+  {
+   "path": "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/sklearn/externals/array_api_compat/common/_helpers.py",
+   "module": "sklearn.externals.array_api_compat.common._helpers",
+   "lines": [
+    714,
+    715
+   ],
+   "arcs": 3
+  },
+  {
+   "path": "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/numpy/_core/numerictypes.py",
+   "module": "numpy._core.numerictypes",
+   "lines": [
+    315,
+    316,
+    317,
+    318,
+    325,
+    369,
+    370,
+    377,
+    379,
+    381,
+    382,
+    384,
+    386,
+    388,
+    390,
+    391,
+    392,
+    393,
+    415
+   ],
+   "arcs": 23
+  },
+  {
+   "path": "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/numpy/_core/_ufunc_config.py",
+   "module": "numpy._core._ufunc_config",
+   "lines": [
+    464,
+    465,
+    466,
+    467,
+    468,
+    469,
+    470,
+    474,
+    476,
+    477,
+    478,
+    479,
+    486,
+    489
+   ],
+   "arcs": 18
+  },
+  {
+   "path": "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/numpy/_core/fromnumeric.py",
+   "module": "numpy._core.fromnumeric",
+   "lines": [
+    67,
+    68,
+    70,
+    83,
+    2339,
+    2455,
+    2463,
+    2464,
+    2465
+   ],
+   "arcs": 15
+  },
+  {
+   "path": "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/numpy/_core/numeric.py",
+   "module": "numpy._core.numeric",
+   "lines": [
+    227,
+    232,
+    233,
+    234,
+    377,
+    382,
+    385,
+    386,
+    387
+   ],
+   "arcs": 11
+  },
+  {
+   "path": "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/numpy/_core/multiarray.py",
+   "module": "numpy._core.multiarray",
+   "lines": [
+    1135
+   ],
+   "arcs": 2
+  },
+  {
+   "path": "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/sklearn/utils/parallel.py",
+   "module": "sklearn.utils.parallel",
+   "lines": [
+    191,
+    194,
+    208,
+    209,
+    210
+   ],
+   "arcs": 8
+  },
+  {
+   "path": "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/sklearn/utils/extmath.py",
+   "module": "sklearn.utils.extmath",
+   "lines": [
+    80,
+    86,
+    87,
+    88,
+    89,
+    90,
+    93,
+    95
+   ],
+   "arcs": 9
+  },
+  {
+   "path": "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/numpy/_core/einsumfunc.py",
+   "module": "numpy._core.einsumfunc",
+   "lines": [
+    1237,
+    1238,
+    1602,
+    1605,
+    1606,
+    1608
+   ],
+   "arcs": 8
+  }
+ ],
+ "native_calls": [
+  {
+   "name": "numpy._core._multiarray_umath._make_extobj",
+   "count": 18,
+   "sites": [
+    "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/numpy/_core/_ufunc_config.py:477"
+   ]
+  },
+  {
+   "name": "numpy._core._multiarray_umath.c_einsum",
+   "count": 18,
+   "sites": [
+    "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/numpy/_core/einsumfunc.py:1608"
+   ]
+  },
+  {
+   "name": "numpy.add.reduce",
+   "count": 18,
+   "sites": [
+    "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/numpy/_core/fromnumeric.py:83"
+   ]
+  },
+  {
+   "name": "numpy.array",
+   "count": 54,
+   "sites": [
+    "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/sklearn/externals/array_api_compat/numpy/_aliases.py:94"
+   ]
+  },
+  {
+   "name": "numpy.asarray",
+   "count": 36,
+   "sites": [
+    "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/sklearn/utils/_array_api.py:983",
+    "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/sklearn/utils/extmath.py:88"
+   ]
+  },
+  {
+   "name": "numpy.empty",
+   "count": 36,
+   "sites": [
+    "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/numpy/_core/numeric.py:232",
+    "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/numpy/_core/numeric.py:385"
+   ]
+  },
+  {
+   "name": "numpy.zeros",
+   "count": 18,
+   "sites": [
+    "/home/localwebdev/b-thesis/thesis/.venv/lib/python3.12/site-packages/sklearn/cluster/_kmeans.py:799"
+   ]
+  }
+ ]
+}

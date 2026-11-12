@@ -1,0 +1,130 @@
+{
+ "example": "kmeans_predict",
+ "setting": "P",
+ "label": "dev",
+ "run": "20261027-094528_P",
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "rtol": 1e-09,
+ "floor": 1e-12,
+ "max_repairs": 3,
+ "prompt_chars": 20686,
+ "attempts": [
+  {
+   "number": 1,
+   "stop_reason": "end_turn",
+   "served_by": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 4,
+    "output_tokens": 1137,
+    "cache_write_tokens": 8241,
+    "cache_read_tokens": 0
+   },
+   "cost_usd": 0.06396,
+   "seconds": 10.1,
+   "ok": true,
+   "tests": [
+    {
+     "case": "test/000",
+     "ok": true,
+     "reason": null,
+     "max_rel_error": 0.0
+    },
+    {
+     "case": "test/001",
+     "ok": true,
+     "reason": null,
+     "max_rel_error": 0.0
+    },
+    {
+     "case": "test/002",
+     "ok": true,
+     "reason": null,
+     "max_rel_error": 0.0
+    },
+    {
+     "case": "test/003",
+     "ok": true,
+     "reason": null,
+     "max_rel_error": 0.0
+    },
+    {
+     "case": "test/004",
+     "ok": true,
+     "reason": null,
+     "max_rel_error": 0.0
+    },
+    {
+     "case": "test/005",
+     "ok": true,
+     "reason": null,
+     "max_rel_error": 0.0
+    }
+   ],
+   "stage": "tests"
+  }
+ ],
+ "status": "accepted",
+ "error": null,
+ "holdout": {
+  "ok": true,
+  "status": "accepted",
+  "release_tests_ok": true,
+  "passed": 7,
+  "total": 7,
+  "results": [
+   {
+    "case": "holdout/000",
+    "ok": true,
+    "reason": null,
+    "max_rel_error": 0.0
+   },
+   {
+    "case": "holdout/001",
+    "ok": true,
+    "reason": null,
+    "max_rel_error": 0.0
+   },
+   {
+    "case": "holdout/002",
+    "ok": true,
+    "reason": null,
+    "max_rel_error": 0.0
+   },
+   {
+    "case": "holdout/003",
+    "ok": true,
+    "reason": null,
+    "max_rel_error": 0.0
+   },
+   {
+    "case": "holdout/004",
+    "ok": true,
+    "reason": null,
+    "max_rel_error": 0.0
+   },
+   {
+    "case": "holdout/005",
+    "ok": true,
+    "reason": null,
+    "max_rel_error": 0.0
+   },
+   {
+    "case": "holdout/006",
+    "ok": true,
+    "reason": null,
+    "max_rel_error": 0.0
+   }
+  ]
+ },
+ "totals": {
+  "attempts": 1,
+  "first_attempt_ok": true,
+  "tests_ok": true,
+  "holdout_ok": true,
+  "cost_usd": 0.064,
+  "input_tokens": 8245,
+  "output_tokens": 1137,
+  "seconds": 10.1
+ }
+}

@@ -1,0 +1,38 @@
+spent so far $10.38 of $75.00
+9 runs to do (63 already finished under 'e3')
+[1/9] lab_normalise S trial 1: repair_exhausted, 4 attempts, $0.5746 -> runs/lab_normalise/20261103-164501_S
+[2/9] lab_normalise W trial 1: accepted, 1 attempts, $0.1261 -> runs/lab_normalise/20261103-164919_W
+[3/9] lab_normalise P trial 1: accepted, 1 attempts, $0.1218 -> runs/lab_normalise/20261103-164942_P
+[4/9] lab_normalise S trial 2: repair_exhausted, 4 attempts, $0.7641 -> runs/lab_normalise/20261103-165005_S
+[5/9] lab_normalise W trial 2: accepted, 1 attempts, $0.1410 -> runs/lab_normalise/20261103-165549_W
+[6/9] lab_normalise P trial 2: accepted, 1 attempts, $0.1260 -> runs/lab_normalise/20261103-165617_P
+[7/9] lab_normalise S trial 3: repair_exhausted, 4 attempts, $0.4647 -> runs/lab_normalise/20261103-165638_S
+[8/9] lab_normalise W trial 3: accepted, 1 attempts, $0.0427 -> runs/lab_normalise/20261103-170010_W
+[9/9] lab_normalise P trial 3: accepted, 1 attempts, $0.0421 -> runs/lab_normalise/20261103-170036_P
+
+example                     set   runs  1st ok  tests ok  holdout ok  outside wrong  attempts   cost $  bit-exact cases
+euclidean_distances         S        3     3/3       3/3         3/3              0       1.0     0.12           3/36  
+euclidean_distances         W        3     3/3       3/3         3/3              0       1.0     0.23           3/36  
+euclidean_distances         P        3     3/3       3/3         3/3              0       1.0     0.22           3/36  
+kmeans_fit                  S        3     3/3       3/3         3/3              0       1.0     1.29          42/42  
+kmeans_fit                  W        3     3/3       3/3         3/3              0       1.0     1.49          42/42  
+kmeans_fit                  P        3     3/3       3/3         3/3              0       1.0     1.28          42/42  
+kmeans_predict              S        3     3/3       3/3         3/3              0       1.0     0.19          39/39  
+kmeans_predict              W        3     3/3       3/3         3/3              0       1.0     0.38          39/39  
+kmeans_predict              P        3     3/3       3/3         3/3              0       1.0     0.28          39/39  
+lab_normalise               S        3     0/3       0/3         0/3              0       4.0     1.80           0/0   
+lab_normalise               W        3     3/3       3/3         3/3              0       1.0     0.31          39/39  
+lab_normalise               P        3     3/3       3/3         3/3              0       1.0     0.29          39/39  
+minmax_scaler               S        3     3/3       3/3         3/3              0       1.0     0.11          36/36  
+minmax_scaler               W        3     3/3       3/3         3/3              0       1.0     0.23          36/36  
+minmax_scaler               P        3     3/3       3/3         3/3              0       1.0     0.22          36/36  
+own_numpy                   S        3     3/3       3/3         3/3              0       1.0     0.19          28/36  
+own_numpy                   W        3     3/3       3/3         3/3              0       1.0     0.24          36/36  
+own_numpy                   P        3     3/3       3/3         3/3              0       1.0     0.24          36/36  
+silhouette_score            S        3     3/3       3/3         3/3              0       1.0     0.28          24/36  
+silhouette_score            W        3     3/3       3/3         3/3              0       1.0     0.58          24/36  
+silhouette_score            P        3     3/3       3/3         3/3              0       1.0     0.53          24/36  
+standard_scaler             S        3     3/3       3/3         3/3              0       1.0     0.27          36/36  
+standard_scaler             W        3     3/3       3/3         3/3              0       1.0     0.41          36/36  
+standard_scaler             P        3     3/3       3/3         3/3              0       1.0     0.45          36/36  
+total cost $11.64 over 72 runs

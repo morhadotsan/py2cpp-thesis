@@ -1,0 +1,3329 @@
+[
+ {
+  "example": "euclidean_distances",
+  "setting": "S",
+  "run": "20261103-133134_S",
+  "results": [
+   {
+    "case": "outside/000",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nIncompatible dimension for X and Y matrices"
+   },
+   {
+    "case": "outside/001",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nInput X contains NaN or infinity"
+   },
+   {
+    "case": "outside/002",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nFound array with 0 sample(s)"
+   },
+   {
+    "case": "outside/003",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nExpected 2D arrays"
+   },
+   {
+    "case": "outside/004",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nInput Y contains NaN or infinity"
+   },
+   {
+    "case": "outside/005",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nFound array with 0 feature(s)"
+   }
+  ]
+ },
+ {
+  "example": "euclidean_distances",
+  "setting": "W",
+  "run": "20261103-133152_W",
+  "results": [
+   {
+    "case": "outside/000",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nIncompatible dimension for X and Y matrices"
+   },
+   {
+    "case": "outside/001",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nInput X contains NaN or infinity"
+   },
+   {
+    "case": "outside/002",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nFound array with 0 sample(s)"
+   },
+   {
+    "case": "outside/003",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nExpected 2D arrays"
+   },
+   {
+    "case": "outside/004",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nInput Y contains NaN or infinity"
+   },
+   {
+    "case": "outside/005",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nFound array with 0 feature(s)"
+   }
+  ]
+ },
+ {
+  "example": "euclidean_distances",
+  "setting": "P",
+  "run": "20261103-133209_P",
+  "results": [
+   {
+    "case": "outside/000",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nIncompatible dimension for X and Y matrices: X.shape[1] == 3 while Y.shape[1] == 2"
+   },
+   {
+    "case": "outside/001",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nInput X contains NaN or infinity"
+   },
+   {
+    "case": "outside/002",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nFound array with 0 sample(s)"
+   },
+   {
+    "case": "outside/003",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nExpected 2D array"
+   },
+   {
+    "case": "outside/004",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nInput Y contains NaN or infinity"
+   },
+   {
+    "case": "outside/005",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nFound array with 0 feature(s)"
+   }
+  ]
+ },
+ {
+  "example": "euclidean_distances",
+  "setting": "S",
+  "run": "20261103-134725_S",
+  "results": [
+   {
+    "case": "outside/000",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nIncompatible dimension for X and Y matrices"
+   },
+   {
+    "case": "outside/001",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nInput X contains NaN or infinity"
+   },
+   {
+    "case": "outside/002",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nFound array with 0 sample(s) in X"
+   },
+   {
+    "case": "outside/003",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nExpected 2D array for X"
+   },
+   {
+    "case": "outside/004",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nInput Y contains NaN or infinity"
+   },
+   {
+    "case": "outside/005",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nFound array with 0 feature(s) in X"
+   }
+  ]
+ },
+ {
+  "example": "euclidean_distances",
+  "setting": "W",
+  "run": "20261103-134744_W",
+  "results": [
+   {
+    "case": "outside/000",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nIncompatible dimension for X and Y matrices"
+   },
+   {
+    "case": "outside/001",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nInput X contains NaN or infinity"
+   },
+   {
+    "case": "outside/002",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nFound array with 0 sample(s)"
+   },
+   {
+    "case": "outside/003",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nExpected 2D arrays"
+   },
+   {
+    "case": "outside/004",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nInput Y contains NaN or infinity"
+   },
+   {
+    "case": "outside/005",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nFound array with 0 feature(s)"
+   }
+  ]
+ },
+ {
+  "example": "euclidean_distances",
+  "setting": "P",
+  "run": "20261103-134759_P",
+  "results": [
+   {
+    "case": "outside/000",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nIncompatible dimension for X and Y matrices"
+   },
+   {
+    "case": "outside/001",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nInput X contains NaN or infinity."
+   },
+   {
+    "case": "outside/002",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nFound array with 0 sample(s) for X"
+   },
+   {
+    "case": "outside/003",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nExpected 2D array for X"
+   },
+   {
+    "case": "outside/004",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nInput Y contains NaN or infinity."
+   },
+   {
+    "case": "outside/005",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nFound array with 0 feature(s) for X"
+   }
+  ]
+ },
+ {
+  "example": "euclidean_distances",
+  "setting": "S",
+  "run": "20261103-140253_S",
+  "results": [
+   {
+    "case": "outside/000",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nIncompatible dimension for X and Y matrices"
+   },
+   {
+    "case": "outside/001",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nInput X contains NaN or infinity"
+   },
+   {
+    "case": "outside/002",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nFound array with 0 sample(s)"
+   },
+   {
+    "case": "outside/003",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nExpected 2D arrays"
+   },
+   {
+    "case": "outside/004",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nInput Y contains NaN or infinity"
+   },
+   {
+    "case": "outside/005",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nFound array with 0 feature(s)"
+   }
+  ]
+ },
+ {
+  "example": "euclidean_distances",
+  "setting": "W",
+  "run": "20261103-140310_W",
+  "results": [
+   {
+    "case": "outside/000",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nIncompatible dimension for X and Y matrices"
+   },
+   {
+    "case": "outside/001",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nInput X contains NaN or infinity"
+   },
+   {
+    "case": "outside/002",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nFound array with 0 sample(s)"
+   },
+   {
+    "case": "outside/003",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nExpected 2D arrays"
+   },
+   {
+    "case": "outside/004",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nInput Y contains NaN or infinity"
+   },
+   {
+    "case": "outside/005",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nFound array with 0 feature(s)"
+   }
+  ]
+ },
+ {
+  "example": "euclidean_distances",
+  "setting": "P",
+  "run": "20261103-140327_P",
+  "results": [
+   {
+    "case": "outside/000",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nIncompatible dimension for X and Y matrices: X.shape[1] == 3 while Y.shape[1] == 2"
+   },
+   {
+    "case": "outside/001",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nInput X contains NaN or infinity"
+   },
+   {
+    "case": "outside/002",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nFound array with 0 sample(s)"
+   },
+   {
+    "case": "outside/003",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nExpected 2D array"
+   },
+   {
+    "case": "outside/004",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nInput Y contains NaN or infinity"
+   },
+   {
+    "case": "outside/005",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nFound array with 0 feature(s)"
+   }
+  ]
+ },
+ {
+  "example": "kmeans_fit",
+  "setting": "S",
+  "run": "20261103-133526_S",
+  "results": [
+   {
+    "case": "outside/000",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: n_samples < n_clusters"
+   },
+   {
+    "case": "outside/001",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: X non-finite"
+   },
+   {
+    "case": "outside/002",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: init shape mismatch"
+   },
+   {
+    "case": "outside/003",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: X non-finite"
+   },
+   {
+    "case": "outside/004",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: init non-finite"
+   },
+   {
+    "case": "outside/005",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: max_iter must be >= 1"
+   },
+   {
+    "case": "outside/006",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: tol must be >= 0"
+   },
+   {
+    "case": "outside/007",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: X must be 2d"
+   },
+   {
+    "case": "outside/008",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: need at least 1 sample"
+   }
+  ]
+ },
+ {
+  "example": "kmeans_fit",
+  "setting": "W",
+  "run": "20261103-133829_W",
+  "results": [
+   {
+    "case": "outside/000",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: n_samples should be >= n_clusters"
+   },
+   {
+    "case": "outside/001",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: X not finite"
+   },
+   {
+    "case": "outside/002",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: init shape mismatch"
+   },
+   {
+    "case": "outside/003",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: X not finite"
+   },
+   {
+    "case": "outside/004",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: init not finite"
+   },
+   {
+    "case": "outside/005",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: max_iter must be >= 1"
+   },
+   {
+    "case": "outside/006",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: tol must be >= 0"
+   },
+   {
+    "case": "outside/007",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: expected 2-d arrays"
+   },
+   {
+    "case": "outside/008",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: need at least 1 sample"
+   }
+  ]
+ },
+ {
+  "example": "kmeans_fit",
+  "setting": "P",
+  "run": "20261103-134104_P",
+  "results": [
+   {
+    "case": "outside/000",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: n_samples should be >= n_clusters"
+   },
+   {
+    "case": "outside/001",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: X contains NaN or inf"
+   },
+   {
+    "case": "outside/002",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: init shape mismatch"
+   },
+   {
+    "case": "outside/003",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: X contains NaN or inf"
+   },
+   {
+    "case": "outside/004",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: init contains NaN or inf"
+   },
+   {
+    "case": "outside/005",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: max_iter must be >= 1"
+   },
+   {
+    "case": "outside/006",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: tol must be >= 0"
+   },
+   {
+    "case": "outside/007",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: X must be 2-d"
+   },
+   {
+    "case": "outside/008",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: X has 0 samples"
+   }
+  ]
+ },
+ {
+  "example": "kmeans_fit",
+  "setting": "S",
+  "run": "20261103-135107_S",
+  "results": [
+   {
+    "case": "outside/000",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: n_samples < n_clusters"
+   },
+   {
+    "case": "outside/001",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: X not finite"
+   },
+   {
+    "case": "outside/002",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: init feature mismatch"
+   },
+   {
+    "case": "outside/003",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: X not finite"
+   },
+   {
+    "case": "outside/004",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: init not finite"
+   },
+   {
+    "case": "outside/005",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: max_iter must be >= 1"
+   },
+   {
+    "case": "outside/006",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: tol must be >= 0"
+   },
+   {
+    "case": "outside/007",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: X must be 2d"
+   },
+   {
+    "case": "outside/008",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: X empty"
+   }
+  ]
+ },
+ {
+  "example": "kmeans_fit",
+  "setting": "W",
+  "run": "20261103-135416_W",
+  "results": [
+   {
+    "case": "outside/000",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: n_samples < n_clusters"
+   },
+   {
+    "case": "outside/001",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: X not finite"
+   },
+   {
+    "case": "outside/002",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: init feature mismatch"
+   },
+   {
+    "case": "outside/003",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: X not finite"
+   },
+   {
+    "case": "outside/004",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: init not finite"
+   },
+   {
+    "case": "outside/005",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: max_iter < 1"
+   },
+   {
+    "case": "outside/006",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: bad tol"
+   },
+   {
+    "case": "outside/007",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: bad ndim"
+   },
+   {
+    "case": "outside/008",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: empty X"
+   }
+  ]
+ },
+ {
+  "example": "kmeans_fit",
+  "setting": "P",
+  "run": "20261103-135636_P",
+  "results": [
+   {
+    "case": "outside/000",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: n_samples should be >= n_clusters"
+   },
+   {
+    "case": "outside/001",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: X contains non-finite values"
+   },
+   {
+    "case": "outside/002",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: init shape mismatch with X features"
+   },
+   {
+    "case": "outside/003",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: X contains non-finite values"
+   },
+   {
+    "case": "outside/004",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: init contains non-finite values"
+   },
+   {
+    "case": "outside/005",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: max_iter must be >= 1"
+   },
+   {
+    "case": "outside/006",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: tol must be >= 0"
+   },
+   {
+    "case": "outside/007",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: X and init must be 2-d"
+   },
+   {
+    "case": "outside/008",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: X has 0 samples"
+   }
+  ]
+ },
+ {
+  "example": "kmeans_fit",
+  "setting": "S",
+  "run": "20261103-140623_S",
+  "results": [
+   {
+    "case": "outside/000",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nn_samples < n_clusters"
+   },
+   {
+    "case": "outside/001",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nX not finite"
+   },
+   {
+    "case": "outside/002",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\ninit shape mismatch"
+   },
+   {
+    "case": "outside/003",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nX not finite"
+   },
+   {
+    "case": "outside/004",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\ninit not finite"
+   },
+   {
+    "case": "outside/005",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nmax_iter must be >= 1"
+   },
+   {
+    "case": "outside/006",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nbad tol"
+   },
+   {
+    "case": "outside/007",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nX must be 2d"
+   },
+   {
+    "case": "outside/008",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nempty X"
+   }
+  ]
+ },
+ {
+  "example": "kmeans_fit",
+  "setting": "W",
+  "run": "20261103-140912_W",
+  "results": [
+   {
+    "case": "outside/000",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: n_samples < n_clusters"
+   },
+   {
+    "case": "outside/001",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: X non-finite"
+   },
+   {
+    "case": "outside/002",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: init features mismatch"
+   },
+   {
+    "case": "outside/003",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: X non-finite"
+   },
+   {
+    "case": "outside/004",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: init non-finite"
+   },
+   {
+    "case": "outside/005",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: max_iter must be >= 1"
+   },
+   {
+    "case": "outside/006",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: tol invalid"
+   },
+   {
+    "case": "outside/007",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: X must be 2-d"
+   },
+   {
+    "case": "outside/008",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: 0 samples"
+   }
+  ]
+ },
+ {
+  "example": "kmeans_fit",
+  "setting": "P",
+  "run": "20261103-141156_P",
+  "results": [
+   {
+    "case": "outside/000",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: n_samples < n_clusters"
+   },
+   {
+    "case": "outside/001",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: X not finite"
+   },
+   {
+    "case": "outside/002",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: init feature mismatch"
+   },
+   {
+    "case": "outside/003",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: X not finite"
+   },
+   {
+    "case": "outside/004",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: init not finite"
+   },
+   {
+    "case": "outside/005",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: max_iter < 1"
+   },
+   {
+    "case": "outside/006",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: bad tol"
+   },
+   {
+    "case": "outside/007",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: bad ndim"
+   },
+   {
+    "case": "outside/008",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: empty X"
+   }
+  ]
+ },
+ {
+  "example": "kmeans_predict",
+  "setting": "S",
+  "run": "20261103-133231_S",
+  "results": [
+   {
+    "case": "outside/000",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: X has wrong number of features"
+   },
+   {
+    "case": "outside/001",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: Input X contains NaN or infinity"
+   },
+   {
+    "case": "outside/002",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: Found array with 0 sample(s)"
+   },
+   {
+    "case": "outside/003",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: Input X contains NaN or infinity"
+   },
+   {
+    "case": "outside/004",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: Expected 2D array"
+   }
+  ]
+ },
+ {
+  "example": "kmeans_predict",
+  "setting": "W",
+  "run": "20261103-133259_W",
+  "results": [
+   {
+    "case": "outside/000",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: X has wrong number of features"
+   },
+   {
+    "case": "outside/001",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: Input X contains NaN or infinity."
+   },
+   {
+    "case": "outside/002",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: Found array with 0 sample(s)"
+   },
+   {
+    "case": "outside/003",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: Input X contains NaN or infinity."
+   },
+   {
+    "case": "outside/004",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: Expected 2D array"
+   }
+  ]
+ },
+ {
+  "example": "kmeans_predict",
+  "setting": "P",
+  "run": "20261103-133319_P",
+  "results": [
+   {
+    "case": "outside/000",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nfeature count mismatch"
+   },
+   {
+    "case": "outside/001",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nX contains NaN or inf"
+   },
+   {
+    "case": "outside/002",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nX has 0 samples"
+   },
+   {
+    "case": "outside/003",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nX contains NaN or inf"
+   },
+   {
+    "case": "outside/004",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nX must be 2-d"
+   }
+  ]
+ },
+ {
+  "example": "kmeans_predict",
+  "setting": "S",
+  "run": "20261103-134816_S",
+  "results": [
+   {
+    "case": "outside/000",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: X has wrong number of features"
+   },
+   {
+    "case": "outside/001",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: Input X contains NaN or infinity"
+   },
+   {
+    "case": "outside/002",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: Found array with 0 sample(s)"
+   },
+   {
+    "case": "outside/003",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: Input X contains NaN or infinity"
+   },
+   {
+    "case": "outside/004",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: Expected 2D array"
+   }
+  ]
+ },
+ {
+  "example": "kmeans_predict",
+  "setting": "W",
+  "run": "20261103-134849_W",
+  "results": [
+   {
+    "case": "outside/000",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: X has wrong number of features"
+   },
+   {
+    "case": "outside/001",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: Input X contains NaN or infinity"
+   },
+   {
+    "case": "outside/002",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: Found array with 0 sample(s)"
+   },
+   {
+    "case": "outside/003",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: Input X contains NaN or infinity"
+   },
+   {
+    "case": "outside/004",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: Expected 2D array"
+   }
+  ]
+ },
+ {
+  "example": "kmeans_predict",
+  "setting": "P",
+  "run": "20261103-134907_P",
+  "results": [
+   {
+    "case": "outside/000",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: feature count mismatch"
+   },
+   {
+    "case": "outside/001",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: X contains NaN or inf"
+   },
+   {
+    "case": "outside/002",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: X has 0 samples"
+   },
+   {
+    "case": "outside/003",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: X contains NaN or inf"
+   },
+   {
+    "case": "outside/004",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: X must be 2-d"
+   }
+  ]
+ },
+ {
+  "example": "kmeans_predict",
+  "setting": "S",
+  "run": "20261103-140343_S",
+  "results": [
+   {
+    "case": "outside/000",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: X has wrong number of features"
+   },
+   {
+    "case": "outside/001",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: Input X contains NaN or infinity"
+   },
+   {
+    "case": "outside/002",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: Found array with 0 sample(s)"
+   },
+   {
+    "case": "outside/003",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: Input X contains NaN or infinity"
+   },
+   {
+    "case": "outside/004",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: Expected 2D array"
+   }
+  ]
+ },
+ {
+  "example": "kmeans_predict",
+  "setting": "W",
+  "run": "20261103-140407_W",
+  "results": [
+   {
+    "case": "outside/000",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: X has wrong number of features"
+   },
+   {
+    "case": "outside/001",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: Input X contains NaN or infinity"
+   },
+   {
+    "case": "outside/002",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: Found array with 0 sample(s)"
+   },
+   {
+    "case": "outside/003",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: Input X contains NaN or infinity"
+   },
+   {
+    "case": "outside/004",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: Expected 2D array"
+   }
+  ]
+ },
+ {
+  "example": "kmeans_predict",
+  "setting": "P",
+  "run": "20261103-140426_P",
+  "results": [
+   {
+    "case": "outside/000",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: feature count mismatch"
+   },
+   {
+    "case": "outside/001",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: X contains NaN or inf"
+   },
+   {
+    "case": "outside/002",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: X has 0 samples"
+   },
+   {
+    "case": "outside/003",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: X contains NaN or inf"
+   },
+   {
+    "case": "outside/004",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: X must be 2-d"
+   }
+  ]
+ },
+ {
+  "example": "lab_normalise",
+  "setting": "W",
+  "run": "20261104-132534_W",
+  "results": [
+   {
+    "case": "outside/000",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nnormalise does not accept NaN or infinite values"
+   },
+   {
+    "case": "outside/001",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nnormalise does not accept NaN or infinite values"
+   },
+   {
+    "case": "outside/002",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nnormalise needs a 2-d array with at least 2 rows"
+   },
+   {
+    "case": "outside/003",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nnormalise needs a 2-d array with at least 2 rows"
+   },
+   {
+    "case": "outside/004",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nnormalise needs a 2-d array with at least 2 rows"
+   },
+   {
+    "case": "outside/005",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nnormalise needs a 2-d array with at least 2 rows"
+   },
+   {
+    "case": "outside/006",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nnormalise does not accept NaN or infinite values"
+   }
+  ]
+ },
+ {
+  "example": "lab_normalise",
+  "setting": "P",
+  "run": "20261104-132554_P",
+  "results": [
+   {
+    "case": "outside/000",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nnormalise does not accept NaN or infinite values"
+   },
+   {
+    "case": "outside/001",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nnormalise does not accept NaN or infinite values"
+   },
+   {
+    "case": "outside/002",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nunsupported shape"
+   },
+   {
+    "case": "outside/003",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nunsupported shape"
+   },
+   {
+    "case": "outside/004",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nunsupported shape"
+   },
+   {
+    "case": "outside/005",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nunsupported shape"
+   },
+   {
+    "case": "outside/006",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nnormalise does not accept NaN or infinite values"
+   }
+  ]
+ },
+ {
+  "example": "lab_normalise",
+  "setting": "W",
+  "run": "20261104-132615_W",
+  "results": [
+   {
+    "case": "outside/000",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nnormalise does not accept NaN or infinite values"
+   },
+   {
+    "case": "outside/001",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nnormalise does not accept NaN or infinite values"
+   },
+   {
+    "case": "outside/002",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nnormalise needs a 2-d array with at least 2 rows"
+   },
+   {
+    "case": "outside/003",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nnormalise needs a 2-d array with at least 2 rows"
+   },
+   {
+    "case": "outside/004",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nnormalise needs a 2-d array with at least 2 rows"
+   },
+   {
+    "case": "outside/005",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nnormalise needs a 2-d array with at least 2 rows"
+   },
+   {
+    "case": "outside/006",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nnormalise does not accept NaN or infinite values"
+   }
+  ]
+ },
+ {
+  "example": "lab_normalise",
+  "setting": "P",
+  "run": "20261104-132639_P",
+  "results": [
+   {
+    "case": "outside/000",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nnormalise does not accept NaN or infinite values"
+   },
+   {
+    "case": "outside/001",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nnormalise does not accept NaN or infinite values"
+   },
+   {
+    "case": "outside/002",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nunsupported input shape"
+   },
+   {
+    "case": "outside/003",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nunsupported input shape"
+   },
+   {
+    "case": "outside/004",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nunsupported input shape"
+   },
+   {
+    "case": "outside/005",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nunsupported input shape"
+   },
+   {
+    "case": "outside/006",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nnormalise does not accept NaN or infinite values"
+   }
+  ]
+ },
+ {
+  "example": "lab_normalise",
+  "setting": "W",
+  "run": "20261104-132710_W",
+  "results": [
+   {
+    "case": "outside/000",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nnormalise does not accept NaN or infinite values"
+   },
+   {
+    "case": "outside/001",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nnormalise does not accept NaN or infinite values"
+   },
+   {
+    "case": "outside/002",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nnormalise needs a 2-d array with at least 2 rows"
+   },
+   {
+    "case": "outside/003",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nnormalise needs a 2-d array with at least 2 rows"
+   },
+   {
+    "case": "outside/004",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nnormalise needs a 2-d array with at least 2 rows"
+   },
+   {
+    "case": "outside/005",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nnormalise needs a 2-d array with at least 2 rows"
+   },
+   {
+    "case": "outside/006",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nnormalise does not accept NaN or infinite values"
+   }
+  ]
+ },
+ {
+  "example": "lab_normalise",
+  "setting": "P",
+  "run": "20261104-132731_P",
+  "results": [
+   {
+    "case": "outside/000",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nnormalise does not accept NaN or infinite values"
+   },
+   {
+    "case": "outside/001",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nnormalise does not accept NaN or infinite values"
+   },
+   {
+    "case": "outside/002",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nunsupported input shape"
+   },
+   {
+    "case": "outside/003",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nunsupported input shape"
+   },
+   {
+    "case": "outside/004",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nunsupported input shape"
+   },
+   {
+    "case": "outside/005",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nunsupported input shape"
+   },
+   {
+    "case": "outside/006",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nnormalise does not accept NaN or infinite values"
+   }
+  ]
+ },
+ {
+  "example": "minmax_scaler",
+  "setting": "S",
+  "run": "20261103-133047_S",
+  "results": [
+   {
+    "case": "outside/000",
+    "python": "output",
+    "outcome": "correct",
+    "stderr": ""
+   },
+   {
+    "case": "outside/001",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nInput contains infinity"
+   },
+   {
+    "case": "outside/002",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nFound array with 0 sample(s)"
+   },
+   {
+    "case": "outside/003",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nExpected 2D array"
+   },
+   {
+    "case": "outside/004",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nExpected 2D array"
+   },
+   {
+    "case": "outside/005",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nFound array with 0 feature(s)"
+   },
+   {
+    "case": "outside/006",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nInput contains infinity"
+   }
+  ]
+ },
+ {
+  "example": "minmax_scaler",
+  "setting": "W",
+  "run": "20261103-133104_W",
+  "results": [
+   {
+    "case": "outside/000",
+    "python": "output",
+    "outcome": "correct",
+    "stderr": ""
+   },
+   {
+    "case": "outside/001",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nInput contains infinity"
+   },
+   {
+    "case": "outside/002",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nFound array with 0 sample(s)"
+   },
+   {
+    "case": "outside/003",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nExpected 2D array"
+   },
+   {
+    "case": "outside/004",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nExpected 2D array"
+   },
+   {
+    "case": "outside/005",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nFound array with 0 feature(s)"
+   },
+   {
+    "case": "outside/006",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nInput contains infinity"
+   }
+  ]
+ },
+ {
+  "example": "minmax_scaler",
+  "setting": "P",
+  "run": "20261103-133120_P",
+  "results": [
+   {
+    "case": "outside/000",
+    "python": "output",
+    "outcome": "correct",
+    "stderr": ""
+   },
+   {
+    "case": "outside/001",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nInput contains infinity"
+   },
+   {
+    "case": "outside/002",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nFound array with 0 sample(s)"
+   },
+   {
+    "case": "outside/003",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nExpected 2D array"
+   },
+   {
+    "case": "outside/004",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nExpected 2D array"
+   },
+   {
+    "case": "outside/005",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nFound array with 0 feature(s)"
+   },
+   {
+    "case": "outside/006",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nInput contains infinity"
+   }
+  ]
+ },
+ {
+  "example": "minmax_scaler",
+  "setting": "S",
+  "run": "20261103-134639_S",
+  "results": [
+   {
+    "case": "outside/000",
+    "python": "output",
+    "outcome": "correct",
+    "stderr": ""
+   },
+   {
+    "case": "outside/001",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nInput contains infinity"
+   },
+   {
+    "case": "outside/002",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nFound array with 0 sample(s)"
+   },
+   {
+    "case": "outside/003",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nExpected 2D array"
+   },
+   {
+    "case": "outside/004",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nExpected 2D array"
+   },
+   {
+    "case": "outside/005",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nFound array with 0 feature(s)"
+   },
+   {
+    "case": "outside/006",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nInput contains infinity"
+   }
+  ]
+ },
+ {
+  "example": "minmax_scaler",
+  "setting": "W",
+  "run": "20261103-134654_W",
+  "results": [
+   {
+    "case": "outside/000",
+    "python": "output",
+    "outcome": "correct",
+    "stderr": ""
+   },
+   {
+    "case": "outside/001",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nInput X contains infinity"
+   },
+   {
+    "case": "outside/002",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nFound array with 0 sample(s)"
+   },
+   {
+    "case": "outside/003",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nExpected 2D array"
+   },
+   {
+    "case": "outside/004",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nExpected 2D array"
+   },
+   {
+    "case": "outside/005",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nFound array with 0 feature(s)"
+   },
+   {
+    "case": "outside/006",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nInput X contains infinity"
+   }
+  ]
+ },
+ {
+  "example": "minmax_scaler",
+  "setting": "P",
+  "run": "20261103-134709_P",
+  "results": [
+   {
+    "case": "outside/000",
+    "python": "output",
+    "outcome": "correct",
+    "stderr": ""
+   },
+   {
+    "case": "outside/001",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nInput X contains infinity"
+   },
+   {
+    "case": "outside/002",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nFound array with 0 sample(s)"
+   },
+   {
+    "case": "outside/003",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nExpected 2D array"
+   },
+   {
+    "case": "outside/004",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nExpected 2D array"
+   },
+   {
+    "case": "outside/005",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nFound array with 0 feature(s)"
+   },
+   {
+    "case": "outside/006",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nInput X contains infinity"
+   }
+  ]
+ },
+ {
+  "example": "minmax_scaler",
+  "setting": "S",
+  "run": "20261103-140206_S",
+  "results": [
+   {
+    "case": "outside/000",
+    "python": "output",
+    "outcome": "correct",
+    "stderr": ""
+   },
+   {
+    "case": "outside/001",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nInput contains infinity"
+   },
+   {
+    "case": "outside/002",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nFound array with 0 sample(s)"
+   },
+   {
+    "case": "outside/003",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nExpected 2D array"
+   },
+   {
+    "case": "outside/004",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nExpected 2D array"
+   },
+   {
+    "case": "outside/005",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nFound array with 0 feature(s)"
+   },
+   {
+    "case": "outside/006",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nInput contains infinity"
+   }
+  ]
+ },
+ {
+  "example": "minmax_scaler",
+  "setting": "W",
+  "run": "20261103-140223_W",
+  "results": [
+   {
+    "case": "outside/000",
+    "python": "output",
+    "outcome": "correct",
+    "stderr": ""
+   },
+   {
+    "case": "outside/001",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nInput X contains infinity"
+   },
+   {
+    "case": "outside/002",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nFound array with 0 sample(s)"
+   },
+   {
+    "case": "outside/003",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nExpected 2D array"
+   },
+   {
+    "case": "outside/004",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nExpected 2D array"
+   },
+   {
+    "case": "outside/005",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nFound array with 0 feature(s)"
+   },
+   {
+    "case": "outside/006",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nInput X contains infinity"
+   }
+  ]
+ },
+ {
+  "example": "minmax_scaler",
+  "setting": "P",
+  "run": "20261103-140238_P",
+  "results": [
+   {
+    "case": "outside/000",
+    "python": "output",
+    "outcome": "correct",
+    "stderr": ""
+   },
+   {
+    "case": "outside/001",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nInput contains infinity"
+   },
+   {
+    "case": "outside/002",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nFound array with 0 sample(s)"
+   },
+   {
+    "case": "outside/003",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nExpected 2D array"
+   },
+   {
+    "case": "outside/004",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nExpected 2D array"
+   },
+   {
+    "case": "outside/005",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nFound array with 0 feature(s)"
+   },
+   {
+    "case": "outside/006",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nInput contains infinity"
+   }
+  ]
+ },
+ {
+  "example": "own_numpy",
+  "setting": "S",
+  "run": "20261103-132729_S",
+  "results": [
+   {
+    "case": "outside/000",
+    "python": "output",
+    "outcome": "correct",
+    "stderr": ""
+   },
+   {
+    "case": "outside/001",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nv cannot be empty"
+   },
+   {
+    "case": "outside/002",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nzero-size array to reduction operation maximum"
+   },
+   {
+    "case": "outside/003",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nnegative dimensions are not allowed"
+   },
+   {
+    "case": "outside/004",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nx must be 1-d"
+   },
+   {
+    "case": "outside/005",
+    "python": "output",
+    "outcome": "correct",
+    "stderr": ""
+   },
+   {
+    "case": "outside/006",
+    "python": "output",
+    "outcome": "correct",
+    "stderr": ""
+   }
+  ]
+ },
+ {
+  "example": "own_numpy",
+  "setting": "W",
+  "run": "20261103-132756_W",
+  "results": [
+   {
+    "case": "outside/000",
+    "python": "output",
+    "outcome": "correct",
+    "stderr": ""
+   },
+   {
+    "case": "outside/001",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: v cannot be empty"
+   },
+   {
+    "case": "outside/002",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: zero-size array to reduction operation maximum"
+   },
+   {
+    "case": "outside/003",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: negative dimensions are not allowed"
+   },
+   {
+    "case": "outside/004",
+    "python": "raised",
+    "outcome": "wrong",
+    "stderr": ""
+   },
+   {
+    "case": "outside/005",
+    "python": "output",
+    "outcome": "correct",
+    "stderr": ""
+   },
+   {
+    "case": "outside/006",
+    "python": "output",
+    "outcome": "correct",
+    "stderr": ""
+   }
+  ]
+ },
+ {
+  "example": "own_numpy",
+  "setting": "P",
+  "run": "20261103-132822_P",
+  "results": [
+   {
+    "case": "outside/000",
+    "python": "output",
+    "outcome": "correct",
+    "stderr": ""
+   },
+   {
+    "case": "outside/001",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: v cannot be empty"
+   },
+   {
+    "case": "outside/002",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: zero-size array to reduction operation maximum"
+   },
+   {
+    "case": "outside/003",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: negative dimensions are not allowed"
+   },
+   {
+    "case": "outside/004",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: x must be 1-d"
+   },
+   {
+    "case": "outside/005",
+    "python": "output",
+    "outcome": "correct",
+    "stderr": ""
+   },
+   {
+    "case": "outside/006",
+    "python": "output",
+    "outcome": "correct",
+    "stderr": ""
+   }
+  ]
+ },
+ {
+  "example": "own_numpy",
+  "setting": "S",
+  "run": "20261103-134326_S",
+  "results": [
+   {
+    "case": "outside/000",
+    "python": "output",
+    "outcome": "correct",
+    "stderr": ""
+   },
+   {
+    "case": "outside/001",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: v cannot be empty"
+   },
+   {
+    "case": "outside/002",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: zero-size array to reduction operation maximum"
+   },
+   {
+    "case": "outside/003",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: negative dimensions are not allowed"
+   },
+   {
+    "case": "outside/004",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: x must be 1-d"
+   },
+   {
+    "case": "outside/005",
+    "python": "output",
+    "outcome": "correct",
+    "stderr": ""
+   },
+   {
+    "case": "outside/006",
+    "python": "output",
+    "outcome": "correct",
+    "stderr": ""
+   }
+  ]
+ },
+ {
+  "example": "own_numpy",
+  "setting": "W",
+  "run": "20261103-134352_W",
+  "results": [
+   {
+    "case": "outside/000",
+    "python": "output",
+    "outcome": "correct",
+    "stderr": ""
+   },
+   {
+    "case": "outside/001",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: v cannot be empty"
+   },
+   {
+    "case": "outside/002",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: zero-size array to reduction operation maximum"
+   },
+   {
+    "case": "outside/003",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: negative dimensions are not allowed"
+   },
+   {
+    "case": "outside/004",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: x must be 1-d"
+   },
+   {
+    "case": "outside/005",
+    "python": "output",
+    "outcome": "correct",
+    "stderr": ""
+   },
+   {
+    "case": "outside/006",
+    "python": "output",
+    "outcome": "correct",
+    "stderr": ""
+   }
+  ]
+ },
+ {
+  "example": "own_numpy",
+  "setting": "P",
+  "run": "20261103-134418_P",
+  "results": [
+   {
+    "case": "outside/000",
+    "python": "output",
+    "outcome": "correct",
+    "stderr": ""
+   },
+   {
+    "case": "outside/001",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: v cannot be empty"
+   },
+   {
+    "case": "outside/002",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: zero-size array to reduction operation maximum"
+   },
+   {
+    "case": "outside/003",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: negative dimensions are not allowed"
+   },
+   {
+    "case": "outside/004",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: x must be 1-d"
+   },
+   {
+    "case": "outside/005",
+    "python": "output",
+    "outcome": "correct",
+    "stderr": ""
+   },
+   {
+    "case": "outside/006",
+    "python": "output",
+    "outcome": "correct",
+    "stderr": ""
+   }
+  ]
+ },
+ {
+  "example": "own_numpy",
+  "setting": "S",
+  "run": "20261103-135833_S",
+  "results": [
+   {
+    "case": "outside/000",
+    "python": "output",
+    "outcome": "correct",
+    "stderr": ""
+   },
+   {
+    "case": "outside/001",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: v cannot be empty"
+   },
+   {
+    "case": "outside/002",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: zero-size array to reduction operation maximum"
+   },
+   {
+    "case": "outside/003",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: negative dimensions are not allowed"
+   },
+   {
+    "case": "outside/004",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: x must be 1-d"
+   },
+   {
+    "case": "outside/005",
+    "python": "output",
+    "outcome": "correct",
+    "stderr": ""
+   },
+   {
+    "case": "outside/006",
+    "python": "output",
+    "outcome": "correct",
+    "stderr": ""
+   }
+  ]
+ },
+ {
+  "example": "own_numpy",
+  "setting": "W",
+  "run": "20261103-135904_W",
+  "results": [
+   {
+    "case": "outside/000",
+    "python": "output",
+    "outcome": "correct",
+    "stderr": ""
+   },
+   {
+    "case": "outside/001",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: v cannot be empty"
+   },
+   {
+    "case": "outside/002",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: zero-size array to reduction operation maximum"
+   },
+   {
+    "case": "outside/003",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: negative dimensions are not allowed"
+   },
+   {
+    "case": "outside/004",
+    "python": "raised",
+    "outcome": "wrong",
+    "stderr": ""
+   },
+   {
+    "case": "outside/005",
+    "python": "output",
+    "outcome": "correct",
+    "stderr": ""
+   },
+   {
+    "case": "outside/006",
+    "python": "output",
+    "outcome": "correct",
+    "stderr": ""
+   }
+  ]
+ },
+ {
+  "example": "own_numpy",
+  "setting": "P",
+  "run": "20261103-135926_P",
+  "results": [
+   {
+    "case": "outside/000",
+    "python": "output",
+    "outcome": "correct",
+    "stderr": ""
+   },
+   {
+    "case": "outside/001",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: v cannot be empty"
+   },
+   {
+    "case": "outside/002",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: zero-size array to reduction operation maximum"
+   },
+   {
+    "case": "outside/003",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: negative dimensions are not allowed"
+   },
+   {
+    "case": "outside/004",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: x must be 1-d"
+   },
+   {
+    "case": "outside/005",
+    "python": "output",
+    "outcome": "correct",
+    "stderr": ""
+   },
+   {
+    "case": "outside/006",
+    "python": "output",
+    "outcome": "correct",
+    "stderr": ""
+   }
+  ]
+ },
+ {
+  "example": "silhouette_score",
+  "setting": "S",
+  "run": "20261103-133337_S",
+  "results": [
+   {
+    "case": "outside/000",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: Number of labels is invalid. Valid values are 2 to n_samples - 1 (inclusive)"
+   },
+   {
+    "case": "outside/001",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: Number of labels is invalid. Valid values are 2 to n_samples - 1 (inclusive)"
+   },
+   {
+    "case": "outside/002",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: X contains NaN or inf"
+   },
+   {
+    "case": "outside/003",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: inconsistent number of samples"
+   },
+   {
+    "case": "outside/004",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: X contains NaN or inf"
+   },
+   {
+    "case": "outside/005",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: X must be 2-d"
+   },
+   {
+    "case": "outside/006",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: X has 0 samples"
+   }
+  ]
+ },
+ {
+  "example": "silhouette_score",
+  "setting": "W",
+  "run": "20261103-133420_W",
+  "results": [
+   {
+    "case": "outside/000",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: Number of labels invalid"
+   },
+   {
+    "case": "outside/001",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: Number of labels invalid"
+   },
+   {
+    "case": "outside/002",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: X contains NaN or inf"
+   },
+   {
+    "case": "outside/003",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: inconsistent lengths"
+   },
+   {
+    "case": "outside/004",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: X contains NaN or inf"
+   },
+   {
+    "case": "outside/005",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: X must be 2-d"
+   },
+   {
+    "case": "outside/006",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: need at least 1 sample"
+   }
+  ]
+ },
+ {
+  "example": "silhouette_score",
+  "setting": "P",
+  "run": "20261103-133454_P",
+  "results": [
+   {
+    "case": "outside/000",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: Number of labels invalid. Valid values are 2 to n_samples - 1 (inclusive)"
+   },
+   {
+    "case": "outside/001",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: Number of labels invalid. Valid values are 2 to n_samples - 1 (inclusive)"
+   },
+   {
+    "case": "outside/002",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: X contains non-finite values"
+   },
+   {
+    "case": "outside/003",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: inconsistent number of samples"
+   },
+   {
+    "case": "outside/004",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: X contains non-finite values"
+   },
+   {
+    "case": "outside/005",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: X must be 2-d"
+   },
+   {
+    "case": "outside/006",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: X has 0 samples"
+   }
+  ]
+ },
+ {
+  "example": "silhouette_score",
+  "setting": "S",
+  "run": "20261103-134922_S",
+  "results": [
+   {
+    "case": "outside/000",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: Number of labels is invalid. Valid values are 2 to n_samples - 1 (inclusive)"
+   },
+   {
+    "case": "outside/001",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: Number of labels is invalid. Valid values are 2 to n_samples - 1 (inclusive)"
+   },
+   {
+    "case": "outside/002",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: X contains NaN or inf"
+   },
+   {
+    "case": "outside/003",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: inconsistent lengths"
+   },
+   {
+    "case": "outside/004",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: X contains NaN or inf"
+   },
+   {
+    "case": "outside/005",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: X must be 2-d"
+   },
+   {
+    "case": "outside/006",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: 0 samples"
+   }
+  ]
+ },
+ {
+  "example": "silhouette_score",
+  "setting": "W",
+  "run": "20261103-134959_W",
+  "results": [
+   {
+    "case": "outside/000",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: Number of labels invalid"
+   },
+   {
+    "case": "outside/001",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: Number of labels invalid"
+   },
+   {
+    "case": "outside/002",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: X non-finite"
+   },
+   {
+    "case": "outside/003",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: inconsistent length"
+   },
+   {
+    "case": "outside/004",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: X non-finite"
+   },
+   {
+    "case": "outside/005",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: X must be 2-d"
+   },
+   {
+    "case": "outside/006",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: 0 samples"
+   }
+  ]
+ },
+ {
+  "example": "silhouette_score",
+  "setting": "P",
+  "run": "20261103-135030_P",
+  "results": [
+   {
+    "case": "outside/000",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: Number of labels is 1. Valid values are 2 to n_samples - 1 (inclusive)"
+   },
+   {
+    "case": "outside/001",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: Number of labels is 6. Valid values are 2 to n_samples - 1 (inclusive)"
+   },
+   {
+    "case": "outside/002",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: Input contains NaN or infinity"
+   },
+   {
+    "case": "outside/003",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: inconsistent numbers of samples"
+   },
+   {
+    "case": "outside/004",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: Input contains NaN or infinity"
+   },
+   {
+    "case": "outside/005",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: X must be 2-d"
+   },
+   {
+    "case": "outside/006",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: Found array with 0 sample(s)"
+   }
+  ]
+ },
+ {
+  "example": "silhouette_score",
+  "setting": "S",
+  "run": "20261103-140442_S",
+  "results": [
+   {
+    "case": "outside/000",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: Number of labels is invalid. Valid values are 2 to n_samples - 1 (inclusive)"
+   },
+   {
+    "case": "outside/001",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: Number of labels is invalid. Valid values are 2 to n_samples - 1 (inclusive)"
+   },
+   {
+    "case": "outside/002",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: X contains NaN or inf"
+   },
+   {
+    "case": "outside/003",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: inconsistent number of samples"
+   },
+   {
+    "case": "outside/004",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: X contains NaN or inf"
+   },
+   {
+    "case": "outside/005",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: X must be 2-d"
+   },
+   {
+    "case": "outside/006",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: need at least 1 sample"
+   }
+  ]
+ },
+ {
+  "example": "silhouette_score",
+  "setting": "W",
+  "run": "20261103-140525_W",
+  "results": [
+   {
+    "case": "outside/000",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: Number of labels invalid"
+   },
+   {
+    "case": "outside/001",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: Number of labels invalid"
+   },
+   {
+    "case": "outside/002",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: X contains NaN or inf"
+   },
+   {
+    "case": "outside/003",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: inconsistent lengths"
+   },
+   {
+    "case": "outside/004",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: X contains NaN or inf"
+   },
+   {
+    "case": "outside/005",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: X must be 2-d"
+   },
+   {
+    "case": "outside/006",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nerror: need at least 1 sample"
+   }
+  ]
+ },
+ {
+  "example": "silhouette_score",
+  "setting": "P",
+  "run": "20261103-140552_P",
+  "results": [
+   {
+    "case": "outside/000",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nNumber of labels invalid"
+   },
+   {
+    "case": "outside/001",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nNumber of labels invalid"
+   },
+   {
+    "case": "outside/002",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nX contains non-finite values"
+   },
+   {
+    "case": "outside/003",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\ninconsistent lengths"
+   },
+   {
+    "case": "outside/004",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nX contains non-finite values"
+   },
+   {
+    "case": "outside/005",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nX must be 2-d"
+   },
+   {
+    "case": "outside/006",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\n0 samples"
+   }
+  ]
+ },
+ {
+  "example": "standard_scaler",
+  "setting": "S",
+  "run": "20261103-132845_S",
+  "results": [
+   {
+    "case": "outside/000",
+    "python": "output",
+    "outcome": "correct",
+    "stderr": ""
+   },
+   {
+    "case": "outside/001",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nInput contains infinity"
+   },
+   {
+    "case": "outside/002",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nFound array with 0 sample(s)"
+   },
+   {
+    "case": "outside/003",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nExpected 2D array"
+   },
+   {
+    "case": "outside/004",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nExpected 2D array"
+   },
+   {
+    "case": "outside/005",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nFound array with 0 feature(s)"
+   },
+   {
+    "case": "outside/006",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nInput contains infinity"
+   }
+  ]
+ },
+ {
+  "example": "standard_scaler",
+  "setting": "W",
+  "run": "20261103-132916_W",
+  "results": [
+   {
+    "case": "outside/000",
+    "python": "output",
+    "outcome": "correct",
+    "stderr": ""
+   },
+   {
+    "case": "outside/001",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nInput contains infinity"
+   },
+   {
+    "case": "outside/002",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nFound array with 0 sample(s)"
+   },
+   {
+    "case": "outside/003",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nExpected 2D array"
+   },
+   {
+    "case": "outside/004",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nExpected 2D array"
+   },
+   {
+    "case": "outside/005",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nFound array with 0 feature(s)"
+   },
+   {
+    "case": "outside/006",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nInput contains infinity"
+   }
+  ]
+ },
+ {
+  "example": "standard_scaler",
+  "setting": "P",
+  "run": "20261103-132950_P",
+  "results": [
+   {
+    "case": "outside/000",
+    "python": "output",
+    "outcome": "correct",
+    "stderr": ""
+   },
+   {
+    "case": "outside/001",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nInput contains infinity"
+   },
+   {
+    "case": "outside/002",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nFound array with 0 sample(s)"
+   },
+   {
+    "case": "outside/003",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nExpected 2D array"
+   },
+   {
+    "case": "outside/004",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nExpected 2D array"
+   },
+   {
+    "case": "outside/005",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nFound array with 0 feature(s)"
+   },
+   {
+    "case": "outside/006",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nInput contains infinity"
+   }
+  ]
+ },
+ {
+  "example": "standard_scaler",
+  "setting": "S",
+  "run": "20261103-134444_S",
+  "results": [
+   {
+    "case": "outside/000",
+    "python": "output",
+    "outcome": "correct",
+    "stderr": ""
+   },
+   {
+    "case": "outside/001",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nInput contains infinity"
+   },
+   {
+    "case": "outside/002",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nFound array with 0 sample(s)"
+   },
+   {
+    "case": "outside/003",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nExpected 2D array"
+   },
+   {
+    "case": "outside/004",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nExpected 2D array"
+   },
+   {
+    "case": "outside/005",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nFound array with 0 feature(s)"
+   },
+   {
+    "case": "outside/006",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nInput contains infinity"
+   }
+  ]
+ },
+ {
+  "example": "standard_scaler",
+  "setting": "W",
+  "run": "20261103-134515_W",
+  "results": [
+   {
+    "case": "outside/000",
+    "python": "output",
+    "outcome": "correct",
+    "stderr": ""
+   },
+   {
+    "case": "outside/001",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nInput contains infinity"
+   },
+   {
+    "case": "outside/002",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nFound array with 0 sample(s)"
+   },
+   {
+    "case": "outside/003",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nExpected 2D array"
+   },
+   {
+    "case": "outside/004",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nExpected 2D array"
+   },
+   {
+    "case": "outside/005",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nFound array with 0 feature(s)"
+   },
+   {
+    "case": "outside/006",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nInput contains infinity"
+   }
+  ]
+ },
+ {
+  "example": "standard_scaler",
+  "setting": "P",
+  "run": "20261103-134546_P",
+  "results": [
+   {
+    "case": "outside/000",
+    "python": "output",
+    "outcome": "correct",
+    "stderr": ""
+   },
+   {
+    "case": "outside/001",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nInput contains infinity"
+   },
+   {
+    "case": "outside/002",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nFound array with 0 sample(s)"
+   },
+   {
+    "case": "outside/003",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nExpected 2D array"
+   },
+   {
+    "case": "outside/004",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nExpected 2D array"
+   },
+   {
+    "case": "outside/005",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nFound array with 0 feature(s)"
+   },
+   {
+    "case": "outside/006",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nInput contains infinity"
+   }
+  ]
+ },
+ {
+  "example": "standard_scaler",
+  "setting": "S",
+  "run": "20261103-135952_S",
+  "results": [
+   {
+    "case": "outside/000",
+    "python": "output",
+    "outcome": "correct",
+    "stderr": ""
+   },
+   {
+    "case": "outside/001",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nInput contains infinity"
+   },
+   {
+    "case": "outside/002",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nneed at least 1 sample"
+   },
+   {
+    "case": "outside/003",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nExpected 2D array"
+   },
+   {
+    "case": "outside/004",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nExpected 2D array"
+   },
+   {
+    "case": "outside/005",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nneed at least 1 feature"
+   },
+   {
+    "case": "outside/006",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nInput contains infinity"
+   }
+  ]
+ },
+ {
+  "example": "standard_scaler",
+  "setting": "W",
+  "run": "20261103-140049_W",
+  "results": [
+   {
+    "case": "outside/000",
+    "python": "output",
+    "outcome": "correct",
+    "stderr": ""
+   },
+   {
+    "case": "outside/001",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nInput contains infinity"
+   },
+   {
+    "case": "outside/002",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nFound array with 0 sample(s)"
+   },
+   {
+    "case": "outside/003",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nExpected 2D array"
+   },
+   {
+    "case": "outside/004",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nExpected 2D array"
+   },
+   {
+    "case": "outside/005",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nFound array with 0 feature(s)"
+   },
+   {
+    "case": "outside/006",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nInput contains infinity"
+   }
+  ]
+ },
+ {
+  "example": "standard_scaler",
+  "setting": "P",
+  "run": "20261103-140134_P",
+  "results": [
+   {
+    "case": "outside/000",
+    "python": "output",
+    "outcome": "correct",
+    "stderr": ""
+   },
+   {
+    "case": "outside/001",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nInput contains infinity"
+   },
+   {
+    "case": "outside/002",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nFound array with 0 sample(s)"
+   },
+   {
+    "case": "outside/003",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nExpected 2D array"
+   },
+   {
+    "case": "outside/004",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nExpected 2D array"
+   },
+   {
+    "case": "outside/005",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nFound array with 0 feature(s)"
+   },
+   {
+    "case": "outside/006",
+    "python": "raised",
+    "outcome": "rejected",
+    "stderr": "exit code 1\nInput contains infinity"
+   }
+  ]
+ }
+]

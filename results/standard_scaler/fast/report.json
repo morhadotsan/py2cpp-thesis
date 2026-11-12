@@ -1,0 +1,170 @@
+{
+ "example": "standard_scaler",
+ "setting": "F",
+ "label": "e7",
+ "trial": 3,
+ "run": "20261112-151423_F",
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "rtol": 1e-09,
+ "floor": 1e-12,
+ "max_repairs": 3,
+ "prompt_chars": 6446,
+ "attempts": [
+  {
+   "number": 1,
+   "stop_reason": "end_turn",
+   "served_by": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 4,
+    "output_tokens": 5487,
+    "cache_write_tokens": 2846,
+    "cache_read_tokens": 0
+   },
+   "cost_usd": 0.12399,
+   "seconds": 48.7,
+   "ok": true,
+   "tests": [
+    {
+     "case": "test/000",
+     "ok": true,
+     "reason": null,
+     "max_rel_error": 0.0
+    },
+    {
+     "case": "test/001",
+     "ok": true,
+     "reason": null,
+     "max_rel_error": 1.123993148534262e-13
+    },
+    {
+     "case": "test/002",
+     "ok": true,
+     "reason": null,
+     "max_rel_error": 7.897808503170667e-13
+    },
+    {
+     "case": "test/003",
+     "ok": true,
+     "reason": null,
+     "max_rel_error": 1.1067094494852412e-13
+    },
+    {
+     "case": "test/004",
+     "ok": true,
+     "reason": null,
+     "max_rel_error": 1.776434046546517e-13
+    },
+    {
+     "case": "test/005",
+     "ok": true,
+     "reason": null,
+     "max_rel_error": 1.4555825999699302e-14
+    }
+   ],
+   "stage": "tests"
+  }
+ ],
+ "status": "accepted",
+ "error": null,
+ "holdout": {
+  "ok": true,
+  "status": "accepted",
+  "release_tests_ok": true,
+  "passed": 6,
+  "total": 6,
+  "results": [
+   {
+    "case": "holdout/000",
+    "ok": true,
+    "reason": null,
+    "max_rel_error": 1.0600057959125108e-14
+   },
+   {
+    "case": "holdout/001",
+    "ok": true,
+    "reason": null,
+    "max_rel_error": 1.2596218365122123e-13
+   },
+   {
+    "case": "holdout/002",
+    "ok": true,
+    "reason": null,
+    "max_rel_error": 2.669886864178196e-13
+   },
+   {
+    "case": "holdout/003",
+    "ok": true,
+    "reason": null,
+    "max_rel_error": 4.235554665108528e-15
+   },
+   {
+    "case": "holdout/004",
+    "ok": true,
+    "reason": null,
+    "max_rel_error": 0.0
+   },
+   {
+    "case": "holdout/005",
+    "ok": true,
+    "reason": null,
+    "max_rel_error": 2.9998796821166726e-15
+   }
+  ],
+  "bit_exact": {
+   "exact": 2,
+   "total": 12
+  },
+  "outside": {
+   "total": 7,
+   "correct": 1,
+   "rejected": 6,
+   "wrong": 0,
+   "crashed": 0,
+   "results": [
+    {
+     "case": "outside/000",
+     "python": "output",
+     "outcome": "correct",
+     "stderr": null
+    },
+    {
+     "case": "outside/001",
+     "python": "raised",
+     "outcome": "rejected",
+     "stderr": "exit code 1\nInput X contains infinity or a value too large for dtype('float64')."
+    },
+    {
+     "case": "outside/002",
+     "python": "raised",
+     "outcome": "rejected",
+     "stderr": "exit code 1\nFound array with 0 sample(s)"
+    },
+    {
+     "case": "outside/003",
+     "python": "raised",
+     "outcome": "rejected",
+     "stderr": "exit code 1\nExpected 2D array"
+    },
+    {
+     "case": "outside/004",
+     "python": "raised",
+     "outcome": "rejected",
+     "stderr": "exit code 1\nExpected 2D array"
+    },
+    {
+     "case": "outside/005",
+     "python": "raised",
+     "outcome": "rejected",
+     "stderr": "exit code 1\nFound array with 0 feature(s)"
+    },
+    {
+     "case": "outside/006",
+     "python": "raised",
+     "outcome": "rejected",
+     "stderr": "exit code 1\nInput X contains infinity or a value too large for dtype('float64')."
+    }
+   ]
+  }
+ }
+}

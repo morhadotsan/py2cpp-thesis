@@ -1,0 +1,37 @@
+spent so far $16.73 of $75.00
+24 runs to do (0 already finished under 'e6')
+[1/24] own_numpy P trial 1: accepted, 1 attempts, $0.0753 -> runs/own_numpy/20261112-144300_P
+[2/24] standard_scaler P trial 1: accepted, 1 attempts, $0.1893 -> runs/standard_scaler/20261112-144323_P
+[3/24] minmax_scaler P trial 1: accepted, 1 attempts, $0.1268 -> runs/minmax_scaler/20261112-144408_P
+[4/24] euclidean_distances P trial 1: accepted, 1 attempts, $0.1042 -> runs/euclidean_distances/20261112-144427_P
+[5/24] kmeans_predict P trial 1: accepted, 1 attempts, $0.1345 -> runs/kmeans_predict/20261112-144445_P
+[6/24] silhouette_score P trial 1: accepted, 1 attempts, $0.2266 -> runs/silhouette_score/20261112-144507_P
+[7/24] kmeans_fit P trial 1: accepted, 1 attempts, $0.4907 -> runs/kmeans_fit/20261112-144545_P
+[8/24] lab_normalise P trial 1: accepted, 1 attempts, $0.0955 -> runs/lab_normalise/20261112-144808_P
+[9/24] own_numpy P trial 2: accepted, 1 attempts, $0.0777 -> runs/own_numpy/20261112-144835_P
+[10/24] standard_scaler P trial 2: accepted, 1 attempts, $0.1783 -> runs/standard_scaler/20261112-144859_P
+[11/24] minmax_scaler P trial 2: accepted, 1 attempts, $0.1228 -> runs/minmax_scaler/20261112-144937_P
+[12/24] euclidean_distances P trial 2: accepted, 1 attempts, $0.1044 -> runs/euclidean_distances/20261112-144955_P
+[13/24] kmeans_predict P trial 2: accepted, 1 attempts, $0.1314 -> runs/kmeans_predict/20261112-145013_P
+[14/24] silhouette_score P trial 2: accepted, 1 attempts, $0.2328 -> runs/silhouette_score/20261112-145031_P
+[15/24] kmeans_fit P trial 2: accepted, 1 attempts, $0.4494 -> runs/kmeans_fit/20261112-145109_P
+[16/24] lab_normalise P trial 2: accepted, 1 attempts, $0.0443 -> runs/lab_normalise/20261112-145316_P
+[17/24] own_numpy P trial 3: accepted, 1 attempts, $0.0706 -> runs/own_numpy/20261112-145339_P
+[18/24] standard_scaler P trial 3: accepted, 1 attempts, $0.1706 -> runs/standard_scaler/20261112-145413_P
+[19/24] minmax_scaler P trial 3: accepted, 1 attempts, $0.0377 -> runs/minmax_scaler/20261112-145448_P
+[20/24] euclidean_distances P trial 3: accepted, 1 attempts, $0.1051 -> runs/euclidean_distances/20261112-145508_P
+[21/24] kmeans_predict P trial 3: accepted, 1 attempts, $0.1344 -> runs/kmeans_predict/20261112-145525_P
+[22/24] silhouette_score P trial 3: accepted, 1 attempts, $0.2180 -> runs/silhouette_score/20261112-145544_P
+[23/24] kmeans_fit P trial 3: accepted, 1 attempts, $0.3537 -> runs/kmeans_fit/20261112-145616_P
+[24/24] lab_normalise P trial 3: accepted, 1 attempts, $0.0843 -> runs/lab_normalise/20261112-145853_P
+
+example                     set   runs  1st ok  tests ok  holdout ok  outside wrong  attempts   cost $  bit-exact cases
+euclidean_distances         P        3     3/3       3/3         3/3              0       1.0     0.31           3/36  
+kmeans_fit                  P        3     3/3       3/3         3/3              0       1.0     1.29          42/42  
+kmeans_predict              P        3     3/3       3/3         3/3              0       1.0     0.40          39/39  
+lab_normalise               P        3     3/3       3/3         3/3              0       1.0     0.22          39/39  
+minmax_scaler               P        3     3/3       3/3         3/3              0       1.0     0.29          36/36  
+own_numpy                   P        3     3/3       3/3         3/3              0       1.0     0.22          28/36  
+silhouette_score            P        3     3/3       3/3         3/3              0       1.0     0.68          24/36  
+standard_scaler             P        3     3/3       3/3         3/3              0       1.0     0.54          36/36  
+total cost $3.96 over 24 runs

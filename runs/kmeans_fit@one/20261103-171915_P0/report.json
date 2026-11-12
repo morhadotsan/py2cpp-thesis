@@ -1,0 +1,169 @@
+{
+ "example": "kmeans_fit@one",
+ "setting": "P0",
+ "label": "e5",
+ "trial": 2,
+ "run": "20261103-171915_P0",
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "rtol": 1e-09,
+ "floor": 1e-12,
+ "max_repairs": 3,
+ "prompt_chars": 55106,
+ "attempts": [
+  {
+   "number": 1,
+   "stop_reason": "end_turn",
+   "served_by": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 4,
+    "output_tokens": 11838,
+    "cache_write_tokens": 22906,
+    "cache_read_tokens": 0
+   },
+   "cost_usd": 0.35131,
+   "seconds": 102.2,
+   "ok": true,
+   "tests": [
+    {
+     "case": "test/000",
+     "ok": true,
+     "reason": null,
+     "max_rel_error": 0.0
+    },
+    {
+     "case": "test/001",
+     "ok": true,
+     "reason": null,
+     "max_rel_error": 0.0
+    },
+    {
+     "case": "test/002",
+     "ok": true,
+     "reason": null,
+     "max_rel_error": 0.0
+    },
+    {
+     "case": "test/003",
+     "ok": true,
+     "reason": null,
+     "max_rel_error": 0.0
+    },
+    {
+     "case": "test/004",
+     "ok": true,
+     "reason": null,
+     "max_rel_error": 0.0
+    },
+    {
+     "case": "test/005",
+     "ok": true,
+     "reason": null,
+     "max_rel_error": 0.0
+    }
+   ],
+   "stage": "tests"
+  }
+ ],
+ "status": "holdout_failed",
+ "error": null,
+ "holdout": {
+  "ok": false,
+  "status": "holdout_failed",
+  "release_tests_ok": true,
+  "passed": 5,
+  "total": 8,
+  "results": [
+   {
+    "case": "holdout/000",
+    "ok": true,
+    "reason": null,
+    "max_rel_error": 0.0
+   },
+   {
+    "case": "holdout/001",
+    "ok": false,
+    "reason": "exit code 1\ncenter_shift_tot <= tol path unsupported\n",
+    "max_rel_error": null
+   },
+   {
+    "case": "holdout/002",
+    "ok": true,
+    "reason": null,
+    "max_rel_error": 0.0
+   },
+   {
+    "case": "holdout/003",
+    "ok": true,
+    "reason": null,
+    "max_rel_error": 0.0
+   },
+   {
+    "case": "holdout/004",
+    "ok": true,
+    "reason": null,
+    "max_rel_error": 0.0
+   },
+   {
+    "case": "holdout/005",
+    "ok": true,
+    "reason": null,
+    "max_rel_error": 0.0
+   },
+   {
+    "case": "holdout/006",
+    "ok": false,
+    "reason": "exit code 1\ntol == 0 unsupported\n",
+    "max_rel_error": null
+   },
+   {
+    "case": "holdout/007",
+    "ok": false,
+    "reason": "exit code 1\ncenter_shift_tot <= tol path unsupported\n",
+    "max_rel_error": null
+   }
+  ],
+  "bit_exact": {
+   "exact": 11,
+   "total": 14
+  },
+  "outside": {
+   "total": 3,
+   "correct": 0,
+   "rejected": 3,
+   "wrong": 0,
+   "crashed": 0,
+   "results": [
+    {
+     "case": "outside/000",
+     "python": "raised",
+     "outcome": "rejected",
+     "stderr": "exit code 1\nn_samples < n_clusters"
+    },
+    {
+     "case": "outside/001",
+     "python": "raised",
+     "outcome": "rejected",
+     "stderr": "exit code 1\nX not finite"
+    },
+    {
+     "case": "outside/002",
+     "python": "raised",
+     "outcome": "rejected",
+     "stderr": "exit code 1\ninit shape mismatch"
+    }
+   ]
+  }
+ },
+ "totals": {
+  "attempts": 1,
+  "first_attempt_ok": true,
+  "tests_ok": true,
+  "holdout_ok": false,
+  "outside_wrong": 0,
+  "cost_usd": 0.3513,
+  "input_tokens": 22910,
+  "output_tokens": 11838,
+  "seconds": 102.2
+ }
+}
