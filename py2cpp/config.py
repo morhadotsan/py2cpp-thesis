@@ -21,6 +21,32 @@ EXAMPLES_DIR = ROOT / "examples"
 RUNS_DIR = ROOT / "runs"
 RESULTS_DIR = ROOT / "results"
 CPP_DIR = Path(__file__).resolve().parent  # holds npy.hpp
+OUTPUT = "py2cpp-output"  # created inside a user's project folder
+
+
+# A project is either a sample in examples/, given by name ("kmeans_fit", or "kmeans_fit@one" for fewer
+# discovery inputs), or any folder with a target.py, given by its absolute path.
+def is_folder(example):
+    return Path(example).is_absolute()
+
+
+def project_dir(example):
+    """The folder that holds target.py."""
+    return Path(example) if is_folder(example) else EXAMPLES_DIR / example.split("@")[0]
+
+
+def work_dir(example):
+    """Data written by the steps: runs/<sample>/, or <folder>/py2cpp-output/work/."""
+    return Path(example) / OUTPUT / "work" if is_folder(example) else RUNS_DIR / example
+
+
+def results_dir(example):
+    """Holds accepted/ and fast/: results/<sample>/, or <folder>/py2cpp-output/."""
+    return Path(example) / OUTPUT if is_folder(example) else RESULTS_DIR / example
+
+
+def display_name(example):
+    return Path(example).name if is_folder(example) else example
 
 # Setting F (fast): an accepted program optimised with OpenBLAS (linked statically, so the program still needs no
 # library at run time), vector instructions and threads. Ubuntu: sudo apt install libopenblas-dev

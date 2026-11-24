@@ -204,3 +204,40 @@ def test_speed_measures_a_program_and_compares_its_outputs(cases, monkeypatch, t
         m = result[size]
         assert m["matches_python"] and m["cpp_s"] > 0 and m["python_one_s"] > 0
         assert m["fast_matches_python"] and m["cpp_fast_s"] > 0 and m["cpp_fast_threads_s"] > 0
+
+
+def test_project_folder_is_converted_into_its_own_output_folder(tmp_path, monkeypatch):
+    """A user's folder (here the starter target.py, importing a module from a subfolder) goes through every
+    step; its data and the accepted program end up in <folder>/py2cpp-output, not in runs/ or results/."""
+    project = tmp_path / "my project"
+    (project / "mylib").mkdir(parents=True)
+    (project / "mylib" / "stats.py").write_text(
+        "import numpy as np\n\n\ndef running_mean(x):\n    x = np.asarray(x, dtype=float)\n"
+        "    if x.ndim != 1 or x.size == 0:\n        raise ValueError('x must be a non-empty 1-d array')\n"
+        "    return np.cumsum(x) / np.arange(1, x.size + 1)\n")
+    template = (config.CPP_DIR / "target_template.py").read_text()
+    start, end = template.index("def run(x):"), template.index("def discovery_inputs")
+    (project / "target.py").write_text(template[:start].replace("import numpy as np", "import numpy as np\n\n"
+                                       "from mylib.stats import running_mean") + "def run(x):\n    return "
+                                       "running_mean(x)\n\n\n" + template[end:])
+    monkeypatch.setattr(config, "RUNS_DIR", tmp_path / "runs")
+    monkeypatch.setattr(config, "RESULTS_DIR", tmp_path / "results")
+    monkeypatch.setattr(translate, "ask", lambda *a, **k: {
+        "text": cpp((Path(__file__).parent / "cpp" / "template.cpp").read_text()), "content": [], "stop_reason":
+        "end_turn", "served_by": "fake", "seconds": 0.0, "cost_usd": 0.0,
+        "usage": {"input_tokens": 1, "output_tokens": 1, "cache_write_tokens": 0, "cache_read_tokens": 0}})
+    example = str(project)
+
+    found = discover.discover(example)
+    assert [f["module"] for f in found["files"]][:2] == ["target", "mylib.stats"] and not found["errors"]
+    result = prune.prune(example, tokens=False)
+    assert "mylib.stats.running_mean" in result["kept_functions"]
+    record.record(example)
+    report = verify.translate_and_verify(example, "P")
+
+    assert report["status"] == "accepted"
+    assert report["holdout"]["outside"]["rejected"] == 2  # an empty and a 2-d x: refused like Python
+    out = project / config.OUTPUT
+    assert (out / "work" / "discovery.json").exists() and (out / "accepted" / "prog.cpp").exists()
+    assert (out / "accepted" / "SOURCE_RUN").read_text().strip() == str(out / "work" / report["run"])
+    assert not (tmp_path / "runs").exists() and not (tmp_path / "results").exists()

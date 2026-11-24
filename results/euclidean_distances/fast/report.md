@@ -21,11 +21,11 @@
 
 Bit-exact (test and holdout, no tolerance): 1/12
 
-## Outside the supported range: 0 correct, 6 rejected, 0 wrong, 0 crashed (of 6)
+## Negative tests (outside the supported range): 6/6 passed (0 correct, 6 rejected, 0 wrong, 0 crashed)
 
-- outside/000 (Python raised): rejected
-- outside/001 (Python raised): rejected
-- outside/002 (Python raised): rejected
-- outside/003 (Python raised): rejected
-- outside/004 (Python raised): rejected
-- outside/005 (Python raised): rejected
+- outside/000 (Python raised): rejected, passed
+- outside/001 (Python raised): rejected, passed
+- outside/002 (Python raised): rejected, passed
+- outside/003 (Python raised): rejected, passed
+- outside/004 (Python raised): rejected, passed
+- outside/005 (Python raised): rejected, passed

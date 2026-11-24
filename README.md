@@ -4,7 +4,7 @@ Converts a Python numerical computation, including the library code it uses, int
 
 1. **Discover:** run the Python on many inputs under coverage to see which code, inside the libraries too, actually runs.
 2. **Prune:** cut the ASTs down to that code. Branches that never ran are sorted by their condition: data branches and error checks are kept; config branches and exception handlers become checks that fail loudly. Error handling is never removed. The source of compiled functions (Cython, C) comes from GitHub at the installed release.
-3. **Record:** save exact inputs and outputs as `.npy` files: test cases, holdout cases and cases outside the supported range.
+3. **Record:** save exact inputs and outputs as `.npy` files: test cases, holdout cases and negative tests (cases outside the supported range, which the C++ must refuse like Python or get right, never get wrong).
 4. **Translate:** Claude writes the C++ from the pruned code.
 5. **Verify:** compile, run on the test cases, compare with Python using a tolerance that adapts to the size of the results. Failures go back to Claude, at most 3 times.
 6. **Holdout:** run once on inputs Claude never saw, then save the accepted program with a report.
@@ -32,17 +32,19 @@ To use Claude, put the key in a file `.env` in the project root:
 ANTHROPIC_API_KEY=...
 ```
 
-Without a key, steps 1–3, the tests and the UI still work, and token counts show as `None`.
+Without a key, steps 1–3, the tests and the UI still work, and code sizes are shown in characters instead of tokens. The UI can also take the key for one session.
 
 ## Run
 
-Web UI, with every step and all recorded runs:
+Web UI:
 
 ```bash
 .venv/bin/streamlit run py2cpp/app.py
 ```
 
-Command line, from the project root:
+The page **Convert** leads through four steps: choose a sample project or your own folder, *Analyse* (free), *Convert to C++* (costs money), and the result with a download of the program and how to build and run it. Technical choices (prompt setting, model, tolerance, the code sent to Claude) are in closed *Advanced* sections. The page **Experiments** shows every recorded run of the thesis experiments.
+
+Command line, from the project root (a sample's name or the absolute path of your folder):
 
 ```bash
 .venv/bin/python py2cpp/discover.py kmeans_fit       # step 1
@@ -53,7 +55,7 @@ Command line, from the project root:
 cd py2cpp && ../.venv/bin/python -m pytest -q        # tests, no paid API calls (about 1 minute)
 ```
 
-**Calls to Claude cost money:** `verify.py`, `experiment.py` with settings, and the UI's *Translate & verify* button. Every call is logged in `runs/spend.jsonl`, and a call is refused when it could take the total over `BUDGET_USD` in `py2cpp/config.py` ($75).
+**Calls to Claude cost money:** `verify.py`, `experiment.py` with settings, `prepare.py`, and the UI's *Draft target.py with Claude*, *Convert to C++* and *Make a faster version* buttons. Every call is logged in `runs/spend.jsonl`, and a call is refused when it could take the total over `BUDGET_USD` in `py2cpp/config.py` ($75).
 
 ## Examples
 
@@ -69,9 +71,11 @@ Each folder in `examples/` has a `target.py`:
 | `kmeans_fit` | `KMeans.fit` with supplied initial centres (Cython core), the hardest |
 | `lab_normalise` | An unpublished in-house module, the control case Claude can't know from memory |
 
-To add your own, copy a folder and define `run(...)`, `discovery_inputs(edge_cases=True)`, `test_inputs()`, `holdout_inputs()` and optionally `outside_inputs()`. The docstring of `examples/own_numpy/target.py` explains them.
+Add `@one` or `@typical` to a sample's name (`kmeans_fit@one`) to run discovery on a single input or without the edge cases. Each variant keeps its own folder.
 
-Add `@one` or `@typical` to a name (`kmeans_fit@one`) to run discovery on a single input or without the edge cases. Each variant keeps its own folder.
+## Your own project
+
+Any folder with a `target.py` can be converted: in the UI choose *My own folder*, or pass its absolute path to the commands above. `target.py` defines `run(...)`, `discovery_inputs(edge_cases=True)`, `test_inputs()`, `holdout_inputs()` and optionally `outside_inputs()` (the negative tests), and may import your own modules from the folder. If the folder has none, the UI offers two ways to create it: a small working starter (`py2cpp/target_template.py`) whose docstring explains each function, or a draft that Claude writes from a file and function you choose (`py2cpp/prepare.py`, also `.venv/bin/python py2cpp/prepare.py <folder> <file.py> <function>`; costs money). The draft is run and checked before it is saved, and an existing `target.py` is never overwritten. Read the draft, above all `holdout_inputs()`: the hidden tests should be inputs you trust. Everything the tool writes goes to `<your folder>/py2cpp-output/`: `work/` for the steps' data and runs, `accepted/` and `fast/` for the programs.
 
 ## Reproducing the thesis results
 
@@ -80,7 +84,7 @@ The recorded runs are in `runs/`, and the settings are frozen in `PLAN.md` §7. 
 | Result | Command | Cost |
 |---|---|---|
 | Recorded tables, E2/E3, E5, E6 and E7 | `.venv/bin/python py2cpp/experiment.py e3` (or `e5`, `e6`, `e7`) | Free |
-| E1: prompt sizes | `prune.py <example>`, or the *Results* tab of the UI | Free |
+| E1: prompt sizes | `prune.py <example>`, or the *Experiments* page of the UI | Free |
 | E2/E3 again: 8 examples × S, W, P × 3 trials | `.venv/bin/python py2cpp/experiment.py new3 S,W,P 3` | About $11 |
 | E5 again: strict vs. sorted pruning | `.venv/bin/python py2cpp/experiment.py new5 P0,P 3 kmeans_fit@one silhouette_score@one` | About $3 |
 | E6 again: P with error handling kept | `.venv/bin/python py2cpp/experiment.py new6 P 3` | About $4 |
@@ -103,7 +107,8 @@ mkdir out; env -i ./prog "$P/runs/kmeans_fit/cases/holdout/003" out; ls out
 ## Where things are
 
 - `py2cpp/`: the tool; `config.py` holds the defaults.
-- `examples/`: the computations to translate.
+- `examples/`: the sample projects.
+- `<your folder>/py2cpp-output/`: the same data for your own project (`work/`, `accepted/`, `fast/`).
 - `runs/<example>/`: discovery data, bundles, recorded cases and one folder per translation run (prompts, C++, logs, report).
 - `results/<example>/accepted/`: accepted programs with their build script and report. Only setting P is saved here.
 - `results/<example>/fast/`: the accepted program optimised with setting F (OpenBLAS, threads, `-O3 -march=native`), checked by the same cases.

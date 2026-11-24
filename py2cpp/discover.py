@@ -25,7 +25,7 @@ VARIANTS = {"typical": "discovery without the edge cases",
 
 
 def discovery_inputs(target, example):
-    variant = example.partition("@")[2]
+    variant = "" if config.is_folder(example) else example.partition("@")[2]
     if variant == "typical":
         return target.discovery_inputs(edge_cases=False)
     if variant == "one":
@@ -34,12 +34,31 @@ def discovery_inputs(target, example):
 
 
 def load_target(example):
-    """Import examples/<example>/target.py as a fresh module ("@variant" is ignored)."""
-    path = config.EXAMPLES_DIR / example.split("@")[0] / "target.py"
+    """Import the project's target.py as a fresh module, with the project's own modules taken from its folder."""
+    folder = config.project_dir(example).resolve()
+    if str(folder) in sys.path:
+        sys.path.remove(str(folder))
+    sys.path.insert(0, str(folder))  # first, so that its modules win over those of other projects
+    forget_project_modules(folder)
+    path = folder / "target.py"
     spec = importlib.util.spec_from_file_location("target", path)
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)
     return module
+
+
+def forget_project_modules(folder):
+    """Drop imported modules that this project's own files must provide: one of the same name imported from
+    another folder (an earlier project in the same process, e.g. the web interface) or an older version of the
+    project's own file. Otherwise the cached module would run, unmeasured and possibly different."""
+    for name, module in list(sys.modules.items()):
+        file = getattr(module, "__file__", None)
+        if not file:
+            continue
+        top = name.split(".")[0]
+        own = (folder / f"{top}.py").exists() or (folder / top).is_dir()
+        if own or Path(file).resolve().is_relative_to(folder):
+            del sys.modules[name]
 
 
 def package_roots():
@@ -55,8 +74,8 @@ def package_roots():
 def module_name(path, roots, example_dir):
     """Dotted module name of a measured file, e.g. .../sklearn/cluster/_kmeans.py -> sklearn.cluster._kmeans."""
     path = Path(path).resolve()
-    if path.parent == example_dir:
-        return path.stem
+    if path.is_relative_to(example_dir):  # the project's own files, also in subfolders
+        return ".".join(path.relative_to(example_dir).with_suffix("").parts)
     for name, root in roots.items():
         if path.is_relative_to(root):
             parts = [name, *path.relative_to(root).with_suffix("").parts]
@@ -94,7 +113,7 @@ def versions():
 def discover(example, inputs=None):
     target = load_target(example)
     inputs = discovery_inputs(target, example) if inputs is None else inputs
-    example_dir = (config.EXAMPLES_DIR / example.split("@")[0]).resolve()
+    example_dir = config.project_dir(example).resolve()
     roots = package_roots()
 
     for kwargs in inputs[:1]:  # warm-up: code run by a lazy import (numpy.ma in np.median) is not "needed" code
@@ -161,7 +180,7 @@ def discover(example, inputs=None):
         "files": files,
         "native_calls": sorted(native.values(), key=lambda entry: entry["name"]),
     }
-    out_dir = config.RUNS_DIR / example
+    out_dir = config.work_dir(example)
     out_dir.mkdir(parents=True, exist_ok=True)
     (out_dir / "discovery.json").write_text(json.dumps(result, indent=1))
     return result

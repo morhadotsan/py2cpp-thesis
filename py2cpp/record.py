@@ -33,7 +33,7 @@ def describe(array):
 
 def record(example):
     target = discover.load_target(example)
-    root = config.RUNS_DIR / example / "cases"
+    root = config.work_dir(example) / "cases"
     shutil.rmtree(root, ignore_errors=True)
 
     counts, spec = {}, None

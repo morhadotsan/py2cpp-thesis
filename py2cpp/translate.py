@@ -52,7 +52,7 @@ def _target_section(bundle):
 
 
 def code_for(example, setting):
-    run_dir = config.RUNS_DIR / example
+    run_dir = config.work_dir(example)
     if setting == "S":
         return _target_section((run_dir / "bundle_whole.txt").read_text())
     return (run_dir / BUNDLES[setting]).read_text()
@@ -67,7 +67,7 @@ def _describe(entry):
 def build_prompt(example, setting="P"):
     if setting == "F":
         return build_fast_prompt(example)
-    spec = json.loads((config.RUNS_DIR / example / "cases" / "spec.json").read_text())
+    spec = json.loads((config.work_dir(example) / "cases" / "spec.json").read_text())
     names = ", ".join(a["name"] for a in spec["arguments"])
     left_out = ("Functions listed as left out are configuration or dispatch helpers; do not translate them.")
     pruned = ("Library functions that ran are included below the example's own code, pruned to the statements "
@@ -128,10 +128,10 @@ Reply with exactly one ```cpp code block that contains the whole program, and no
 
 def build_fast_prompt(example):
     """Setting F: make the accepted program fast without changing its results or its error handling."""
-    spec = json.loads((config.RUNS_DIR / example / "cases" / "spec.json").read_text())
-    accepted = config.RESULTS_DIR / example / "accepted"
+    spec = json.loads((config.work_dir(example) / "cases" / "spec.json").read_text())
+    accepted = config.results_dir(example) / "accepted"
     program = (accepted / "prog.cpp").read_text()
-    script = _target_section((config.RUNS_DIR / example / "bundle_whole.txt").read_text())
+    script = _target_section((config.work_dir(example) / "bundle_whole.txt").read_text())
     names = ", ".join(a["name"] for a in spec["arguments"])
     return f"""The C++17 program below is a correct translation of the Python computation `run({names})`: it passes all
 tests. Make it as fast as possible for large inputs (millions of values), without changing its results or its

@@ -433,7 +433,7 @@ def build(example, mode="pruned", exclude=None, attach_source=None, overrides=No
     """Bundle text for one mode, plus kept/excluded functions, compiled functions and never-run branches."""
     exclude = config.EXCLUDE if exclude is None else exclude
     attach_source = config.ATTACH_SOURCE if attach_source is None else attach_source
-    found = json.loads((config.RUNS_DIR / example / "discovery.json").read_text())
+    found = json.loads((config.work_dir(example) / "discovery.json").read_text())
     target = discover.load_target(example)
 
     sections, kept, excluded, natives, spans, branches, callees = [], [], [], {}, {}, [], {}
@@ -476,7 +476,7 @@ def build(example, mode="pruned", exclude=None, attach_source=None, overrides=No
 
 def prune(example, exclude=None, attach_source=None, overrides=None, tokens=True):
     exclude = config.EXCLUDE if exclude is None else exclude
-    out_dir = config.RUNS_DIR / example
+    out_dir = config.work_dir(example)
     found = json.loads((out_dir / "discovery.json").read_text())
 
     all_files = "\n".join(Path(f["path"]).read_text() for f in found["files"])

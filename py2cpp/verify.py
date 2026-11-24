@@ -129,7 +129,7 @@ def run_program(binary, case_dir, out_dir, timeout=None):
 # ------------------------------------------------------------- recorded cases
 
 def case_dirs(example, split):
-    folder = config.RUNS_DIR / example / "cases" / split
+    folder = config.work_dir(example) / "cases" / split
     return sorted(p for p in folder.iterdir() if p.is_dir()) if folder.exists() else []
 
 
@@ -206,10 +206,10 @@ def translate_and_verify(example, setting="P", max_repairs=None, rtol=None, floo
     max_repairs = config.MAX_REPAIRS if max_repairs is None else max_repairs
     rtol = config.RTOL if rtol is None else rtol
     floor = config.FLOOR if floor is None else floor
-    while (run_dir := config.RUNS_DIR / example / f"{time.strftime('%Y%m%d-%H%M%S')}_{setting}").exists():
+    while (run_dir := config.work_dir(example) / f"{time.strftime('%Y%m%d-%H%M%S')}_{setting}").exists():
         time.sleep(1)  # a run that stopped at once (e.g. budget) must not share a folder with the next
     run_dir.mkdir(parents=True)
-    cases_root = config.RUNS_DIR / example / "cases"
+    cases_root = config.work_dir(example) / "cases"
     prompt = translate.build_prompt(example, setting)
     (run_dir / "prompt.md").write_text(prompt)
 
@@ -330,14 +330,15 @@ def bit_exact(example, out_root):
 
 
 OUTCOMES = ("correct", "rejected", "wrong", "crashed")
+PASSED = ("correct", "rejected")  # a negative test is passed unless the program gives a wrong result or crashes
 
 
 def outside_cases(binary, example, out_root, rtol=None, floor=None):
-    """Run the cases outside the supported range once. They never affect acceptance.
+    """Run the negative tests (cases outside the supported range) once. They never affect acceptance.
 
     Each case is "correct" (same result as Python), "rejected" (exit code 1: fails loudly),
     "wrong" (outputs that differ, or outputs where Python raised: fails silently) or
-    "crashed" (any other exit code or a timeout).
+    "crashed" (any other exit code or a timeout). The first two pass the test.
     """
     results = []
     for case in case_dirs(example, "outside"):
@@ -358,13 +359,7 @@ def outside_cases(binary, example, out_root, rtol=None, floor=None):
             "results": results}
 
 
-def _export(example, run_dir, source, report):
-    fast = report["setting"] == "F"
-    out = config.RESULTS_DIR / example / ("fast" if fast else "accepted")
-    shutil.rmtree(out, ignore_errors=True)
-    out.mkdir(parents=True)
-    shutil.copy(source, out / "prog.cpp")
-    shutil.copy(config.CPP_DIR / "npy.hpp", out / "npy.hpp")
+def build_script(fast=False):
     if fast:
         build = ("# Builds the fast program; needs a C++17 compiler and OpenBLAS (libopenblas-dev), which is\n"
                  "# linked statically, so the program itself still needs no library at run time.\n"
@@ -372,11 +367,21 @@ def _export(example, run_dir, source, report):
                  f"{config.OPENBLAS_LIB} -lpthread\n")
     else:
         build = "# Builds the standalone program; needs only a C++17 compiler.\ng++ -std=c++17 -O2 -I. prog.cpp -o prog\n"
-    (out / "build.sh").write_text("#!/bin/sh\n" + build)
+    return "#!/bin/sh\n" + build
+
+
+def _export(example, run_dir, source, report):
+    fast = report["setting"] == "F"
+    out = config.results_dir(example) / ("fast" if fast else "accepted")
+    shutil.rmtree(out, ignore_errors=True)
+    out.mkdir(parents=True)
+    shutil.copy(source, out / "prog.cpp")
+    shutil.copy(config.CPP_DIR / "npy.hpp", out / "npy.hpp")
+    (out / "build.sh").write_text(build_script(fast))
     (out / "build.sh").chmod(0o755)
     (out / "report.json").write_text(json.dumps(report, indent=1))
     (out / "report.md").write_text(report_markdown(report))
-    (out / "SOURCE_RUN").write_text(f"runs/{example}/{run_dir.name}\n")
+    (out / "SOURCE_RUN").write_text(f"{run_dir.relative_to(config.ROOT) if run_dir.is_relative_to(config.ROOT) else run_dir}\n")
 
 
 def report_markdown(r):
@@ -405,9 +410,11 @@ def report_markdown(r):
             lines += ["", f"Bit-exact (test and holdout, no tolerance): {h['bit_exact']['exact']}/{h['bit_exact']['total']}"]
         o = h.get("outside")
         if o and o["total"]:
-            lines += ["", f"## Outside the supported range: {o['correct']} correct, {o['rejected']} rejected, "
-                          f"{o['wrong']} wrong, {o['crashed']} crashed (of {o['total']})", ""]
-            lines += [f"- {c['case']} (Python {c['python']}): {c['outcome']}" for c in o["results"]]
+            lines += ["", f"## Negative tests (outside the supported range): {o['correct'] + o['rejected']}/{o['total']} "
+                          f"passed ({o['correct']} correct, {o['rejected']} rejected, {o['wrong']} wrong, "
+                          f"{o['crashed']} crashed)", ""]
+            lines += [f"- {c['case']} (Python {c['python']}): {c['outcome']}, "
+                      f"{'passed' if c['outcome'] in PASSED else 'FAILED'}" for c in o["results"]]
     if r.get("totals"):
         t = r["totals"]
         lines += ["", f"Total: {t['attempts']} attempts, ${t['cost_usd']:.4f}, {t['input_tokens']} input / "

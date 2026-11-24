@@ -83,7 +83,7 @@ def summary(label):
 def print_summary(label):
     rows = summary(label)
     print(f"\n{'example':<28}{'set':<5}{'runs':>5}{'1st ok':>8}{'tests ok':>10}{'holdout ok':>12}"
-          f"{'outside wrong':>15}{'attempts':>10}{'cost $':>9}{'bit-exact cases':>17}")
+          f"{'negative wrong':>15}{'attempts':>10}{'cost $':>9}{'bit-exact cases':>17}")
     for r in rows:
         n = r["runs"]
         print(f"{r['example']:<28}{r['setting']:<5}{n:>5}{r['first_ok']:>6}/{n}{r['tests_ok']:>8}/{n}"

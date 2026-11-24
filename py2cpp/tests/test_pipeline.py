@@ -94,3 +94,23 @@ def test_lazy_imports_do_not_count_as_executed(tmp_path):
     result = subprocess.run([sys.executable, "-c", code, str(tmp_path)], cwd=config.CPP_DIR,
                             capture_output=True, text=True, check=True)
     assert "numpy.ma.extras" not in result.stdout and "numpy._core._internal" not in result.stdout
+
+
+def test_two_projects_with_a_module_of_the_same_name_do_not_mix(tmp_path):
+    """The web interface analyses many projects in one process: each must use its own helper.py, not the one
+    imported for an earlier project (found in the live test of 24 Nov, where the bundle lost labnorm.py)."""
+    import record
+    target = "from helper import scale\n\n\ndef run(x):\n    return scale(x)\n\n\n" + "".join(
+        f"def {name}():\n    return [{{'x': float(i)}} for i in range({n})]\n\n\n"
+        for name, n in (("discovery_inputs", 20), ("test_inputs", 3), ("holdout_inputs", 3)))
+    results = []
+    for factor in (2, 3):
+        folder = tmp_path / f"project{factor}"
+        folder.mkdir()
+        (folder / "helper.py").write_text(f"def scale(x):\n    return x * {factor}.0\n")
+        (folder / "target.py").write_text(target)
+        found = discover.discover(str(folder))
+        assert [f["path"] for f in found["files"] if f["module"] == "helper"] == [str(folder / "helper.py")]
+        record.record(str(folder))
+        results.append(float(np.load(folder / "py2cpp-output/work/cases/test/001/out_0.npy")))
+    assert results == [2.0, 3.0]
