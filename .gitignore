@@ -4,6 +4,8 @@
 # Private notes, kept out of the repository
 .claude/
 reference/
+defence/
+my_tests/
 CLAUDE.md
 DEMO.md
 PLAN.md
