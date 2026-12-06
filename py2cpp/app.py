@@ -137,26 +137,54 @@ def prepare_project(folder):
         except SyntaxError:
             names = []
         function = st.selectbox("Function to convert", names)
-        has_key = api_key()
-        if st.button("Draft target.py with Claude", disabled=not (function and has_key)):
-            with st.status("Claude is preparing target.py…", expanded=True) as status:
-                def show(attempt):
-                    more = "" if attempt["ok"] else f": {attempt['problem']} It goes back to Claude."
-                    verdict = "runs and passes the checks" if attempt["ok"] else "does not work"
-                    st.write(f"Draft {attempt['number']}: {verdict}{more}")
-                try:
-                    result = background(lambda report: prepare.draft_target(folder, file, function, on_attempt=report),
-                                        show)
-                except Exception as error:
-                    status.update(label="Preparing failed", state="error")
-                    st.error(f"{type(error).__name__}: {error}")
-                    return
-                if not result["ok"]:
-                    status.update(label="No working draft", state="error")
-                    st.error(f"The last draft is saved as target_draft.py: {result['problem']}")
-                    return
-            st.session_state["drafted"] = str(folder)
-            st.rerun()
+        key = f"prompt_{folder}/{file}/{function}"
+        if key not in st.session_state:
+            st.button("Draft target.py with Claude", disabled=not function, help="Shows the prompt first; nothing is "
+                      "sent until you click Send to Claude.", on_click=reset_prompt, args=(key, folder, file, function))
+            return
+    show_prompt(key, folder, file, function)
+
+
+def reset_prompt(key, folder, file, function):
+    st.session_state[key] = prepare.build_prompt(folder, file, function)
+
+
+def show_prompt(key, folder, file, function):
+    """The prompt for the draft of target.py, which the user reads and may edit before anything is sent."""
+    st.markdown("**The prompt for Claude**")
+    st.caption("This is exactly what will be sent: the instructions, an example target.py and your file. You can "
+               "edit it, for example to describe your inputs or to add what Claude should know about your code.")
+    st.text_area("Prompt", key=key, height=420, label_visibility="collapsed")
+    prompt = st.session_state[key]
+    with st.expander("Also sent with it"):
+        st.caption("The system instruction that goes with every call to Claude:")
+        st.code(translate.SYSTEM, language=None, wrap_lines=True)
+        st.caption(f"If a draft does not work, the problem goes back to Claude in one sentence, at most "
+                   f"{prepare.MAX_REPAIRS} times, together with the draft. The prompt is saved in "
+                   f"{config.OUTPUT}/work/prepare_prompt.txt.")
+    has_key = api_key()
+    left, right = st.columns(2)
+    left.button("Reset to the original prompt", on_click=reset_prompt, args=(key, folder, file, function))
+    if right.button("Send to Claude", type="primary", disabled=not (prompt.strip() and has_key),
+                    help="Costs money, usually less than \\$0.20."):
+        with st.status("Claude is preparing target.py…", expanded=True) as status:
+            def show(attempt):
+                more = "" if attempt["ok"] else f": {attempt['problem']} It goes back to Claude."
+                verdict = "runs and passes the checks" if attempt["ok"] else "does not work"
+                st.write(f"Draft {attempt['number']}: {verdict}{more}")
+            try:
+                result = background(lambda report: prepare.draft_target(folder, file, function, prompt=prompt,
+                                                                          on_attempt=report), show)
+            except Exception as error:
+                status.update(label="Preparing failed", state="error")
+                st.error(f"{type(error).__name__}: {error}")
+                return
+            if not result["ok"]:
+                status.update(label="No working draft", state="error")
+                st.error(f"The last draft is saved as target_draft.py: {result['problem']}")
+                return
+        st.session_state["drafted"] = str(folder)
+        st.rerun()
 
 
 # ------------------------------------------------------------------ step 2: analyse

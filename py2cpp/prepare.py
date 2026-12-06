@@ -1,6 +1,7 @@
 """Step 0 (optional): let Claude draft the target.py of a project from the user's own code.
 
-Usage: python py2cpp/prepare.py <folder> <file.py> <function>
+Usage: python py2cpp/prepare.py <folder> <file.py> <function> [edited_prompt.txt]
+Prints the prompt and sends it only after the user agrees; a saved, edited prompt replaces the default one.
 Writes <folder>/target.py when the draft runs, else <folder>/target_draft.py; never overwrites a target.py.
 The draft is checked by running it like steps 1 and 3 would; problems go back to Claude (at most 2 repairs).
 Costs API money (logged in runs/spend.jsonl like every call). The user should review the draft, above all the
@@ -96,15 +97,24 @@ def check(folder):
     return None
 
 
-def draft_target(folder, module_file, function, model=None, effort=None, on_attempt=None):
-    """Ask Claude for a target.py, check it by running it, and repair it at most MAX_REPAIRS times."""
+def build_prompt(folder, module_file, function):
+    """The first message to Claude: the task, the starter file as an example and the user's file."""
+    return PROMPT.format(function=function, module=Path(module_file).stem,
+                         source=(Path(folder) / module_file).read_text(),
+                         template=(config.CPP_DIR / "target_template.py").read_text())
+
+
+def draft_target(folder, module_file, function, model=None, effort=None, on_attempt=None, prompt=None):
+    """Ask Claude for a target.py, check it by running it, and repair it at most MAX_REPAIRS times.
+    prompt: the first message as the user saw and edited it; by default build_prompt()."""
     folder = Path(folder).resolve()
     target = folder / "target.py"
     if target.exists():
         raise FileExistsError(f"{target} exists; it is never overwritten")
-    module = Path(module_file).stem
-    prompt = PROMPT.format(function=function, module=module, source=(folder / module_file).read_text(),
-                           template=(config.CPP_DIR / "target_template.py").read_text())
+    prompt = prompt or build_prompt(folder, module_file, function)
+    work = config.work_dir(str(folder))
+    work.mkdir(parents=True, exist_ok=True)
+    (work / "prepare_prompt.txt").write_text(prompt)  # the prompt actually sent, edits included
     messages = [{"role": "user", "content": prompt}]
     attempts = []
     for number in range(1, MAX_REPAIRS + 2):
@@ -130,6 +140,12 @@ def draft_target(folder, module_file, function, model=None, effort=None, on_atte
 
 
 if __name__ == "__main__":
-    result = draft_target(*sys.argv[1:4], on_attempt=lambda a: print(
+    folder, module_file, function = sys.argv[1:4]
+    prompt = Path(sys.argv[4]).read_text() if len(sys.argv) > 4 else build_prompt(folder, module_file, function)
+    print(f"System instruction:\n{translate.SYSTEM}\n\nPrompt:\n{prompt}")
+    if input("Send this prompt to Claude? It costs money. [y/N] ").strip().lower() != "y":
+        sys.exit("Nothing was sent. To change the prompt, save it to a file, edit it and pass the file as a "
+                 "fourth argument.")
+    result = draft_target(folder, module_file, function, prompt=prompt, on_attempt=lambda a: print(
         f"attempt {a['number']}: {'works' if a['ok'] else a['problem']} (${a['cost_usd']:.4f})"))
     print("wrote target.py" if result["ok"] else "the draft is in target_draft.py", f"(${result['cost_usd']:.4f})")

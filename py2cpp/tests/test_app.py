@@ -55,12 +55,17 @@ def test_closing_the_page_does_not_stop_a_paid_conversion(tmp_path, monkeypatch)
 
 
 def test_claude_drafts_target_py_from_the_users_code(tmp_path, monkeypatch):
-    """A folder with only the user's module: the second option of step 1 lets Claude write target.py, which is
-    checked, saved and then analysed like any other project."""
+    """A folder with only the user's module: the second option of step 1 shows the prompt, which the user edits and
+    sends; Claude's target.py is checked, saved and then analysed like any other project."""
     from test_prepare import STATS, good_draft
     (tmp_path / "stats.py").write_text(STATS)
-    monkeypatch.setattr(translate, "ask", lambda *a, **k: {"text": f"```python\n{good_draft()}```", "content": "",
-                                                           "cost_usd": 0.0})
+    sent = []
+
+    def ask(messages, *args, **kwargs):
+        sent.append(messages[0]["content"])
+        return {"text": f"```python\n{good_draft()}```", "content": "", "cost_usd": 0.0}
+
+    monkeypatch.setattr(translate, "ask", ask)
     monkeypatch.setenv("ANTHROPIC_API_KEY", "not-used")
     monkeypatch.setattr(prune, "count_tokens", lambda text: None)  # no network in tests
     at = AppTest.from_file(APP, default_timeout=60).run()
@@ -68,7 +73,14 @@ def test_claude_drafts_target_py_from_the_users_code(tmp_path, monkeypatch):
     at.text_input(key="folder").set_value(str(tmp_path)).run()
     assert [s.value for s in at.selectbox if s.label == "Function to convert"] == ["running_mean"]
     next(b for b in at.button if b.label == "Draft target.py with Claude").click().run()
-    assert not at.exception and (tmp_path / "target.py").exists()
+    assert not at.exception and not sent and not (tmp_path / "target.py").exists()  # only shown, nothing sent
+    prompt = at.text_area[0]
+    assert "def running_mean" in prompt.value and "def holdout_inputs" in prompt.value
+    edited = prompt.value + "\nThe inputs x are daily temperatures between -30 and 40.\n"
+    prompt.set_value(edited).run()
+    next(b for b in at.button if b.label == "Send to Claude").click().run()
+    assert not at.exception and sent == [edited] and (tmp_path / "target.py").exists()
+    assert (tmp_path / config.OUTPUT / "work" / "prepare_prompt.txt").read_text() == edited
     assert any("Claude wrote target.py" in s.value for s in at.success)
     next(b for b in at.button if b.label == "Analyse").click().run()
     assert not at.exception and any(m.label.startswith("Code sent to Claude") for m in at.metric)

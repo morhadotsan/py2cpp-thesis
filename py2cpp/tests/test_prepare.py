@@ -56,6 +56,17 @@ def test_a_working_draft_becomes_target_py_and_the_pipeline_can_use_it(folder, r
     assert record.record(str(folder))["cases"] == {"test": 6, "holdout": 6, "outside": 2}
 
 
+def test_the_prompt_the_user_edited_is_the_one_sent(folder, replies):
+    script, prompts = replies
+    script.append(python(good_draft()))
+    prompt = prepare.build_prompt(folder, "stats.py", "running_mean")
+    assert "def running_mean" in prompt and "def holdout_inputs" in prompt  # the user's code and the example
+    edited = prompt.replace("24 to 60 valid inputs", "30 valid inputs")
+    assert prepare.draft_target(folder, "stats.py", "running_mean", prompt=edited)["ok"]
+    assert prompts == [edited]
+    assert (config.work_dir(str(folder)) / "prepare_prompt.txt").read_text() == edited
+
+
 def test_a_broken_draft_goes_back_with_its_problem(folder, replies):
     script, prompts = replies
     broken = good_draft().replace("def holdout_inputs", "def holdout_cases")

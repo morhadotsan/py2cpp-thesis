@@ -55,7 +55,7 @@ Command line, from the project root (a sample's name or the absolute path of you
 cd py2cpp && ../.venv/bin/python -m pytest -q        # tests, no paid API calls (about 1 minute)
 ```
 
-**Calls to Claude cost money:** `verify.py`, `experiment.py` with settings, `prepare.py`, and the UI's *Draft target.py with Claude*, *Convert to C++* and *Make a faster version* buttons. Every call is logged in `runs/spend.jsonl`, and a call is refused when it could take the total over `BUDGET_USD` in `py2cpp/config.py` ($75).
+**Calls to Claude cost money:** `verify.py`, `experiment.py` with settings, `prepare.py`, and the UI's *Send to Claude* (drafting target.py), *Convert to C++* and *Make a faster version* buttons. Every call is logged in `runs/spend.jsonl`, and a call is refused when it could take the total over `BUDGET_USD` in `py2cpp/config.py` ($75).
 
 ## Examples
 
@@ -75,7 +75,7 @@ Add `@one` or `@typical` to a sample's name (`kmeans_fit@one`) to run discovery 
 
 ## Your own project
 
-Any folder with a `target.py` can be converted: in the UI choose *My own folder*, or pass its absolute path to the commands above. `target.py` defines `run(...)`, `discovery_inputs(edge_cases=True)`, `test_inputs()`, `holdout_inputs()` and optionally `outside_inputs()` (the negative tests), and may import your own modules from the folder. If the folder has none, the UI offers two ways to create it: a small working starter (`py2cpp/target_template.py`) whose docstring explains each function, or a draft that Claude writes from a file and function you choose (`py2cpp/prepare.py`, also `.venv/bin/python py2cpp/prepare.py <folder> <file.py> <function>`; costs money). The draft is run and checked before it is saved, and an existing `target.py` is never overwritten. Read the draft, above all `holdout_inputs()`: the hidden tests should be inputs you trust. Everything the tool writes goes to `<your folder>/py2cpp-output/`: `work/` for the steps' data and runs, `accepted/` and `fast/` for the programs.
+Any folder with a `target.py` can be converted: in the UI choose *My own folder*, or pass its absolute path to the commands above. `target.py` defines `run(...)`, `discovery_inputs(edge_cases=True)`, `test_inputs()`, `holdout_inputs()` and optionally `outside_inputs()` (the negative tests), and may import your own modules from the folder. If the folder has none, the UI offers two ways to create it: a small working starter (`py2cpp/target_template.py`) whose docstring explains each function, or a draft that Claude writes from a file and function you choose. *Draft target.py with Claude* first shows the whole prompt, which you can read and edit; nothing is sent until you click *Send to Claude* (costs money). On the command line, `.venv/bin/python py2cpp/prepare.py <folder> <file.py> <function> [edited_prompt.txt]` prints the prompt and asks before sending. The prompt that was sent is saved in `py2cpp-output/work/prepare_prompt.txt`. The draft is run and checked before it is saved, and an existing `target.py` is never overwritten. Read the draft, above all `holdout_inputs()`: the hidden tests should be inputs you trust. Everything the tool writes goes to `<your folder>/py2cpp-output/`: `work/` for the steps' data and runs, `accepted/` and `fast/` for the programs.
 
 ## Reproducing the thesis results
 
